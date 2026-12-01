@@ -10988,5 +10988,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:6c5210d528bd8ed9aa1acfc7": {
+    "ts": 1796098798.435664,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.5,
+          "policy_stage": "considering",
+          "reason": "儲蓄計畫提案對大盤整體資本流動影響有限且細節未定。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "個人儲蓄政策→金融流動性→股市大盤",
+          "exposure": "整體美股市場"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 1,
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "五角大廈擬提供貸款，激勵國防工業與相關供應鏈。",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "國防貸款政策→軍工產業支出增加→國防板塊與大盤氣氛",
+          "exposure": "美股國防與航太產業"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 1,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "支持巴格達接管庫德族石油，有利於全球原油供應穩定。",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "中東地緣政策→原油供應穩定→能源產業與通膨預期",
+          "exposure": "美股能源板塊"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "關稅威脅與科技股賣壓直接引發市場對通膨及貿易戰的疑慮。",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "關稅政策→進口成本上升與貿易摩擦→整體股市情緒避險",
+          "exposure": "整體美股市場及跨國科技股"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
