@@ -11044,5 +11044,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:f66a91b3b7d42e430313ce3b": {
+    "ts": 1796106423.8947425,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.75,
+          "policy_stage": "unknown",
+          "reason": "川普加密項目面臨貸款與詐欺指控疑慮，打擊市場信任。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "項目負面新聞→加密市場信心下降→比特幣與整體加密資產回檔",
+          "exposure": "整體加密貨幣市場與相關板塊"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "儲蓄計畫政策尚在討論階段，對市場實質影響不明顯。",
+          "relevant": false,
+          "affected_channel": "需求",
+          "transmission": "儲蓄政策討論→個人投資帳戶變動→太空與大型科技股政策不確定",
+          "exposure": "太空產業與相關大型科技股"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "政府與富豪推動儲蓄帳戶，細節未定，政策傳導有限。",
+          "relevant": false,
+          "affected_channel": "需求",
+          "transmission": "儲蓄政策討論→資金流向改變→太空產業影響證據不足",
+          "exposure": "太空產業與相關大型科技股"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "關稅政策時間點引發通膨疑慮，增添聯準會降息與大盤變數。",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "關稅政策預期→進口成本與通膨預期上升→利率政策緊縮壓力→整體股市估值承壓",
+          "exposure": "美國整體股票市場與進口依賴型產業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
