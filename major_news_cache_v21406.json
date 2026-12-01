@@ -338,84 +338,24 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-11-30T17:44:50.919818+08:00",
+    "fetched_at": "2026-12-01T12:09:29.614098+08:00",
     "adjustment": 0,
     "events": [
       {
-        "title": "$納指100ETF-Invesco QQQ Trust (QQQ.US)$ 今天很有可能是這周除週五以外波動最小的一天[呲牙] - Moomoo",
+        "title": "$納指100ETF-Invesco QQQ Trust (QQQ.US)$ 妖魔鬼怪快離開，妖魔鬼怪快離開 - Moomoo",
         "source": "Moomoo",
-        "date": "2026-11-16T22:49:01+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWkRvRDdINzVzY2NhNHRFeV9oaVV2SUN2X2FuemtYdHJsTkVuZTNvLTR5MGotb1lpSk5QZDBHc2xMMWJ2Z1lRdTNxN0tyOE9wZ1hjSXg2LTRqOE05WHhTdnlobnJJemMtMDRTRW9kSXJ6SkxWWWJVcTEtc1VlbEMtX1hTZ3NuX2QxNEZFWUQ1SXRsUkFZeFVsYmhlRFpQNUFwaE0tSUh1ejBBV3M?oc=5",
+        "date": "2026-11-30T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRXdBaWZZZ0pRbktLQS1HaVYtVnQwLVppMlNvTHdBZ2U4YTl6UVYyVi1KcGt0X0g4V3pmQmhJQU9qTktkdVRORFc1T2FFNG1XTUp3RTlSR0JQZ09hT1p4UHNMczljX1cwRGh3bHFDMjd4YjZIUHpBa25GdkVKRS04eXIxUUNLdnJsc1RyWGpkOE5sc01FcUhQa3JBYWFVeHg0UHQtQ2hDX3RYRGdBZ05ibHRoVQ?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
         "status": ""
       },
       {
-        "title": "Invesco QQQ Trust closes above $618 on November 27? | 免費參與，贏取獎勵 - OKX",
-        "source": "OKX",
-        "date": "2026-11-23T21:21:38+08:00",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXhNb01WR1hBcnltMVpyc3dhUTZtcUtPcDJvWFc1ZjZmeHhUZk9PcWUwRzhXQ0k3SkV4MGtvN2xmU201elpPdE1kUktWWUxPNkZBa2ozUS04SjBwbGdDTVBFbHZ3WXRJX0NDS0F3MjhkRmNXTG44N194SDZ2SjdtVld2WHFza3hEdXk0dnY3QXY4T2ItOGVtMUJMSlZDVXhMYk42eWZDdjhMYnQ4QWZpQQ?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "$納指 100 ETF - Invesco(QQQ.US) $標普 500 指數股票型基金(SPY.US) $英偉達(NVDA.US) - Longbridge",
-        "source": "Longbridge",
-        "date": "2026-11-24T23:47:55+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82SXpJVTJqNU85djFQTmVPMEU2ZElXbHNlLURNMG9KYV9jNjZpS3hwdnBTaF9IOUVNRi1iLUx0SWM0QURuV0F1VXgzdFB6SjZXcTExcUo5aw?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "Invesco QQQ Tokenized Stock (Reality) RQQQ (RQQQ-USD) 的即時價格、新聞、圖表及價格記錄 - Yahoo 財經",
-        "source": "Yahoo 財經",
-        "date": "2026-11-25T13:23:25+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4S2xJeFZVeXVNT2lIbEZ2UDIydC1qOWVTeS1mblR5QmdWYjlPclFYOVd4dmNua1REbWV6UFFJSjlfY3hIdTdJODhHUXRRMUVmMVBnMjZGQQ?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "Invesco QQQ Low Volatility ETF(QQLV) - 最新新聞資訊與消息 - 股市爆料同學會 - CMoney",
+        "title": "Invesco QQQ Trust Series I(QQQ) - 股價行情、配息與走勢圖 - 股市爆料同學會 - CMoney",
         "source": "CMoney",
-        "date": "2026-11-26T03:06:46+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtUzBDc0tsSUFKbHUzeFliUjdwRExqbHhGN080d1NkXzRvZWV3dHBhNWxMSlBFalYtcGMzQlFQRjY3LWlqOTNDR3hfTmNJMXJnWm12STE3S2hxc1c1bUQ0MFZKMA?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "QQQ price swings widen to 19-month high in unhealthy market signal - TradingView",
-        "source": "TradingView",
-        "date": "2026-11-26T05:02:24+08:00",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUVSSEZvXzdmaTJ6QzJwNGR5c3QwV0I4VDdnc3g4N0VpSUhaQzhIZDRSeGx6SkRaTjJvVlprcGwweVppRTNYT291d1E2V19Oa1pYV2lyUkNCUFJIMWNMTzQ2RHJBY1RkTkpyaVVhMjhCSE43anNIMGg0Mk1qQ1VqSnRUcm1iOUVIUUwxSWIyRjg3ei1jaUZKUkdUMDZuTFNBSDdvNnJ0Qmd3LTdNUDFuandQc08taGJXMG0wWmRnaE5DQlExdUVZ?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "標題 : QQQ日內波動擴至19個月高點！5日均幅4.1%揭示科技股潛藏風險 - CMoney投資網誌",
-        "source": "CMoney投資網誌",
-        "date": "2026-11-26T18:04:16+08:00",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMzJSS1Jvd3lESWpMcGpiYXNMdlhqRGNMNWpqTXZtcktkaTUyLWZiZjBCdWwzUENFLWE5b2xRWXZ5dlNEUE1QbTZhWmZwQU1GWVJ0LWxkMXQyb0NwYTVwbm92ZnVaaExKdTZ1cFhLNjhHeHl4dU1LTFJUSkcyMDFwMlNjR0R5NERxdGlLYVln?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "【即時新聞】追蹤科技股的QQQ(QQQ)波動率創19個月新高！5天平均波幅破4%成警訊 - CMoney投資網誌",
-        "source": "CMoney投資網誌",
-        "date": "2026-11-26T18:56:11+08:00",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmxnemI2M3VyOXd1azlybHhUVFQtQVhySnh6YzJWd2dRdjhYSkROaGplZ1pmUFBYWlRRRVpDZEZvbU55SHNtVVBmM09SaWo3ZVMzS2FoZ3A5RU90ZklRYWhwaXJ2eWhhQUxJblRvWGhYczhMOHVCSVJnRlJsTHFIYU5mc2oyTVVKYUFCR1EzZ2k?oc=5",
+        "date": "2026-11-30T19:44:32+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yZjhlTFFxc1VHWC1POFltVWpqZ3pxZ0ZQQkdueTJsVzFNNlcxa1J3NEJ0dnRRRTJ3UXZIM0lqNzRjdF9KeURDdmpIelNzY3BrYVBESDl3?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",

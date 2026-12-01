@@ -10932,5 +10932,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:570c2025283a891c4c716449": {
+    "ts": 1796098169.5637348,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "討論儲蓄計畫政策細節，對整體市場無直接顯著影響。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "儲蓄政策討論→個人投資流向變動→整體市場影響有限",
+          "exposure": "金融服務業與一般消費市場"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "關稅引發通膨疑慮，可能延緩美聯儲降息節奏。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "關稅政策預期→通膨風險上升→緊縮貨幣政策延長→大盤估值承壓",
+          "exposure": "美股大盤與高估值科技股"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.85,
+          "policy_stage": "considering",
+          "reason": "對華晶片與關稅升級，加劇供應鏈分化與科技業承壓。",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "晶片與關稅限制→科技供應鏈成本上升→整體市場避險情緒升溫",
+          "exposure": "半導體與全球供應鏈相關類股"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 1,
+          "confidence": 0.6,
+          "policy_stage": "announced",
+          "reason": "支持中央掌控庫德族石油，有助於穩定區域原油供應。",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "地緣政治介入→中東石油供應趨穩→能源市場極端波動風險降低",
+          "exposure": "能源類股與整體製造業成本"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
