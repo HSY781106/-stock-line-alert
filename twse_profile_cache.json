@@ -1,5 +1,5 @@
 {
-  "cached_at": 1796031533.4667103,
+  "cached_at": 1796118259.3493118,
   "data": [
     {
       "code": "1101",
@@ -1727,7 +1727,7 @@
       "industry": "鋼鐵工業",
       "market": "TWSE",
       "symbol": "2023.TW",
-      "capital": 18212402140.0
+      "capital": 17971022140.0
     },
     {
       "code": "2024",
@@ -2039,7 +2039,7 @@
       "industry": "汽車工業",
       "market": "TWSE",
       "symbol": "2237.TW",
-      "capital": 1288859010.0
+      "capital": 1288839010.0
     },
     {
       "code": "2239",
@@ -2543,7 +2543,7 @@
       "industry": "電子零組件業",
       "market": "TWSE",
       "symbol": "2385.TW",
-      "capital": 7657211880.0
+      "capital": 7601211880.0
     },
     {
       "code": "2387",
@@ -4479,7 +4479,7 @@
       "industry": "光電業",
       "market": "TWSE",
       "symbol": "3059.TW",
-      "capital": 3076680250.0
+      "capital": 3076145250.0
     },
     {
       "code": "3060",
@@ -4495,7 +4495,7 @@
       "industry": "通信網路業",
       "market": "TWSE",
       "symbol": "3062.TW",
-      "capital": 3300818180.0
+      "capital": 3300668180.0
     },
     {
       "code": "3090",
@@ -5463,7 +5463,7 @@
       "industry": "電機機械",
       "market": "TWSE",
       "symbol": "4566.TW",
-      "capital": 1103810020.0
+      "capital": 1103691620.0
     },
     {
       "code": "4569",
@@ -6479,7 +6479,7 @@
       "industry": "其他電子業",
       "market": "TWSE",
       "symbol": "6215.TW",
-      "capital": 835296930.0
+      "capital": 834046930.0
     },
     {
       "code": "6216",
@@ -7247,7 +7247,7 @@
       "industry": "半導體業",
       "market": "TWSE",
       "symbol": "6789.TW",
-      "capital": 3184131190.0
+      "capital": 3183984190.0
     },
     {
       "code": "6790",
@@ -7535,7 +7535,7 @@
       "industry": "電腦及週邊設備業",
       "market": "TWSE",
       "symbol": "6933.TW",
-      "capital": 427376010.0
+      "capital": 427326010.0
     },
     {
       "code": "6934",
@@ -8071,7 +8071,7 @@
       "industry": "電子通路業",
       "market": "TWSE",
       "symbol": "8112.TW",
-      "capital": 5952930580.0
+      "capital": 5958829850.0
     },
     {
       "code": "8114",
@@ -8671,7 +8671,7 @@
       "industry": "其他",
       "market": "TWSE",
       "symbol": "9933.TW",
-      "capital": 9620117180.0
+      "capital": 9617962040.0
     },
     {
       "code": "9934",

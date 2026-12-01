@@ -11100,5 +11100,37 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:0d3d322cb6cd8294a0ba82a1": {
+    "ts": 1796118347.3051627,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "推動撤銷關稅",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "政策→貿易→市場",
+          "exposure": "受影響"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "考慮撤回關稅",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "政策→貿易→市場",
+          "exposure": "受影響"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
