@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1796118311.3324773,
+  "_cached_at": 1796145116.6364787,
   "data": {
     "1101": {
       "pe": 73.0,
@@ -9352,6 +9352,11 @@
       "yield": null
     },
     "7869": {
+      "pe": null,
+      "pb": null,
+      "yield": null
+    },
+    "7889": {
       "pe": null,
       "pb": null,
       "yield": null
