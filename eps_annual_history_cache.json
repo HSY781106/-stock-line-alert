@@ -27,8 +27,8 @@
       "2024": 45.25,
       "2025": 65.47
     },
-    "_cached_at": 1796145204.9131582,
-    "source": "Yahoo annualBasic/annualDilutedEPS + Yahoo complete quarterly EPS"
+    "_cached_at": 1796213087.626428,
+    "source": "Yahoo complete quarterly EPS"
   },
   "1229": {
     "data": {

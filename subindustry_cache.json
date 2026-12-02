@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1796145086.9246612,
+  "_cached_at": 1796212686.8208053,
   "source": "TPEx/TWSE Industry Value Chain",
   "source_url": "https://ic.tpex.org.tw/company_chain.php",
   "cache_days": 30,
@@ -47554,6 +47554,18 @@
           "industry": "智慧電網",
           "sub_industry": "系統整合服務",
           "date": "2026-11-27"
+        }
+      ]
+    },
+    "7889": {
+      "subindustries": [
+        "營養食品"
+      ],
+      "records": [
+        {
+          "industry": "食品",
+          "sub_industry": "營養食品",
+          "date": "2026-12-02"
         }
       ]
     }

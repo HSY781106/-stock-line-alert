@@ -28,8 +28,8 @@
       "2025": 65.47
     },
     "meta": {
-      "source": "Yahoo annualBasic/annualDilutedEPS + Yahoo complete quarterly EPS",
-      "updated_at": 1796145204.9093547,
+      "source": "Yahoo complete quarterly EPS",
+      "updated_at": 1796213087.622626,
       "first_year": 2001,
       "last_year": 2025,
       "count": 25,
