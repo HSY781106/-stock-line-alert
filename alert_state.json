@@ -57,12 +57,12 @@
       "session_key": "2026-12-01"
     },
     "QQQ": {
-      "last_check": "2026-12-02T01:13:33.453207+08:00",
-      "last_price": 666.4199829101562,
+      "last_check": "2026-12-02T21:36:47.823557+08:00",
+      "last_price": 670.0050048828125,
       "last_interval_low": 678.280029296875,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-01"
+      "session_key": "2026-12-02"
     },
     "台灣加權指數": {
       "last_check": "2026-12-01T12:20:41.621651+08:00",

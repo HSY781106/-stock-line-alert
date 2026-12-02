@@ -11172,5 +11172,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:a1226fc30ca13bbe00423c92": {
+    "ts": 1796218572.9622753,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "能源改革放寬開採與降低能源成本，有利降低整體市場生產成本。",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "川普能源政策→降低油氣價格與生產成本→整體市場企業獲利改善",
+          "exposure": "整體化學、農業與傳統製造業"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "considering",
+          "reason": "簡化能源與基礎設施許可流程，有利加速資本支出與經濟活動。",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "放寬審查許可→加速基礎建設與能源投資→帶動整體市場經濟動能",
+          "exposure": "能源、基建與工業類股"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "threat",
+          "reason": "伊朗制裁立場強硬推升原油價格，加劇整體市場通膨壓力。",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "強硬伊朗政策→原油供應擔憂推升油價→企業成本上升與通膨疑慮籠罩市場",
+          "exposure": "航空、運輸與高消費耐久財產業"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.4,
+          "policy_stage": "unknown",
+          "reason": "單一國防承包商之地方稅務優惠，對整體大盤指數影響有限。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "個案稅務優惠→特定企業獲利微升→對整體市場無實質傳導效果",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
