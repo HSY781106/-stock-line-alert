@@ -1,7 +1,7 @@
 {
   "_version": 14,
-  "_cached_at": 1796213099.9547348,
-  "_generated_at": "2026-12-02T20:04:59.954739+08:00",
+  "_cached_at": 1796213617.7900512,
+  "_generated_at": "2026-12-02T20:13:37.790054+08:00",
   "_source_count": 5,
   "_parsed_count": 25154,
   "_stock_etf_count": 25154,
@@ -30,7 +30,7 @@
       }
     }
   ],
-  "_freshness_checked_at": 1796213099.9566755,
+  "_freshness_checked_at": 1796213617.7913172,
   "data": [
     {
       "ticker": "",
