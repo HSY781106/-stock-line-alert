@@ -11280,5 +11280,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:5633a0983ec464adecdfab56": {
+    "ts": 1796313838.4554677,
+    "data": {
+      "items": [
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "加速能源項目許可",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "政策→能源產業→降低開發成本",
+          "exposure": "受益"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
