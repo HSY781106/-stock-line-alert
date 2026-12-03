@@ -11300,5 +11300,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:378847d8d9d4b45fa451919d": {
+    "ts": 1796314219.044218,
+    "data": {
+      "items": [
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "announced",
+          "reason": "能源許可加速不直接影響市場",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "政策→能源產業→市場成本上升",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
