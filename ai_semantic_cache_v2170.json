@@ -11320,5 +11320,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:7433c0b9fa0115a412aff8f7": {
+    "ts": 1796320316.4924583,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "核能供應可能上升",
+          "relevant": true,
+          "affected_channel": "供應",
+          "transmission": "核能協議→能源供應→市場價格下降",
+          "exposure": "受影響"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
