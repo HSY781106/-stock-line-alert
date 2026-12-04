@@ -11604,5 +11604,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:2a3ee8a62bded05168cc97dd": {
+    "ts": 1796425207.734309,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "threat",
+          "reason": "川普指責台積電壟斷，增加晶片關稅或審查風險。",
+          "relevant": true,
+          "affected_channel": "成本與估值",
+          "transmission": "川普言論威脅關稅→晶片製造成本增加→影響整體半導體市場估值",
+          "exposure": "全球半導體與科技股市場"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "台積電承諾加大赴美投資，緩和對美關係並維護AI領先。",
+          "relevant": true,
+          "affected_channel": "供應鏈與需求",
+          "transmission": "台積電擴大赴美投資→地緣政治風險下降→支撐半導體與AI產業供應鏈",
+          "exposure": "美國AI與半導體供應鏈產業"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "川普宣揚台積電廠房但遭輝達爭議陰影籠罩，影響中立。",
+          "relevant": true,
+          "affected_channel": "估值與市場情緒",
+          "transmission": "政策宣導與晶片爭議交錯→市場情緒波動→整體市場影響中立",
+          "exposure": "AI晶片設計與半導體製造業"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "policy_stage": "implemented",
+          "reason": "台積電動工擴廠並增加千億美元投資，強化美系供應鏈安全。",
+          "relevant": true,
+          "affected_channel": "供應鏈與資本支出",
+          "transmission": "赴美擴廠實質動工→減少關稅風險並獲得政策補貼支持→提振晶片市場",
+          "exposure": "晶片製造與先進封裝產業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
