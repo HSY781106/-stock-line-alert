@@ -338,7 +338,7 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-12-04T17:31:25.418525+08:00",
+    "fetched_at": "2026-12-05T05:36:36.082860+08:00",
     "adjustment": -5,
     "events": [
       {
@@ -354,28 +354,8 @@
       {
         "title": "標題 : QQQ日內波動擴至19個月高點！5日均幅4.1%揭示科技股潛藏風險 - CMoney投資網誌",
         "source": "CMoney投資網誌",
-        "date": "2026-11-26T18:04:16+08:00",
+        "date": "2026-11-26T16:00:00+08:00",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMzJSS1Jvd3lESWpMcGpiYXNMdlhqRGNMNWpqTXZtcktkaTUyLWZiZjBCdWwzUENFLWE5b2xRWXZ5dlNEUE1QbTZhWmZwQU1GWVJ0LWxkMXQyb0NwYTVwbm92ZnVaaExKdTZ1cFhLNjhHeHl4dU1LTFJUSkcyMDFwMlNjR0R5NERxdGlLYVln?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "【即時新聞】追蹤科技股的QQQ(QQQ)波動率創19個月新高！5天平均波幅破4%成警訊 - CMoney投資網誌",
-        "source": "CMoney投資網誌",
-        "date": "2026-11-26T18:56:11+08:00",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmxnemI2M3VyOXd1azlybHhUVFQtQVhySnh6YzJWd2dRdjhYSkROaGplZ1pmUFBYWlRRRVpDZEZvbU55SHNtVVBmM09SaWo3ZVMzS2FoZ3A5RU90ZklRYWhwaXJ2eWhhQUxJblRvWGhYczhMOHVCSVJnRlJsTHFIYU5mc2oyTVVKYUFCR1EzZ2k?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "Invesco QQQ Trust R (NDQ.HA) 最新股票消息和頭條新聞 - Yahoo 財經",
-        "source": "Yahoo 財經",
-        "date": "2026-11-27T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vRVowTTBtMk9STXdpUU5QZDQ3dTg1bE1icnJHaWZaWW93WTZSYllyVEVRdkFaZXlMYUQ0LUZUS0R5NnlnaVVTREFqQjZoZGI3MEJQOExJOExDbUU?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -416,6 +396,26 @@
         "source": "Yahoo 財經",
         "date": "2026-11-29T22:42:13+08:00",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YX28wN3pHdXlhM2pLUEJHLVN5eGhtZC1GcGVHZWVHTC1YY2NRZ3FrUklxamd3S0s0RWM5MG5TaWFOOVZpbEJZNGpuSmhYWWNraVJGeQ?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "Invesco QQQ Trust R (NDQ.HA) 最新股票消息和頭條新聞 - Yahoo 財經",
+        "source": "Yahoo 財經",
+        "date": "2026-11-29T22:47:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vRVowTTBtMk9STXdpUU5QZDQ3dTg1bE1icnJHaWZaWW93WTZSYllyVEVRdkFaZXlMYUQ0LUZUS0R5NnlnaVVTREFqQjZoZGI3MEJQOExJOExDbUU?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "Invesco QQQ Trust Options Spot-On: On November 27th, 5.66 Million Contracts Were Traded, With 15.38 Million Open Interest - 富途牛牛",
+        "source": "富途牛牛",
+        "date": "2026-11-30T00:57:49+08:00",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ1Q3c0hydE5mWlN0cE1wT2tRVGVwcHJjb3ZwbHdTbk8zNjBKeGYxcFhrSEtDb29DLXNLenp4S2oyNDNoMFBMbUluNjl3XzI4T0Z6YmlnNHN4V01NRHdrODBueU42czFfWmMycGY5LVBZTXFMREpBUkx5ck1zdlREYnhKNlk5NUZrNGRVRV9Pam9SczRhNTRxQ0hvQjUyUE43THc1MURiUkx4MWtvLVB3QVhHdkZickFKQWNqU2p0dkU5V0V0MkwzWUV6bE5acWhxQU4xTFVFcmdZX0p6ZlNoakV4dUJ1WFVs?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",

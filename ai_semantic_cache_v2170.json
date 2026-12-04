@@ -11548,5 +11548,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:4fa28b0e970c37c9b59c08e6": {
+    "ts": 1796420196.0430937,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.85,
+          "policy_stage": "implemented",
+          "reason": "川普出席台積電亞利桑那廠動工，展現對美國本土半導體製造的支持。",
+          "relevant": true,
+          "affected_channel": "供應鏈與投資信心",
+          "transmission": "美晶片法案與政策支持→晶圓代工在地化→強化整體半導體產業鏈與大盤信心",
+          "exposure": "半導體產業、台積電ADR、科技股指數"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "川普挺美國晶片製造並為輝達執行長辯護，減緩市場對監管利空的疑慮。",
+          "relevant": true,
+          "affected_channel": "市場估值與情緒",
+          "transmission": "政府挺本土AI巨頭與晶片業→提升科技股市場情緒→帶動大盤表現",
+          "exposure": "AI晶片產業、輝達、科技股指數"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "川普挺台積電設廠但輝達爭議陰影籠罩，正面政策與單一公司爭議互抵。",
+          "relevant": true,
+          "affected_channel": "市場估值",
+          "transmission": "政策利多與科技公司個別爭議交織→市場觀望→大盤方向中立",
+          "exposure": "AI半導體供應鏈、大盤指數"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.85,
+          "policy_stage": "implemented",
+          "reason": "川普主持台積電亞利桑那擴廠動工，推動美國半導體晶片製造轉移。",
+          "relevant": true,
+          "affected_channel": "供應鏈與資本支出",
+          "transmission": "政府支持美國造晶片→加速台積電美廠投資→強化半導體生態系穩定度",
+          "exposure": "半導體設備商、晶圓代工、美國科技股"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
