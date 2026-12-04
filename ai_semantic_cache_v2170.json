@@ -11436,5 +11436,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:8e36f2cb4c7748b2d8c063c8": {
+    "ts": 1796380357.1990466,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "implemented",
+          "reason": "投資團隊買入AI股帶動市場信心",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "團隊投資→提升市場信心→資金流入AI概念股",
+          "exposure": "AI與科技巨頭股票"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "policy_stage": "implemented",
+          "reason": "簽署法案縮短聯邦審查利好能源開發",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "政策法案→縮短審查流程與時間→降低能源項目開發成本",
+          "exposure": "傳統能源與油氣基礎設施產業"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "policy_stage": "implemented",
+          "reason": "簽署里程碑法案加速能源項目建置",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "加速審批→能源建置項目加快擴展→帶動相關產業需求",
+          "exposure": "能源開發與探勘業者"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "policy_stage": "implemented",
+          "reason": "簽署法案加速能源與採礦相關項目發展",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "法案生效→審批簡化→採礦與能源基礎設施快速開工",
+          "exposure": "採礦與能源開發產業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
