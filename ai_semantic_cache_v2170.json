@@ -11380,5 +11380,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:12749b2eadedefaf20590163": {
+    "ts": 1796376646.23717,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "threat",
+          "reason": "川普以關稅威脅促使企業擴大美國本土投資，有利本土供應鏈。",
+          "relevant": true,
+          "affected_channel": "供應鏈與資本支出",
+          "transmission": "關稅威脅→企業承諾美企投資→刺激美晶片與科技製造供應鏈",
+          "exposure": "整體美股市場與科技製造供應鏈標的"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 1,
+          "confidence": 0.7,
+          "policy_stage": "threat",
+          "reason": "川普再次施壓聯準會降息，意圖釋放流動性並支撐股市估值。",
+          "relevant": true,
+          "affected_channel": "估值與資金流動性",
+          "transmission": "施壓聯準會降息→資金成本降低→推升美股整體估值",
+          "exposure": "整體美股市場（美股大盤）"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "implemented",
+          "reason": "川普簽署法案支持美國本土能源項目，利好傳統能源產業。",
+          "relevant": true,
+          "affected_channel": "審批成本與監管",
+          "transmission": "簽署能源法案→放寬監管加速審批→能源企業獲利提升",
+          "exposure": "能源類股與相關基礎設施標的"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "支持台積電在亞利桑那州擴廠，強化美國本土半導體製造。",
+          "relevant": true,
+          "affected_channel": "供應鏈與產能",
+          "transmission": "政府支持晶片廠擴建→本土半導體產能提升→強化科技產業鏈",
+          "exposure": "半導體產業鏈與美股科技板塊"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }

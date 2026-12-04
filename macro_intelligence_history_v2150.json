@@ -2397,7 +2397,7 @@
       "overnight": 0.813
     },
     {
-      "ts": "2026-12-04T10:00:16.794907+08:00",
+      "ts": "2026-12-04T17:30:46.707735+08:00",
       "fed_rate": 3.63,
       "us_cpi": 3.3,
       "us_gdp_growth": 1.5,
@@ -2410,8 +2410,8 @@
       "unemployment": 3.39,
       "discount_rate": 2.0,
       "m2_yoy": 7.11,
-      "usd_twd": 32.946,
-      "overnight": 0.81
+      "usd_twd": 32.981,
+      "overnight": 0.814
     }
   ]
 }
