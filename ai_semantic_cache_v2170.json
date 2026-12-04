@@ -11492,5 +11492,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:200adc8515a1a1da6c233277": {
+    "ts": 1796391706.875858,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "policy_stage": "implemented",
+          "reason": "簽署法案加速能源項目審批並促進投資",
+          "relevant": true,
+          "affected_channel": "需求與投資",
+          "transmission": "政策加速審批→吸引資金注入→能源及基建產業獲益",
+          "exposure": "傳統與新興能源產業、基建建設相關標的"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "unknown",
+          "reason": "總統投資團隊買入AI股票帶動市場情緒",
+          "relevant": true,
+          "affected_channel": "估值與資金流",
+          "transmission": "官方團隊持股→提升市場信心→科技與AI板塊估值上修",
+          "exposure": "大型科技股、半導體及AI晶片供應鏈"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "unknown",
+          "reason": "投資團隊布局AI產業增強市場信心",
+          "relevant": true,
+          "affected_channel": "估值與資金流",
+          "transmission": "投資訊息釋出→資金流入相關板塊→AI產業受益",
+          "exposure": "AI伺服器、半導體與軟體巨頭"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 1,
+          "confidence": 0.8,
+          "policy_stage": "threat",
+          "reason": "關稅威脅促使企業擴大本土投資，短期風險減緩",
+          "relevant": true,
+          "affected_channel": "供應鏈與資本支出",
+          "transmission": "關稅威脅→促使企業回流美國投資→減輕政策關稅衝擊",
+          "exposure": "消費電子、跨國供應鏈製造業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
