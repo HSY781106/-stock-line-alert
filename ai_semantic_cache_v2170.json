@@ -11660,5 +11660,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:44b021c96ac705bd74538145": {
+    "ts": 1796438858.4492965,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "川普宣揚台積電美國廠成果，但受輝達爭議陰影籠罩，影響中性。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "政策宣示→市場情緒波動→整體半導體估值調整",
+          "exposure": "整體晶圓代工與AI晶片產業"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "threat",
+          "reason": "川普於台積電擴廠活動強調關稅威脅，增加產業成本不確定性。",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "關稅政策壓力→供應鏈成本增加→整體市場情緒受挫",
+          "exposure": "整體晶圓代工及美系半導體客戶"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.85,
+          "policy_stage": "implemented",
+          "reason": "台積電承諾增加1000億美元對美投資，減緩政策地緣政治風險。",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "擴建美國產能→緩和關稅與地緣政治風險→穩定市場信心",
+          "exposure": "晶圓代工及AI供應鏈標的"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "川普強調美中AI競爭領先，台積電擴大投資屬預期內在地化佈局。",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "美中科技角力→推動在地化製造→長遠影響需視補貼細節",
+          "exposure": "全球AI與半導體供應鏈"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
