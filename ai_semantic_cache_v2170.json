@@ -11716,5 +11716,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:dff0af10239776f7a1a85868": {
+    "ts": 1796636695.4176502,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.85,
+          "policy_stage": "threat",
+          "reason": "川普威脅對未在美設廠晶片業者課高關稅，衝擊半導體科技股估值。",
+          "relevant": true,
+          "affected_channel": "成本與估值",
+          "transmission": "關稅口頭威脅→半導體供應鏈成本增加疑慮→壓抑整體科技股與大盤估值",
+          "exposure": "整體半導體與晶片供應鏈概念股"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.85,
+          "policy_stage": "threat",
+          "reason": "極端高關稅威脅引發全球供應鏈重組壓力與市場觀望。",
+          "relevant": true,
+          "affected_channel": "供應鏈與成本",
+          "transmission": "關稅威脅→製造業赴美投資成本上升→大盤市場風險偏好下降",
+          "exposure": "跨國製造業與進口依賴型企業"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.9,
+          "policy_stage": "implemented",
+          "reason": "簽署能源審批法案，加速能源基礎建設審查與投資。",
+          "relevant": true,
+          "affected_channel": "需求與監管",
+          "transmission": "鬆綁審批法規→能源與基礎建設投資加速→帶動整體市場傳統產業成長",
+          "exposure": "傳統能源、管道及基礎建設產業"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.75,
+          "policy_stage": "considering",
+          "reason": "市場統計數據顯示關稅政策加劇經濟疑慮，打擊大盤信心。",
+          "relevant": true,
+          "affected_channel": "估值與情緒",
+          "transmission": "關稅負面數據→市場信心受挫→整體股市面臨修正壓力",
+          "exposure": "整體美國股票市場"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
