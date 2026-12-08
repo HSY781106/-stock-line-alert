@@ -11899,5 +11899,25 @@
       "reason": "日月光投控基本面具成長潛力，但受到技術面空頭與法人持續賣超壓抑。重大新聞與特朗普政策亦帶來負面干擾，投資價值與買點皆顯示應暫緩加碼，建議等待止跌訊號出現。"
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:3805d0e2e8f09c0db5ec19c1": {
+    "ts": 1796699803.5508273,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "unknown",
+          "reason": "市場對關稅影響減弱",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "關稅減弱→需求下降→市場表現平穩",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
