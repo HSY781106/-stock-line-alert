@@ -1,22 +1,25 @@
 {
   "drop_alert": {
     "0050 元大台灣50": {
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
     },
     "2330 台積電": {
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
     },
     "3711 日月光投控": {
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "daily_alert_sent": false,
-      "weekly_alert_sent": false,
-      "alert_sent": false
+      "weekly_alert_sent": true,
+      "alert_sent": true,
+      "alert_time": "2026-12-08T11:09:55.306773+08:00",
+      "trigger_day": -0.005535,
+      "trigger_week": -0.129241
     },
     "QQQ": {
       "date": "2026-12-04",
@@ -33,20 +36,20 @@
   },
   "interval_low": {
     "0050 元大台灣50": {
-      "last_check": "2026-12-04T09:59:06.792350+08:00",
-      "last_price": 99.0,
+      "last_check": "2026-12-08T11:08:57.335450+08:00",
+      "last_price": 91.5999984741211,
       "last_interval_low": 95.69999694824219,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-04"
+      "session_key": "2026-12-08"
     },
     "2330 台積電": {
-      "last_check": "2026-12-04T10:00:46.189387+08:00",
-      "last_price": 2305.0,
+      "last_check": "2026-12-08T11:09:50.967704+08:00",
+      "last_price": 2140.0,
       "last_interval_low": 2230.0,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-04"
+      "session_key": "2026-12-08"
     },
     "3711 日月光投控": {
       "last_check": "2026-12-04T10:00:53.619551+08:00",
@@ -79,13 +82,13 @@
   },
   "target_buy_point_alert": {
     "0050 元大台灣50": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "locked": false,
       "notified_at": "2026-09-07 11:59:19",
       "notified_score": 87
     },
     "2330 台積電": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "locked": false,
       "notified_at": "2026-09-07 11:59:22",
       "notified_score": 92
