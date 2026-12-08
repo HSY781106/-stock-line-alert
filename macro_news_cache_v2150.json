@@ -1,5 +1,5 @@
 {
-  "cached_at": 1796699389.784458,
+  "cached_at": 1796713230.0309784,
   "data": {
     "items": [
       {
@@ -19,28 +19,20 @@
         "reason": "中性／待確認"
       },
       {
+        "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXo5SnQxbURxZlFyU05zZU5OektqRkJ4M3BORmJ3NklneWxCdmxSVjgtNFQyRXdKSlNYVkhXRXN5dDA1b2E4SzYzZjdSSUNGY29xMUtXekRSSmJQRHUtdlpIT1lwZm5jNFZKaG83VEhYVU4zZV9XaHdaRTM3SjliZjVORVN2aDlnREllUmpiMzg?oc=5",
+        "published": "Mon, 07 Dec 2026 10:03:02 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
         "title": "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGNvNmhkVV8ySDR5ZWdHMmtxclM3cUR6Z05HMDBMZE1mc1UzX0VUeENSQUs0OEx1bUdYVml4NEs2UzVzLTFJQ0FwM2xwcVFFcHhPZEIyNHh4STBqLXhCNUp6cG51cWxkU01NbTNtYkpZblRfRjV4TjhDVTRhSkVja090TUcwa1pZc0dNalQtNkpUdWVXMFIzQTNfMUdxUmxTREJzeEVJTmNOOUtPM2QxNjlR?oc=5",
         "published": "Mon, 07 Dec 2026 01:16:49 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "negative",
         "reason": "緊縮／景氣風險"
-      },
-      {
-        "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXo5SnQxbURxZlFyU05zZU5OektqRkJ4M3BORmJ3NklneWxCdmxSVjgtNFQyRXdKSlNYVkhXRXN5dDA1b2E4SzYzZjdSSUNGY29xMUtXekRSSmJQRHUtdlpIT1lwZm5jNFZKaG83VEhYVU4zZV9XaHdaRTM3SjliZjVORVN2aDlnREllUmpiMzg?oc=5",
-        "published": "Mon, 07 Dec 2026 10:03:01 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
-      },
-      {
-        "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
-        "published": "Sun, 06 Dec 2026 23:31:47 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "positive",
-        "reason": "寬鬆／景氣改善"
       },
       {
         "title": "How will Fed rate hikes impact markets? - UBS",
@@ -51,6 +43,14 @@
         "reason": "緊縮／景氣風險"
       },
       {
+        "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
+        "published": "Sun, 06 Dec 2026 23:31:47 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "positive",
+        "reason": "寬鬆／景氣改善"
+      },
+      {
         "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5",
         "published": "Mon, 07 Dec 2026 20:42:19 GMT",
@@ -59,25 +59,17 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
-        "published": "Sun, 06 Dec 2026 18:09:29 GMT",
+        "title": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data - Fortune",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdYbmdoRDAydFFkc2ZncXU0R3Z2MlVhM1QyNERrMXJuSzh2SVlJaGhaYXAyaWVXSU1BYnNMeXE2NUVVSkJ2N2tEcmZCdE5ablNlLTFlc3pZTUdPZDJMV0pnT2k0X0czcDN1cGUwb04wQW9VU1hOaDRKYi1Ib3pCdkF6VW5rYVM4bTRmMFNaMThEV25zR0hjQjVUMDVrMzlLZ0E?oc=5",
+        "published": "Sun, 06 Dec 2026 22:55:00 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "positive",
-        "reason": "寬鬆／景氣改善"
+        "direction": "neutral",
+        "reason": "中性／待確認"
       },
       {
         "title": "RSM’s U.S. outlook for 2027: Growth amid rising risks - RSM US",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkJ5bXdnT09ZT0FDb2ZoeEtScHNIc3QyTG1xNXpHSjQwQ0J4N19WUjR4eHFOTllGTTlMeDViLWF2MFE4TmxiNV9jb0h0emI3M3NSVjEzR014a0xUOTdlNElvMGZUUzVLc0dBa2RRYnZZLVFiampnYmU3Q1hUYUlXWkZ6eTZQcTRUY0E?oc=5",
         "published": "Wed, 02 Dec 2026 14:15:09 GMT",
-        "query": "US CPI jobs GDP Treasury yields economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
-      },
-      {
-        "title": "The Weekly Market Update – 12/07/26: Weak Jobs Report Won’t Stop the Fed - AdvisorHub",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEtzQnFvZGthUjBrdnN3ZnJoXzhVSExEUE5uYlB0bWp2b3drbklzWEtLbUg0N3pBU2VKOUtwZlRTSzVNS1ktcWNOMUpHUmI2bVVqM0pVS2dlRUw5cHd4SFRsRUl3V2NXS1ktU2Z4Njc4QndRWlhDNHVFS2wzenJ3QTFwb29lNFdHNkdvTVlkWkMtWmZ3Q2huT1lqTUNFNmdwNnp2eGY1LVhudw?oc=5",
-        "published": "Mon, 07 Dec 2026 21:33:27 GMT",
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
@@ -97,9 +89,17 @@
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
+      },
+      {
+        "title": "US Week Ahead: Fed hike won’t solve the inflation problem - RBC",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUJyTXBZVlc3enAweThWVXpMQjVmNzhmTHhjTVd0TjNrQVVZOTBsUEtpM0t6TmNxNlNqelF4a3YwZ3p6eGxndWV6SDI4ank3S1ZLTWFiSC1fV3c3UVp4VFU2Q1BoRDc0dmdwSl9yQ0hTSEdycnRETUNDTkl6MWhrdUtuc3VjRHFiWnZaLWdnajdrZXpQUkdYN0VyNkxZRGo5aVZHWTBR?oc=5",
+        "published": "Fri, 04 Dec 2026 22:42:55 GMT",
+        "query": "US CPI jobs GDP Treasury yields economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
       }
     ],
-    "updated_at": "2026-12-08T11:09:50.457586+08:00",
+    "updated_at": "2026-12-08T15:00:30.677455+08:00",
     "errors": []
   }
 }
