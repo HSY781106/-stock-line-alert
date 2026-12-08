@@ -11772,5 +11772,132 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:b25c8d2168a13fb90843dfec": {
+    "ts": 1796699364.2645335,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "threat",
+          "reason": "股市對關稅威脅逐漸去敏感化，短期影響有限",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "關稅威脅→市場情緒免疫→大盤估值持平",
+          "exposure": "整體美股與全球權益市場"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "國防部留有豁免條款，減弱本土稀土企業替代優勢",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "國防豁免條款→降低對美國本土稀土依賴→本土稀土類股重挫",
+          "exposure": "美國本土稀土與關鍵礦物開采產業"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "exempted",
+          "reason": "允許進口中國關鍵礦物，削弱本土供應鏈轉向利基",
+          "relevant": true,
+          "affected_channel": "供給",
+          "transmission": "允許中國礦物進口→壓低關鍵礦物價格→美股稀土板塊受壓",
+          "exposure": "美股關鍵礦物及稀土供應鏈標的"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.9,
+          "policy_stage": "implemented",
+          "reason": "簽署跨黨派能源許可法案，加速能源項目審批",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "許可法案簽署→縮短審批時間與合規成本→有利能源整體產業",
+          "exposure": "傳統與新興能源產業鏈"
+        }
+      ]
+    },
+    "provider": "gemini"
+  },
+  "news:3711:1c0047c82ab254d2b591f1bf": {
+    "ts": 1796699402.9118626,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "reason": "股價近日重挫逾9%，市場情緒偏空",
+          "relevant": true
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "reason": "股價重挫近7%且遭大戶調節，對股價不利",
+          "relevant": true
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.9,
+          "reason": "跳空漲停且有近2萬張買單排隊，市場追捧",
+          "relevant": true
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.5,
+          "reason": "僅為社群討論摘要，無實質重大利多利空",
+          "relevant": true
+        }
+      ]
+    },
+    "provider": "gemini"
+  },
+  "final_v21826:3711:d1d38eb03e6f8f5af934d518": {
+    "ts": 1796699406.2027576,
+    "data": {
+      "recommendation": "🟡 等待更佳買點",
+      "confidence": 0.75,
+      "core": "基本面獲利成長但技術與籌碼偏空，宜等待止跌 signals",
+      "fundamental_view": "獲利成長且EPS增長23.59%，但PE高於同業中位數",
+      "technical_view": "走勢呈空頭，均線均跌破，短線超跌等待止跌",
+      "chips_view": "法人20日賣超1791萬張，籌碼面壓抑",
+      "risk_view": "連續遭賣超且均線破位，風險顯著",
+      "news_view": "近有重挫利空與大戶調節事件，消息偏負面",
+      "trump_view": "關稅與半導體政策傳導負面",
+      "macro_view": "匯率正面但利率負面，整體中性偏平淡",
+      "buy_view": "價值處暫緩加碼，買點需等回檔止跌，兩者方向一致",
+      "strengths": [
+        "獲利大幅增長23.59%",
+        "ROE達12.09%"
+      ],
+      "risks": [
+        "法人持續大幅賣超",
+        "股價破均線呈空頭排列"
+      ],
+      "conflict": "基本面獲利成長但技術面與籌碼面大幅走弱",
+      "next_watch": [
+        "法人是否轉買",
+        "RSI能否穩於40以上"
+      ],
+      "reason": "日月光投控基本面具成長潛力，但受到技術面空頭與法人持續賣超壓抑。重大新聞與特朗普政策亦帶來負面干擾，投資價值與買點皆顯示應暫緩加碼，建議等待止跌訊號出現。"
+    },
+    "provider": "gemini"
   }
 }
