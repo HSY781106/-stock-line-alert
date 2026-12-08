@@ -1,5 +1,5 @@
 {
-  "cached_at": 1796713230.0309784,
+  "cached_at": 1796730501.333773,
   "data": {
     "items": [
       {
@@ -75,6 +75,14 @@
         "reason": "中性／待確認"
       },
       {
+        "title": "The Weekly Market Update – 12/07/26: Weak Jobs Report Won’t Stop the Fed - AdvisorHub",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEtzQnFvZGthUjBrdnN3ZnJoXzhVSExEUE5uYlB0bWp2b3drbklzWEtLbUg0N3pBU2VKOUtwZlRTSzVNS1ktcWNOMUpHUmI2bVVqM0pVS2dlRUw5cHd4SFRsRUl3V2NXS1ktU2Z4Njc4QndRWlhDNHVFS2wzenJ3QTFwb29lNFdHNkdvTVlkWkMtWmZ3Q2huT1lqTUNFNmdwNnp2eGY1LVhudw?oc=5",
+        "published": "Tue, 08 Dec 2026 09:22:30 GMT",
+        "query": "US CPI jobs GDP Treasury yields economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
         "title": "Shaken, Not Stirred: Volatility Despite Solid Fundamentals - ETF Database",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTGVXUHJQM0JBd3VhcV9ZOXBJUEhNdDhvM0VyX0JpMlE5cWdScjlxTmVka01FX3Z1Vzl1TnJEZGpxVkRGLXhUN05IWkxLYzdoZ25RMllvRTV1eUlxVk1GUXVLcm54WmJTVUJOTlZ1V19tOVI3SmVmdm9Td1dZTGRvUmJON0tIdHRBMXgwNmFIdHdYdw?oc=5",
         "published": "Wed, 02 Dec 2026 20:54:23 GMT",
@@ -89,17 +97,9 @@
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
-      },
-      {
-        "title": "US Week Ahead: Fed hike won’t solve the inflation problem - RBC",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUJyTXBZVlc3enAweThWVXpMQjVmNzhmTHhjTVd0TjNrQVVZOTBsUEtpM0t6TmNxNlNqelF4a3YwZ3p6eGxndWV6SDI4ank3S1ZLTWFiSC1fV3c3UVp4VFU2Q1BoRDc0dmdwSl9yQ0hTSEdycnRETUNDTkl6MWhrdUtuc3VjRHFiWnZaLWdnajdrZXpQUkdYN0VyNkxZRGo5aVZHWTBR?oc=5",
-        "published": "Fri, 04 Dec 2026 22:42:55 GMT",
-        "query": "US CPI jobs GDP Treasury yields economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
       }
     ],
-    "updated_at": "2026-12-08T15:00:30.677455+08:00",
+    "updated_at": "2026-12-08T19:48:21.810433+08:00",
     "errors": []
   }
 }

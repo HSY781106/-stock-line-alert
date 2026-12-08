@@ -11975,5 +11975,37 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:7cdbebb347e85e5f2d797cd6": {
+    "ts": 1796730474.3148556,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "市場對關稅不滿",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "關稅→貿易成本↑→需求↓→市場下跌",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "announced",
+          "reason": "能源法案不影響市場",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "能源法案→能源開發成本變化→市場波動",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
