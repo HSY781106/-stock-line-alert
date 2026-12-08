@@ -36,25 +36,25 @@
   },
   "interval_low": {
     "0050 元大台灣50": {
-      "last_check": "2026-12-08T11:16:20.832674+08:00",
-      "last_price": 91.80000305175781,
-      "last_interval_low": 91.4000015258789,
+      "last_check": "2026-12-08T12:49:33.313905+08:00",
+      "last_price": 91.0999984741211,
+      "last_interval_low": 90.6500015258789,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
       "session_key": "2026-12-08"
     },
     "2330 台積電": {
-      "last_check": "2026-12-08T11:17:07.753222+08:00",
-      "last_price": 2140.0,
-      "last_interval_low": 2135.0,
+      "last_check": "2026-12-08T12:50:18.534997+08:00",
+      "last_price": 2130.0,
+      "last_interval_low": 2120.0,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
       "session_key": "2026-12-08"
     },
     "3711 日月光投控": {
-      "last_check": "2026-12-08T11:17:12.867140+08:00",
-      "last_price": 539.0,
-      "last_interval_low": 535.0,
+      "last_check": "2026-12-08T12:50:23.456359+08:00",
+      "last_price": 532.0,
+      "last_interval_low": 527.0,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
       "session_key": "2026-12-08"
@@ -68,9 +68,9 @@
       "session_key": "2026-12-04"
     },
     "台灣加權指數": {
-      "last_check": "2026-12-08T11:17:19.602872+08:00",
-      "last_price": 39156.6484375,
-      "last_interval_low": 38987.51953125,
+      "last_check": "2026-12-08T12:50:30.190609+08:00",
+      "last_price": 38920.30859375,
+      "last_interval_low": 38685.5390625,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
       "session_key": "2026-12-08"

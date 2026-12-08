@@ -11919,5 +11919,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:5d72ba963cb0a00e289dfd4e": {
+    "ts": 1796705393.1603785,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "threat",
+          "reason": "股市對關稅威脅脫敏，短期市場影響有限。",
+          "relevant": true,
+          "affected_channel": "估值與投資人情緒",
+          "transmission": "關稅威脅→市場脫敏→整體股市波動放緩",
+          "exposure": "整體美股與跨國企業"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "considering",
+          "reason": "國防部留有豁免窗口，稀土板塊受消息打壓走低。",
+          "relevant": true,
+          "affected_channel": "需求與價格預期",
+          "transmission": "潛在關稅豁免→減弱國產替代緊迫性→稀土概念股承壓",
+          "exposure": "美國稀土與關鍵礦物供應商"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.9,
+          "policy_stage": "implemented",
+          "reason": "簽署能源審批法案，加速能源項目許可與建置。",
+          "relevant": true,
+          "affected_channel": "供給與營運成本",
+          "transmission": "法案簽署→簡化審批流程→能源開發商與基礎建設受益",
+          "exposure": "傳統能源、油氣及電力基礎設施產業"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -1,
+          "confidence": 0.75,
+          "policy_stage": "implemented",
+          "reason": "數據顯示關稅政策長期對整體經濟與股市有負面拖累。",
+          "relevant": true,
+          "affected_channel": "企業成本與總體需求",
+          "transmission": "關稅實施→進口成本上升與貿易報復→企業獲利及大盤受壓",
+          "exposure": "仰賴全球供應鏈的進口商與製造業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
