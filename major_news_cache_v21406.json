@@ -250,19 +250,9 @@
     "lookback_days": 14
   },
   "0050": {
-    "fetched_at": "2026-12-08T19:47:54.360206+08:00",
-    "adjustment": -6,
+    "fetched_at": "2026-12-09T09:40:41.229221+08:00",
+    "adjustment": -5,
     "events": [
-      {
-        "title": "11月重挫0050受益人增10%、00406A增近五成，當心ETF過度集中AI股 - 玩股網",
-        "source": "玩股網",
-        "date": "2026-12-07T11:31:57+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPa0x5WGI4aE1ydVU4NzNkM2pkYlNSS3FodUlRMHZkN1ZYNDdLUmlObEg0ajVNUTZoRUJCSzVYc1JBM1lvVndfQmQ5bTk5Z1J5c1I5SHBZMA?oc=5",
-        "raw_adjustment": -5,
-        "adjustment": -5,
-        "label": "股價重大下跌",
-        "status": "重大負面事件"
-      },
       {
         "title": "台股崩跌2077點 專家揭0050、0056進場價 - ETtoday財經雲",
         "source": "ETtoday財經雲",
@@ -276,7 +266,7 @@
       {
         "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、0056 元大高股息、00631L 元大台灣50正2、00878 國泰永續高股息、2330 台積電 (1125)｜豐雲學堂2026 年 12 月 - 永豐金證券",
         "source": "永豐金證券",
-        "date": "2026-11-25T14:08:09+08:00",
+        "date": "2026-11-25T14:05:31+08:00",
         "link": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxPRlRKa0NCSWdYeTBqLUUtdWpsMmxyelRqVmxYNnlWQlp5SnZzNWhSRUFjUEdDb0h6M292cm5uLWhuemdRczFJTGJkSWlMaVdLaUVKaDdWS0JDSnNSemtvWUFsS2x5VXZRYVBqY3ptaThaaWRzRFVrRHRDeWw5OXhqdEFRal9ZU3R4YU5vQTJoWW1Ebmp2cjNtWWpIdXdKbV8tVWgxSUxtM0xjdlFRc0hUY3ZVbGxCaU1fTXVoNnlQWmU0U0xNSjNnVko4RV8waWR2NG9hd3JEMXNkc3RaaXNQejJ4NWE3QVdZNGJoOFZlR201MHE5SGpoT2pFcmVESXpjYzFIQi0tYmw1X2dvTDZQNXo0YS1yMmlYN2czb3lrNVRQVnhWR2pVTXV0MDdQM3Y0c2RnZHRWRXlrckNSclhjNkJ0LW82RTJ5NGotamlIN3FhSzIwV25",
         "raw_adjustment": 0,
         "adjustment": 0,
@@ -308,6 +298,16 @@
         "source": "永豐金證券",
         "date": "2026-11-26T14:12:19+08:00",
         "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxOVUlJdVhMUHlkaTFLb2Nab2cwNEwyVUpNSjZlNUdGYlZJY09EUndIdUNabDhTVkxTMy1YYXhkQ3dRakp6LXlDTF9xQUZkM3Q4MTlwdnh3RXBsYjZxdFhrN2U1NUVwMzN3emU2b191U3BmM2UwekYxNnNkYTV4Szl5UW1sQ00wMVJha3I3b2VDREk4bWZpOHAxUy16LWZTd2FCcHBNcFRrS3NnRE43ekZQWHluTVZVeUlPbW03eHBfTy1xWEdfS1NJRFBIOGRFZWVDblRZZmlRM1k4VXdpOHVLM0hyVzQtdXFKam9NMkhhRWJMT3loM2wzc0dGYjNNWGZmSmRoSjVnMnZOZ1YzTkZwc0M0TEJOVmtLY0U0MzNRQ0t3ZHZ4ekpidEQ0eUFaemFDcDYtX2FDaHI0emNzNEdyOFhkclpnUGhDNFp1blBqS1FWUnl6dVd",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "009816爆紅兩大賣點！從持股比重拆解0050、006208的績效差異真相｜超馬芭樂｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "date": "2026-11-26T14:35:40+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQaWVEenp5SHFzM2JrYzdGZzduZnZQT3VNbk1nd3JqaTFRb3cxV1VCNndpSFY4cWVLdzNIeEVkV2luYVAyUlRIcHl3VWZMNm9hUFZ2bDkyT0xteUdMa3F2R0FGSmtKaExpcGZwZ2k0M3VTaDdTMVVLX3JteFVjbG1sR0dZazdsNDQ0UVF3ekNaLXNxUmctRkE1ZHpvbExzZGhVRTQwbVBPMnhOY0Y1T1hDbTRKa1F5OHVuYW1UZ0JIUy1Vb2g2UV92VzhPM01zYk5rZlRjWmxkMW5ZblJoeUlJOFpmMGlDc1M1cXdCSDRTS093WDk0WkNIRWRDbDhlY296bDJpS1dicVdMNUxVZVZjVzE3LXhUOV8xSmRmRlp1eUQzZGlqcllkUkpNbWozdGtaR3IyVzMxbzhNSnQxOGItNmV5ODFBWk5iS2lheWlEZkc1ckpoRFB",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",

@@ -12063,5 +12063,203 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:5c99fa5c0d5b3228671b2d6c": {
+    "ts": 1796780441.180865,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "開放退休基金投資加密貨幣與私募股權，提升市場流動性與估值。",
+          "relevant": true,
+          "affected_channel": "需求與估值",
+          "transmission": "政策開放投資標的→退休基金資金流入→提振整體市場估值與流動性",
+          "exposure": "美國整體金融市場、加密資產與私募股權產業"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "參議院未阻擋台美/美沙核能合作，有利傳統與新興核能技術出口。",
+          "relevant": true,
+          "affected_channel": "出口與需求",
+          "transmission": "核能協議過關→核能技術與設備出口增加→帶動核能產業鏈與市場信心",
+          "exposure": "美股核能設備商、核電技術出口商及整體能源板塊"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "美沙核能協議受阻失敗，推進美國核能技術輸出沙烏地阿拉伯。",
+          "relevant": true,
+          "affected_channel": "出口與需求",
+          "transmission": "政策支持核能出口→能源企業獲得海外訂單→提升市場相關板塊表現",
+          "exposure": "美股核能產業與能源板塊"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "阻擋核能技術轉移失敗，符合市場預期，對整體大盤影響中性。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "政局動態符合預期→對市場整體實質影響有限",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "gemini"
+  },
+  "news:2330:a277dd835c8477e129b423f4": {
+    "ts": 1796780478.8138914,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -4,
+          "confidence": 0.95,
+          "reason": "股價重挫120元帶動大盤暴跌，短期盤勢承壓。",
+          "relevant": true
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "reason": "大盤大跌且市場關注止跌訊號，情緒偏悲觀。",
+          "relevant": true
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -4,
+          "confidence": 0.95,
+          "reason": "創收盤第三大跌點，市值大幅蒸發3.11兆元。",
+          "relevant": true
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -4,
+          "confidence": 0.95,
+          "reason": "股價下跌120元，拖累台股創史上第4大收盤跌點。",
+          "relevant": true
+        }
+      ]
+    },
+    "provider": "gemini"
+  },
+  "final_v21826:2330:9aa324ca03cd29c5daab032d": {
+    "ts": 1796780484.2492192,
+    "data": {
+      "recommendation": "🟡 等待更佳買點",
+      "confidence": 0.75,
+      "core": "長線基本面優秀但短線技術與籌碼極度劣勢",
+      "fundamental_view": "ROE 35.37%且PEG 0.867，獲利成長勁揚具長線投資價值",
+      "technical_view": "呈現空頭格局，跌破MA20及MA60，短線急跌未出現止跌訊號",
+      "chips_view": "法人20日累計大幅賣超且融資增加，籌碼面劣勢明顯",
+      "risk_view": "技術面破線加劇法人拋售與融資退場風險",
+      "news_view": "重挫拖累大盤且市值大幅蒸發，短線情緒偏悲觀",
+      "trump_view": "關稅貿易政策偏負面壓抑整體氛圍",
+      "macro_view": "匯率正面但利率殖利率傳導偏負面",
+      "buy_view": "價值極具吸引力但技術籌碼過差，當前暫不進場避免接刀",
+      "strengths": [
+        "ROE極高且PEG<1具估值優勢",
+        "獲利成長動能強勁"
+      ],
+      "risks": [
+        "法人連續大賣且跌破MA20/MA60",
+        "融資逆勢增加籌碼混亂"
+      ],
+      "conflict": "基本面強勁與技術籌碼急挫間的矛盾",
+      "next_watch": [
+        "RSI是否站回40以上",
+        "法人賣超是否收斂"
+      ],
+      "reason": "基本面數據優異且具長線價值，但技術面跌破均線且籌碼面法人大幅賣超。短期受利空消息影響急跌，買點尚未確認，建議等待止跌訊號。"
+    },
+    "provider": "gemini"
+  },
+  "news:3711:f3277591326e024e7b3af94e": {
+    "ts": 1796780492.1365938,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "reason": "股價回檔但提及營收挑戰翻倍，正負訊息交錯",
+          "relevant": true
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "reason": "股價重挫且遭大戶調節，對近期信心有負面影響",
+          "relevant": true
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.5,
+          "reason": "僅為社群討論貼文摘要，無明確基本面事件",
+          "relevant": true
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "reason": "CoWoS外溢效應帶動封測需求，屬業務實質利多",
+          "relevant": true
+        }
+      ]
+    },
+    "provider": "gemini"
+  },
+  "final_v21826:3711:9e1d70478f637969f0516230": {
+    "ts": 1796780497.4924252,
+    "data": {
+      "recommendation": "🟠 暫停加碼",
+      "confidence": 0.65,
+      "core": "基本面獲利成長但技術籌碼偏空，建議等待止跌訊號。",
+      "fundamental_view": "EPS成長23.58%具獲利支撐，但PE 30.88高於同業中位數。",
+      "technical_view": "呈現空頭趨勢，股價跌破MA20與MA60均線。",
+      "chips_view": "法人20日賣超逾2萬張且融資增加，籌碼極為鬆動。",
+      "risk_view": "跌破雙均線且籌碼面法人連賣，面臨修正風險。",
+      "news_view": "雖有CoWoS外溢利多，但遭大戶調節且近期重挫影響信心。",
+      "trump_view": "關稅與貿易政策環境偏負面。",
+      "macro_view": "匯率傳導偏正面，但利率壓力偏負面，總經中性偏弱。",
+      "buy_view": "投資價值與買點評估一致，目前不追價、等待回檔止跌。",
+      "strengths": [
+        "EPS成長23.58%",
+        "具CoWoS外溢題材"
+      ],
+      "risks": [
+        "法人20日大賣超",
+        "跌破MA20與MA60"
+      ],
+      "conflict": "基本面獲利成長與籌碼面法人大賣及技術面空頭的矛盾。",
+      "next_watch": [
+        "法人賣壓是否收斂",
+        "RSI回升至40以上"
+      ],
+      "reason": "日月光投控雖具備獲利成長與CoWoS外溢效益，但目前籌碼面面臨法人大量賣超與融資增加，技術面亦處於空頭走勢。在短期重挫與大戶調節影響下，建議暫停加碼，等待止跌訊號確認。"
+    },
+    "provider": "gemini"
   }
 }

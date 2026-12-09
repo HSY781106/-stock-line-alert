@@ -31,7 +31,7 @@
       "alert_sent": false
     },
     "台灣加權指數": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
@@ -55,12 +55,12 @@
       "session_key": "2026-12-09"
     },
     "3711 日月光投控": {
-      "last_check": "2026-12-08T12:50:23.456359+08:00",
-      "last_price": 532.0,
+      "last_check": "2026-12-09T09:41:37.828447+08:00",
+      "last_price": 528.0,
       "last_interval_low": 527.0,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-08"
+      "session_key": "2026-12-09"
     },
     "QQQ": {
       "last_check": "2026-12-04T21:42:22.116051+08:00",
@@ -71,16 +71,16 @@
       "session_key": "2026-12-04"
     },
     "台灣加權指數": {
-      "last_check": "2026-12-08T12:50:30.190609+08:00",
-      "last_price": 38920.30859375,
+      "last_check": "2026-12-09T09:41:43.347892+08:00",
+      "last_price": 38611.8203125,
       "last_interval_low": 38685.5390625,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-08"
+      "session_key": "2026-12-09"
     }
   },
   "high_score_alert": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "active": []
   },
   "target_buy_point_alert": {
