@@ -16,13 +16,13 @@
       "trigger_week": -0.102128
     },
     "3711 日月光投控": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "daily_alert_sent": false,
       "weekly_alert_sent": true,
       "alert_sent": true,
-      "alert_time": "2026-12-08T11:09:55.306773+08:00",
-      "trigger_day": -0.005535,
-      "trigger_week": -0.129241
+      "alert_time": "2026-12-09T09:41:26.607252+08:00",
+      "trigger_day": -0.018587,
+      "trigger_week": -0.147011
     },
     "QQQ": {
       "date": "2026-12-04",
@@ -47,12 +47,12 @@
       "session_key": "2026-12-09"
     },
     "2330 台積電": {
-      "last_check": "2026-12-08T12:50:18.534997+08:00",
-      "last_price": 2130.0,
+      "last_check": "2026-12-09T09:41:24.810965+08:00",
+      "last_price": 2110.0,
       "last_interval_low": 2120.0,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-08"
+      "session_key": "2026-12-09"
     },
     "3711 日月光投控": {
       "last_check": "2026-12-08T12:50:23.456359+08:00",
