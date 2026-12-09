@@ -12008,8 +12008,8 @@
     },
     "provider": "groq"
   },
-  "trump_v21826:__MARKET__:8288de6f2ee0c1211c9f8492": {
-    "ts": 1796775868.4966695,
+  "trump_v21826:__MARKET__:e80ca9ae4184dade4f1df9db": {
+    "ts": 1796776336.3975387,
     "data": {
       "items": [
         {
@@ -12018,47 +12018,47 @@
           "score": 3,
           "confidence": 0.85,
           "policy_stage": "announced",
-          "reason": "開放加密貨幣與私募基金進入退休基金，注入市場流動性。",
+          "reason": "開放加密貨幣與私募股權進入退休基金提升市場流動性與資金注入。",
           "relevant": true,
-          "affected_channel": "估值/資金流",
-          "transmission": "政策開放退休金投資範圍→資金流入加密資產與私募市場→提升整體市場估值",
-          "exposure": "加密貨幣、私募股權基金與整體金融市場"
+          "affected_channel": "需求與資金流",
+          "transmission": "開放行政法規→退休資金流入加密與私募市場→提振整體資本市場表現",
+          "exposure": "全美加密資產與私募股權指數/代表性 ETF"
         },
         {
           "id": 1,
-          "direction": "positive",
-          "score": 2,
-          "confidence": 0.8,
-          "policy_stage": "announced",
-          "reason": "參議院阻擋核能交易禁令，有利美國核能技術出口沙烏地。",
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.75,
+          "policy_stage": "implemented",
+          "reason": "參議院未能阻止對沙烏地核能技術分享，維護既定能源協議政策。",
           "relevant": true,
-          "affected_channel": "出口/需求",
-          "transmission": "政策推動核能技術出口 Saudi→核能供應鏈訂單增加→帶動傳統與核能產業",
-          "exposure": "核能技術業者、能源設備製造商"
+          "affected_channel": "出口與供應鏈",
+          "transmission": "核能技術合規→核能設備業者出海沙烏地→維繫核能與美股科技能耗需求",
+          "exposure": "美國核能設備商與大型能源板塊"
         },
         {
           "id": 2,
-          "direction": "positive",
-          "score": 2,
+          "direction": "neutral",
+          "score": 0,
           "confidence": 0.8,
-          "policy_stage": "announced",
-          "reason": "阻擋封鎖案失敗，維持美沙核能合作與產業出口利多。",
+          "policy_stage": "unknown",
+          "reason": "個人資產減損為個案與個人投資組合波動，對大盤整體影響有限。",
           "relevant": true,
-          "affected_channel": "出口/需求",
-          "transmission": "核能技術共享案通過→核能出口障礙消除→推升能源產業商機",
-          "exposure": "核能供應鏈、美國能源出口商"
+          "affected_channel": "估值",
+          "transmission": "個股與個別代幣下跌→川普個人資產縮水→對廣泛美股大盤傳導極微",
+          "exposure": "DJT (Trump Media) 及特定民營資產標的"
         },
         {
           "id": 3,
-          "direction": "neutral",
-          "score": 0,
-          "confidence": 0.7,
-          "policy_stage": "unknown",
-          "reason": "事實查核論述對半導體政策實質影響有限。",
-          "relevant": false,
-          "affected_channel": "估值",
-          "transmission": "政治輿論討論→無實質法案變更→對市場影響中立",
-          "exposure": "證據不足"
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "implemented",
+          "reason": "參議院否決阻擋案，確保美沙核能合作推進，利好核能技術產業。",
+          "relevant": true,
+          "affected_channel": "需求與出口",
+          "transmission": "美沙核能協議推進→美國核能出口與技術授權增加→帶動整體能源板塊氣氛",
+          "exposure": "美國核電供應鏈與能源類股"
         }
       ]
     },
