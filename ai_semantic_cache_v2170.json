@@ -12261,5 +12261,61 @@
       "reason": "日月光投控雖具備獲利成長與CoWoS外溢效益，但目前籌碼面面臨法人大量賣超與融資增加，技術面亦處於空頭走勢。在短期重挫與大戶調節影響下，建議暫停加碼，等待止跌訊號確認。"
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:b614107ae9e3c0632d25600b": {
+    "ts": 1796793662.4096942,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "允許加密貨幣與私募股權進入退休基金，增加市場資金流動性。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "開放退休基金投資限制→資金流入新興資產→推升整體市場估值與流動性",
+          "exposure": "整體金融市場、加密貨幣資產與私募股權基金"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "implemented",
+          "reason": "阻擋對沙烏地分享核能技術的提案失敗，對大盤影響有限。",
+          "relevant": false,
+          "affected_channel": "需求",
+          "transmission": "政策允許技術出口→核能相關企業受惠→對整體大盤傳導不明顯",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "unknown",
+          "reason": "關於晶片政策言論的報導，缺乏明確新政細節。",
+          "relevant": false,
+          "affected_channel": "供應鏈",
+          "transmission": "政治言論討論→對半導體實質政策影響未定→對整體市場無直接傳導",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "unknown",
+          "reason": "評論文章討論晶片政策不確定性，無具體政策執行。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "政策不確定性討論→觀望情緒→對整體市場影響中性",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }

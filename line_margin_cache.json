@@ -2554,8 +2554,7 @@
       "margin_change": 159.0,
       "margin_balance": 27218.0,
       "short_change": null,
-      "short_balance": null,
-      "_cached_at": 1796780477.3088713
+      "short_balance": null
     },
     "2331": {
       "margin_change": -10.0,
@@ -4727,8 +4726,7 @@
       "margin_change": 59.0,
       "margin_balance": 9099.0,
       "short_change": -27.0,
-      "short_balance": 264.0,
-      "_cached_at": 1796780490.7484035
+      "short_balance": 264.0
     },
     "3712": {
       "margin_change": 10.0,
