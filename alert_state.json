@@ -1,18 +1,18 @@
 {
   "drop_alert": {
     "0050 元大台灣50": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
     },
     "2330 台積電": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "daily_alert_sent": false,
       "weekly_alert_sent": true,
       "alert_sent": true,
-      "alert_time": "2026-12-09T09:41:11.768197+08:00",
-      "trigger_day": -0.00939,
+      "alert_time": "2026-12-10T12:29:45.520995+08:00",
+      "trigger_day": -0.004717,
       "trigger_week": -0.102128
     },
     "3711 日月光投控": {
@@ -39,12 +39,12 @@
   },
   "interval_low": {
     "0050 元大台灣50": {
-      "last_check": "2026-12-09T13:20:43.883311+08:00",
-      "last_price": 90.44999694824219,
+      "last_check": "2026-12-10T12:28:50.133781+08:00",
+      "last_price": 91.30000305175781,
       "last_interval_low": 89.94999694824219,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-09"
+      "session_key": "2026-12-10"
     },
     "2330 台積電": {
       "last_check": "2026-12-09T13:21:29.654926+08:00",
@@ -85,7 +85,7 @@
   },
   "target_buy_point_alert": {
     "0050 元大台灣50": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "locked": false,
       "notified_at": "2026-09-07 11:59:19",
       "notified_score": 87
