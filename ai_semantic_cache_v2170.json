@@ -12647,5 +12647,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:9081c0cbb653e1d18ba5baa4": {
+    "ts": 1796894061.171006,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "Trump關稅暫緩減輕半導體關稅壓力。",
+          "relevant": true,
+          "affected_channel": "成本與需求",
+          "transmission": "關稅暫緩→半導體供應鏈成本降低→整體晶片市場信心回升",
+          "exposure": "半導體產業/SOXX/NVDA等權重股"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.75,
+          "policy_stage": "threat",
+          "reason": "貿易逆差擴大可能引發更嚴格的關稅或限制手段。",
+          "relevant": true,
+          "affected_channel": "出口與關稅成本",
+          "transmission": "貿易逆差創新高→引發未來對電腦與晶片更強烈的關稅報復風險→整體市場承受政策不確定性",
+          "exposure": "電子與半導體進口業者/整體美股市場"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "關稅暫緩短期釋放半導體類股壓抑情緒。",
+          "relevant": true,
+          "affected_channel": "估值與市場信心",
+          "transmission": "關稅暫緩公告→緩解高科技供應鏈斷鏈風險→市場資金回流半導體板塊",
+          "exposure": "半導體產業/SOXX/NVDA等權重股"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "implemented",
+          "reason": "傳統能源改革法案通過，對整體大盤影響中性。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "能源改革推動→傳統能源供給增加→對整體大盤傳導路徑不顯著",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
