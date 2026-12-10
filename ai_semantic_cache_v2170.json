@@ -12337,5 +12337,203 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:2219e2de08c8b671eb1f177e": {
+    "ts": 1796876957.0262973,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "implemented",
+          "reason": "能源改革通過，有利傳統與新興能源產業發展。",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "能源改革政策→鬆綁監管審批→整體能源產業與市場受益",
+          "exposure": "美股整體能源板塊（如 XLE）"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "paused",
+          "reason": "暫緩對半導體關稅，緩解晶片供應鏈壓力和成本疑慮。",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "暫緩關稅政策→降低供應鏈關稅負擔→半導體市場整體回升",
+          "exposure": "半導體產業標的（如 SOXX, NVDA）"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "implemented",
+          "reason": "參議院支持美沙核能協議，促進核能技術出口與合作。",
+          "relevant": true,
+          "affected_channel": "出口",
+          "transmission": "核能協議批准→擴大海外建置需求→核能及能源設備業者受益",
+          "exposure": "核能產業鏈及設備供應商（如 NLR, CCJ）"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "開放加密貨幣與私募股權進入退休基金，注入巨額資金流動性。",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "開放退休金投資政策→大幅增加機構資金流入→加密資產與私募股權估值提升",
+          "exposure": "加密貨幣市場與資產管理業者（如 BTC, COIN, KKR）"
+        }
+      ]
+    },
+    "provider": "gemini"
+  },
+  "news:2330:9fbc7c1195115a55e3af2bf0": {
+    "ts": 1796877009.3930366,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "reason": "外資買超台積電，籌碼面偏利多。",
+          "relevant": true
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "reason": "僅為零股成交量熱門榜，影響中性。",
+          "relevant": true
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.5,
+          "reason": "社群論壇討論且無具體實質數據，判定中性。",
+          "relevant": true
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.5,
+          "reason": "社群討論市場消息與輝達，對台積電影響未定。",
+          "relevant": true
+        }
+      ]
+    },
+    "provider": "gemini"
+  },
+  "final_v21826:2330:25ba18a4e1bd3eb4fa1e2e4f": {
+    "ts": 1796877043.622349,
+    "data": {
+      "recommendation": "🟡 等待更佳買點",
+      "confidence": 0.75,
+      "core": "基本面強勁但技術籌碼偏弱，建議等待止跌訊號。",
+      "fundamental_view": "ROE達35.37%、EPS成長54.32%，PEG僅0.86且低於歷史均值，長線具投資價值。",
+      "technical_view": "呈現空頭趨勢且跌破MA20與MA60，KD偏低，短期仍承受下壓。",
+      "chips_view": "法人20日大幅賣超逾1.13億股，籌碼面極為疲弱。",
+      "risk_view": "跌破短中期均線，法人持續賣超增加短期回檔風險。",
+      "news_view": "外資買超消息帶來些許利多，但社群訊息多為中性影響。",
+      "trump_view": "半導體暫緩關稅帶來正面效果，但貿易政策不確定性仍存。",
+      "macro_view": "利率環境偏負面，匯率表現偏正，總體環境多空交錯。",
+      "buy_view": "投資價值與買點分歧，長期基本面優異但當前買點建議等止跌不追價。",
+      "strengths": [
+        "獲利高成長且PEG具吸引力",
+        "ROE優異估值合理"
+      ],
+      "risks": [
+        "技術面呈空頭且跌破均線",
+        "法人20日持續大幅賣超"
+      ],
+      "conflict": "基本面獲利高成長與籌碼面法人大幅賣超及技術面空頭走勢之矛盾。",
+      "next_watch": [
+        "法人賣超是否收斂",
+        "RSI回升至40以上止跌訊號"
+      ],
+      "reason": "台積電基本面表現卓越，獲利與估值均具極佳吸引力。然而技術面已落入空頭且籌碼面受法人連續賣超拖累，建議投資人暫不追價，等待止跌訊號出現後再行佈局。"
+    },
+    "provider": "gemini"
+  },
+  "news:3711:805b2fe27cfe5b9497645b9c": {
+    "ts": 1796877058.0492334,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.5,
+          "reason": "僅為社群討論摘要，無實質消息。",
+          "relevant": true
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.8,
+          "reason": "CoWoS外溢效應帶動封測需求。",
+          "relevant": true
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 4,
+          "confidence": 0.9,
+          "reason": "盤中股價攻至漲停，表現強勢。",
+          "relevant": true
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.85,
+          "reason": "獲投信買超，法人資金進駐。",
+          "relevant": true
+        }
+      ]
+    },
+    "provider": "gemini"
+  },
+  "final_v21826:3711:02d3918f9ff00e8927205084": {
+    "ts": 1796877069.5776215,
+    "data": {
+      "recommendation": "🟡 等待更佳買點",
+      "confidence": 0.7,
+      "core": "基本面獲利成長但技術面呈空頭且法人持續賣超，宜等待止跌確認。",
+      "fundamental_view": "EPS成長達23.58%，評價相對合理，基本面具支撐。",
+      "technical_view": "股價跌破MA20與MA60，趨勢偏空，RSI為53.41仍未止跌。",
+      "chips_view": "20日三大法人賣超逾2萬張，籌碼面表現疲弱拖累股價。",
+      "risk_view": "面臨跌破均線與法人連賣風險，技術與籌碼面承壓。",
+      "news_view": "CoWoS外溢題材與投信買超帶來局部利多。",
+      "trump_view": "半導體關稅暫緩利多與貿易關稅疑慮相互抵銷。",
+      "macro_view": "美元匯率偏正面但利率傳導略壓抑評價。",
+      "buy_view": "投資價值中性偏好，但技術面未見止跌，暫不追價。",
+      "strengths": [
+        "EPS成長23.58%",
+        "低於自身歷史估值"
+      ],
+      "risks": [
+        "技術面呈空頭格局",
+        "三大法人20日大幅賣超"
+      ],
+      "conflict": "基本面獲利成長與技術面空頭、籌碼法人大賣產生強烈矛盾。",
+      "next_watch": [
+        "法人賣超是否收斂",
+        "股價能否重回MA20之上"
+      ],
+      "reason": "基本面展現成長力道，但技術面與籌碼面嚴重拖累股價。建議暫不追價，等待止跌訊號出現再行布局。"
+    },
+    "provider": "gemini"
   }
 }
