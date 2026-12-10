@@ -12535,5 +12535,61 @@
       "reason": "基本面展現成長力道，但技術面與籌碼面嚴重拖累股價。建議暫不追價，等待止跌訊號出現再行布局。"
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:e1807bb417bf1a24d5323432": {
+    "ts": 1796878032.3174744,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "關稅暫緩減輕半導體供應鏈短期成本壓力",
+          "relevant": true,
+          "affected_channel": "成本與供應鏈",
+          "transmission": "特朗普暫緩關稅→晶片產業成本壓力減輕→半導體市場整體信心回升",
+          "exposure": "全球半導體與AI晶片產業鏈標的"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "開放加密貨幣與私募基金進入退休基金放寬資金流動",
+          "relevant": true,
+          "affected_channel": "需求與資金流",
+          "transmission": "政策開放行政限制→退休資金流入新興資產→加密貨幣與私募基金市場估值上升",
+          "exposure": "加密貨幣、數字資產概念股及私募基金產業標的"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.75,
+          "policy_stage": "exempted",
+          "reason": "國防部設豁免條款削弱對本土稀土的政策保護強度",
+          "relevant": true,
+          "affected_channel": "需求與估值",
+          "transmission": "國防部研擬豁免條款→國防承包商可繼續採購外國礦物→本土稀土需求預期下滑",
+          "exposure": "美國本土稀土與關鍵礦物開採企業"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.75,
+          "policy_stage": "exempted",
+          "reason": "國防承包商豁免計畫降低本土關鍵礦物替代急迫性",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "行政命令給予國防承包商豁免→限制中國礦物效果打折→本土稀土廠商訂單預期減少",
+          "exposure": "MP Materials及美系稀土磁鐵供應商"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
