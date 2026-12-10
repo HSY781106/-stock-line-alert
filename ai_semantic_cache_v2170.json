@@ -12703,5 +12703,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:a36690d05e1cf9ac3292c58f": {
+    "ts": 1796915835.0439272,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "川普暫緩關稅減輕半導體供應鏈短期成本壓力",
+          "relevant": true,
+          "affected_channel": "成本与供應鏈",
+          "transmission": "川普暫緩關稅政策→降低半導體關稅衝擊→有利市場整體半導體產業",
+          "exposure": "半導體產業 ETF / 大型晶片股"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "暫緩關稅消息對晶片槓桿基金屬政策利多",
+          "relevant": true,
+          "affected_channel": "成本与估值",
+          "transmission": "暫緩關稅言論→半導體市場情緒回升→帶動槓桿晶片指數",
+          "exposure": "Direxion每日半導體看多3倍數ETF(SOXL)"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 1,
+          "confidence": 0.65,
+          "policy_stage": "announced",
+          "reason": "能源改革政策有助於放寬管制並提升產能",
+          "relevant": true,
+          "affected_channel": "供給与法規限制",
+          "transmission": "能源改革政策→放寬傳統能源開採限制→有利能源產業",
+          "exposure": "整體傳統能源與石油天然氣產業"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "確認關稅暫緩，對半導體板塊短期利多",
+          "relevant": true,
+          "affected_channel": "成本与市場情緒",
+          "transmission": "關稅暫緩政策→紓解科技股關稅疑慮→半導體板塊受惠",
+          "exposure": "半導體產業 ETF / 晶片股"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }

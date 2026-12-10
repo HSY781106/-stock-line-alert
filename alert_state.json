@@ -25,7 +25,7 @@
       "trigger_week": -0.127625
     },
     "QQQ": {
-      "date": "2026-12-04",
+      "date": "2026-12-10",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
@@ -63,12 +63,12 @@
       "session_key": "2026-12-10"
     },
     "QQQ": {
-      "last_check": "2026-12-04T21:42:22.116051+08:00",
-      "last_price": 672.1099853515625,
+      "last_check": "2026-12-10T23:17:46.397626+08:00",
+      "last_price": 647.4099731445312,
       "last_interval_low": 669.4099731445312,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-04"
+      "session_key": "2026-12-10"
     },
     "台灣加權指數": {
       "last_check": "2026-12-10T12:47:49.357306+08:00",
