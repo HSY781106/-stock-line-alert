@@ -12759,5 +12759,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:09dad6617de30722dc1ac950": {
+    "ts": 1796971609.4888926,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "關稅政策可能加重AI產業硬體成本壓力",
+          "relevant": true,
+          "affected_channel": "成本與供應鏈",
+          "transmission": "關稅政策→提高硬體進口成本→影響整體市場科技股估值",
+          "exposure": "美股科技與AI相關板塊"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "paused",
+          "reason": "暫緩關稅利多半導體與晶片供應鏈",
+          "relevant": true,
+          "affected_channel": "需求與估值",
+          "transmission": "暫緩關稅→降低供應鏈中斷風險→提振晶片股與整體市場信心",
+          "exposure": "半導體與晶片產業板塊"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "眾議院通過能源許可法案修正案並送交簽署",
+          "relevant": true,
+          "affected_channel": "成本與法規監管",
+          "transmission": "許可法案簡化流程→降低能源開發成本→利多整體能源市場與相關企業",
+          "exposure": "傳統與傳統替代能源板塊"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "paused",
+          "reason": "關稅暫緩減輕半導體板塊短期利空壓力",
+          "relevant": true,
+          "affected_channel": "估值與市場情緒",
+          "transmission": "關稅暫緩→市場對槓桿半導體ETF情緒轉佳→帶動市場科技板塊",
+          "exposure": "半導體槓桿基金與晶片板塊"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
