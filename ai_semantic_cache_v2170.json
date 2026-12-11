@@ -12815,5 +12815,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:e54481d001ffbc2337c109f9": {
+    "ts": 1796971936.14826,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "AI發展需求與全面關稅政策產生衝突，恐推升硬體成本。",
+          "relevant": true,
+          "affected_channel": "成本與需求",
+          "transmission": "關稅政策→進口科技硬體成本增加→壓抑整體科技市場估值",
+          "exposure": "科技產業與整體美股市場"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "paused",
+          "reason": "特朗普暫緩關稅，有利於半導體與AI供應鏈短期情緒復甦。",
+          "relevant": true,
+          "affected_channel": "供應鏈與估值",
+          "transmission": "關稅暫緩→供應鏈中斷風險降低→科技股市場情緒回升",
+          "exposure": "半導體與AI產業（如Nvidia等權值股）"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "announced",
+          "reason": "聚焦官員投資爭議，對總體市場實質經濟傳導有限。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "關稅宣佈→政治新聞討論→對大盤無直接產業傳導",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "眾議院通過能源許可改革法案送交簽署，有利傳統與新興能源開發。",
+          "relevant": true,
+          "affected_channel": "成本與供應鏈",
+          "transmission": "能源許可法案通過→簡化審批程序與降低監管成本→帶動能源板塊",
+          "exposure": "整體能源產業與基礎建設標的"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
