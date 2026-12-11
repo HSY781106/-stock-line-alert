@@ -12871,5 +12871,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:58cb47483cb3c542043ba465": {
+    "ts": 1796975822.2220223,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "Trump暫緩關稅，有利半導體與AI供應鏈情緒",
+          "relevant": true,
+          "affected_channel": "成本與供應鏈",
+          "transmission": "暫緩關稅政策→降低晶片供應鏈成本→利好整體半導體市場",
+          "exposure": "整體半導體與AI產業標的"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "眾議院通過能源許可法案送交簽署，利好傳統能源開發",
+          "relevant": true,
+          "affected_channel": "審批流程與營運成本",
+          "transmission": "通過許可法案→加速能源項目審批與建設→提升傳統能源與基建產業獲利",
+          "exposure": "美國傳統能源與油氣開採產業標的"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "關稅暫緩緩解晶片業利空壓力",
+          "relevant": true,
+          "affected_channel": "市場情緒與估值",
+          "transmission": "關稅暫緩→市場情緒改善→推升槓桿半導體ETF與整體市場",
+          "exposure": "槓桿半導體指數與相關晶片股標的"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "關稅暫緩政策降低貿易摩擦風險",
+          "relevant": true,
+          "affected_channel": "貿易與供應鏈",
+          "transmission": "暫緩關稅→減少科技業關稅壁壘→支撐半導體板塊估值",
+          "exposure": "整體半導體產業標的"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
