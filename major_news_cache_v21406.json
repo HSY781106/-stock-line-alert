@@ -338,9 +338,19 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-12-11T14:47:29.587235+08:00",
-    "adjustment": 0,
+    "fetched_at": "2026-12-12T00:15:26.097316+08:00",
+    "adjustment": -2,
     "events": [
+      {
+        "title": "【即時新聞】AI狂潮引爆華爾街資金排擠效應！比特幣慘遭血洗重挫25%，Invesco QQQ Trust(QQQ)遇挑戰 - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "date": "2026-12-03T22:02:31+08:00",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUhSWkpfcTUxdTg3R3VPNHJxbEZXSkRyT0RmYklfMnQzcEVrUjRzNlp0Y0NUcms5TXlIYkQ4SXVEUXJhb1FseUNxaGtlcW5wXzFDRl8yLWRaU1EzZW9OT3RfQjJiUmw1aGFNQVB1MERuOFBiWG9xUUpRYlF1dzQ5RHR1MUhEUWpkVy1PSjJENkI?oc=5",
+        "raw_adjustment": -5,
+        "adjustment": -2,
+        "label": "股價重大下跌",
+        "status": "重大負面事件"
+      },
       {
         "title": "QQQ Invesco QQQ Trust Series I - 12/7 美股23小時交易開跑👍 - 股市爆料同學會 - CMoney",
         "source": "CMoney",
@@ -356,6 +366,16 @@
         "source": "TradingView",
         "date": "2026-12-01T09:44:58+08:00",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdrcWVhZ1hiX2ZqRy1vS29jSlprWW9rbUszVFdCYlV2NHFwTFR1bnYwa19aZ0E3X0M3VGVuQl9QclhqRHZNcl9BNzFETjBobHdLR3I3WXF4WGFLdnlZOFhDVmd3aHUxYVM4Rk9vS0RhQU42bWVsaXkxWmdORlhUeGU3TDNGMmk3T1ZNLXBCUE5zUnM?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "Anthropic即將納入納指100 對QQQ投資者意味著甚麼？ - HK MoneyClub",
+        "source": "HK MoneyClub",
+        "date": "2026-12-02T18:36:02+08:00",
+        "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTXYtYVVVN21YZk9sUS11YVBvZDJmS1Q0bVlwTjBsdzJCaE1Kd1VVSVJhU2FveVkxcjkxeC1EbzVvZVJWZnFNeFgxdVRNSlJoejRHVUgteWdZeDN6V3pOYWJveG5FY2Q4cjlfR1IxZ1h1OGs0ZzktTFdMRHd5UGFpMkxEb3doejV1ZFFQSk05eUZhVjZwZFJNRzBLNUdwR3pJckdFcnVteVN4OU1nZ1lGSnAtYVJ5SVNuWklSU0NERXBfRFdic3RVV2JBQ3A4QWdGUC1HUFBoZllhamdmMjBmLTNwVlFYUF96WlJyOFhOOS15UDVSeV9XMTRwN1lyYUhBQnN4SHh3N3NDX0tDZmFyRXRkSThYNHZTUGNzR0NtRG95LVU1MXh3?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -396,26 +416,6 @@
         "source": "Moomoo",
         "date": "2026-12-08T19:31:56+08:00",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3VlTm5NajN0OGVKcm9abUtxOWQ0SC1oLWNqbnhMUVN1cm5XWml5S3BibkxVdG9UT1JKUU5vOW5yMkQ4S0M5dG1MRktCdGtsMlZLWWQ3SlBqWWFySDFqbld4S1dwcW9COGxYWEl6VEtuY1JiZlQ2MERhb1MyWHF3V2YtdUFVVzIwUGZvdWFHRjhieXVDSVRMMTRpSmlLWkNkdklHcHVsaFd3Wk1vNjM2T2FMajZNTm9JYnc?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "納指100ETF-Invesco QQQ Trust(QQQ)股價、新聞、報價和圖表 - Moomoo",
-        "source": "Moomoo",
-        "date": "2026-12-10T15:27:47+08:00",
-        "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNa3RjNjdPNWFwbVJRLWNKWndfLW1xUzNFbjZ6NHhFY3V1akc0Nk9xNW9pVEJLQ1ltajRScS1WMHBaN1ZHaWJnLTY5MmgxV3llTHYtNjFJQ0ZFZFRVeHNDcXllbElYbGIxaEJjREFMbDMwVjI2NVpsNEliQzMyRmVhOVlqZ1FqdF9reXg0TW5ienN3bnV5c2hBUVJxOGpPTl9LUU1pN20wbEVRSzRETHU5dHpOdExBdXZ3SkdrYV93NFVqdkQ4eTE5bktDWi1zbjltX081Nzcyc1BxVmppUUlvRWtMLThZZVBIMFp2NERGeTg1WllNbFlTUk9vM3hYN2JBY2J1ZzUzUWZGRHVFY2JtX1ZPTldKNGJCOTh3Z2Z5UWdlRHJCd0UxRDlzU2tUbmxqSHF2WENkQVFBYXljQ2RUTkJ2RU43a3lycmJYU1FwVFFKdml3djV",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "Invesco QQQ Trust R (NDQ.HA) 股價、新聞、報價和記錄 - Yahoo 財經",
-        "source": "Yahoo 財經",
-        "date": "2026-12-11T02:26:49+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Nb2x6UFhiOVlaazVwdGtBYnNUYlhNVHBKdDVSMGFJRXcxdDdVQTZ4V283YzVFOGpaZjZEeG9aaWR5ZjRTNjRGeVdHTHAta09NUlBaeDNDLVBJMmhrVzRadkhILS0?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
