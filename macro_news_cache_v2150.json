@@ -1,5 +1,5 @@
 {
-  "cached_at": 1797058134.7519426,
+  "cached_at": 1797072929.946454,
   "data": {
     "items": [
       {
@@ -9,14 +9,6 @@
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "negative",
         "reason": "緊縮／景氣風險"
-      },
-      {
-        "title": "What is happening with US interest rates and the economy? - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQXVLYjJab1F4NDZ6T2h3WV81UkdLa0c1VjZILWQ2RC1MRTk2YkYzWVVuNXZIS2g1RFNEOF92Wmc1bTE0YUUxcVVya1UxVVZsU3RpZTNHcVl1bUk?oc=5",
-        "published": "Wed, 09 Dec 2026 21:05:59 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
       },
       {
         "title": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
@@ -30,6 +22,14 @@
         "title": "Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2dUbU9GWFFhZFFUX0NPOXVDazF6SWpkZURXLVMwcU95RFV5dkc0aWZaZGlyaWVvTEZMMzAtaHNHa3d0b3BXS3d4WHR5ZnplZHdZUm9qM3c3MEp1T2N5WjB4WWtNcjkzVmgycU1EcnFFRHFFQUhaeUV2NkxIY2R3cVRTdWk2aUl3ajBMbXBfa2tkY0ZaT015M05WSTloTXROZlJQVEg3VmdrZFZIUGfSAbMBQVVfeXFMTXZvM1BiUEV5bmhmdzdDbkY4WGJpa1JlaEpRVHRWZUo4TkFha2hscWJtbXNrek5rdHY1NzZyUHhwT2x4VEktaFpJNVByblFPWnAyUjRVTmxFdnpTT2E2dEMzNEdtb0tna0p5RDFSOHZheFhKOWl5VVZyX3Uzd1lvc2lrNnlIN0piRUpLczlyblRTZEJ6ZThHaUZKSGtDQlNsMkRscHpqdWNUR0VjMThaSS1pVXc?oc=5",
         "published": "Thu, 10 Dec 2026 12:21:44 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
+        "title": "What is happening with US interest rates and the economy? - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQXVLYjJab1F4NDZ6T2h3WV81UkdLa0c1VjZILWQ2RC1MRTk2YkYzWVVuNXZIS2g1RFNEOF92Wmc1bTE0YUUxcVVya1UxVVZsU3RpZTNHcVl1bUk?oc=5",
+        "published": "Wed, 09 Dec 2026 21:05:59 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "neutral",
         "reason": "中性／待確認"
@@ -99,7 +99,7 @@
         "reason": "中性／待確認"
       }
     ],
-    "updated_at": "2026-12-12T14:48:55.211952+08:00",
+    "updated_at": "2026-12-12T18:55:30.470583+08:00",
     "errors": []
   }
 }

@@ -13059,5 +13059,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:cf26e67adae3d8e1443fee39": {
+    "ts": 1797072902.628266,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "美沙核能協議暫緩，涉及中東地緣政治條件",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "核能政策暫緩→中東地緣不確定性→整體市場情緒中性",
+          "exposure": "整體金融市場與核能產業標的"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "政府考慮暫緩沙烏地核能交易",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "政策評估暫緩→影響核能出口預期→市場整體情緒中性",
+          "exposure": "核能供應鏈與全球市場"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "因以色列關係擱置美沙核能合作",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "地緣政策卡關→核能技術轉移受阻→市場波動有限",
+          "exposure": "核能科技與大盤市場"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "paused",
+          "reason": "將美沙核協議與以沙關係正常化掛鉤",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "談判附帶條件→減緩核能協議推進速度→對大盤影響中性",
+          "exposure": "中東概念股與核能產業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
