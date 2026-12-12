@@ -338,7 +338,7 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-12-12T00:15:26.097316+08:00",
+    "fetched_at": "2026-12-12T14:48:28.795309+08:00",
     "adjustment": -2,
     "events": [
       {
@@ -366,16 +366,6 @@
         "source": "TradingView",
         "date": "2026-12-01T09:44:58+08:00",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdrcWVhZ1hiX2ZqRy1vS29jSlprWW9rbUszVFdCYlV2NHFwTFR1bnYwa19aZ0E3X0M3VGVuQl9QclhqRHZNcl9BNzFETjBobHdLR3I3WXF4WGFLdnlZOFhDVmd3aHUxYVM4Rk9vS0RhQU42bWVsaXkxWmdORlhUeGU3TDNGMmk3T1ZNLXBCUE5zUnM?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "Anthropic即將納入納指100 對QQQ投資者意味著甚麼？ - HK MoneyClub",
-        "source": "HK MoneyClub",
-        "date": "2026-12-02T18:36:02+08:00",
-        "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTXYtYVVVN21YZk9sUS11YVBvZDJmS1Q0bVlwTjBsdzJCaE1Kd1VVSVJhU2FveVkxcjkxeC1EbzVvZVJWZnFNeFgxdVRNSlJoejRHVUgteWdZeDN6V3pOYWJveG5FY2Q4cjlfR1IxZ1h1OGs0ZzktTFdMRHd5UGFpMkxEb3doejV1ZFFQSk05eUZhVjZwZFJNRzBLNUdwR3pJckdFcnVteVN4OU1nZ1lGSnAtYVJ5SVNuWklSU0NERXBfRFdic3RVV2JBQ3A4QWdGUC1HUFBoZllhamdmMjBmLTNwVlFYUF96WlJyOFhOOS15UDVSeV9XMTRwN1lyYUhBQnN4SHh3N3NDX0tDZmFyRXRkSThYNHZTUGNzR0NtRG95LVU1MXh3?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -416,6 +406,16 @@
         "source": "Moomoo",
         "date": "2026-12-08T19:31:56+08:00",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3VlTm5NajN0OGVKcm9abUtxOWQ0SC1oLWNqbnhMUVN1cm5XWml5S3BibkxVdG9UT1JKUU5vOW5yMkQ4S0M5dG1MRktCdGtsMlZLWWQ3SlBqWWFySDFqbld4S1dwcW9COGxYWEl6VEtuY1JiZlQ2MERhb1MyWHF3V2YtdUFVVzIwUGZvdWFHRjhieXVDSVRMMTRpSmlLWkNkdklHcHVsaFd3Wk1vNjM2T2FMajZNTm9JYnc?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "納指100ETF-Invesco QQQ Trust(QQQ)股價、新聞、報價和圖表 - Moomoo",
+        "source": "Moomoo",
+        "date": "2026-12-09T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQLWdaQ3ZzX1F6WXNKQXF0emlTSWs2NmN0c3JtUDdQVW1JX0pVaFVQSlZtT0N1QldYT0xmNkNFZUotNkRiVEdhdGZXLWNOZTk0dTNvZFNFTnRSR2lELUFGajZNWS02NXRfVU5JN21xd3AyWG84dmxEbk1aak1xei1ObEpMYU1IVHM0TVhUc1VqZjhwOTBOTHRmaENJU3NWTHpEME9lcFlfSlpaV1ZUVFkyZUVfNHEtUWk3dDVyNXgyaE1aNVBIZ1dicDg2VmhHZXc5YkZLOTRSMHcyVDFqclYxcEtDSl9lY1ZOZGhxbzRGTW1jSVpON0JXUFItcDZqMjRLT0ZjRDJuSVUzN1B3NXRCR3B3X1RCTDJlbHRKdTlnNDBUVk1VWmQtdUN2NWo?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",

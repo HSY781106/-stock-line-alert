@@ -12947,5 +12947,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:411d2e7b105c7203771ed284": {
+    "ts": 1797058108.7630336,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "沙烏地核能協議涉及地緣政治與外交條件，對整體大盤無直接影響。",
+          "relevant": false,
+          "affected_channel": "需求",
+          "transmission": "政策談判→外交政策→大盤無直接傳導",
+          "exposure": "整體市場無直接具體曝險"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "unknown",
+          "reason": "針對競選言論之事實查核，非具體政策宣示。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "政治言論→市場情緒→大盤無實質傳導",
+          "exposure": "整體市場無直接具體曝險"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.85,
+          "policy_stage": "paused",
+          "reason": "川普暫緩關稅減輕半導體與整體市場利空壓力。",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "暫緩關稅→降低供應鏈關稅成本→市場整體信心回升",
+          "exposure": "科技股與半導體產業佔比高的整體市場市場權重標的"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.85,
+          "policy_stage": "paused",
+          "reason": "關稅暫緩政策利好半導體供應鏈，提振股市整體氣氛。",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "關稅暫緩→減輕半導體貿易障礙→激勵整體大盤表現",
+          "exposure": "半導體與高科技類股整體市場權重標的"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }

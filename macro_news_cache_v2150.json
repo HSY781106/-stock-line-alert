@@ -1,5 +1,5 @@
 {
-  "cached_at": 1797005752.5802867,
+  "cached_at": 1797058134.7519426,
   "data": {
     "items": [
       {
@@ -9,14 +9,6 @@
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "negative",
         "reason": "緊縮／景氣風險"
-      },
-      {
-        "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaS1QZmo2dHVONTN1X2dCRVFWNzI5cDdIRkdzSFRrWGVqM3VnWE81OGZCeGltVlBQNk1ZWFFqbTVMYmhvd29ST095bl9LZU9pdHQ5QU9lZkoyT0FWWmo2SFVuSXd6ZEt4SllQQXNUVzJlNVVzX0hpejh0cWFTNFFoR2RDM01xS3lqeHRJMWdn?oc=5",
-        "published": "Wed, 09 Dec 2026 03:09:29 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "positive",
-        "reason": "寬鬆／景氣改善"
       },
       {
         "title": "What is happening with US interest rates and the economy? - BBC",
@@ -51,6 +43,14 @@
         "reason": "中性／待確認"
       },
       {
+        "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaS1QZmo2dHVONTN1X2dCRVFWNzI5cDdIRkdzSFRrWGVqM3VnWE81OGZCeGltVlBQNk1ZWFFqbTVMYmhvd29ST095bl9LZU9pdHQ5QU9lZkoyT0FWWmo2SFVuSXd6ZEt4SllQQXNUVzJlNVVzX0hpejh0cWFTNFFoR2RDM01xS3lqeHRJMWdn?oc=5",
+        "published": "Wed, 09 Dec 2026 03:09:29 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "positive",
+        "reason": "寬鬆／景氣改善"
+      },
+      {
         "title": "Fed Raises Interest Rates Despite Trump’s Call for a Cut - Time Magazine",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTJnLXA5T1NpTGF3X3lFTnJqT0RFdnVkQl9nMm9kUFI3MFM1UDNpcUZybzVvaVpOM05oWF9sQk9SVjdBWE55U3lmaUh1MFJpd0dlZThGdnpUR25JSkJtNFlsNGxxMzdJR0ZPTkp5RWpUWmdfRXkxRTQzYmRhclVBME51RTJBeHpPcjhTaFFhRTZjTmhz?oc=5",
         "published": "Thu, 10 Dec 2026 02:50:00 GMT",
@@ -83,23 +83,23 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "How to Read US Economic Data: Putting Payrolls, Inflation and GDP Together - Longbridge",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYmZHSzlZRldFLVZKVGZWSjNzN2haclJQajZOMS1jU3RFcXFsc3FDY3Z6UkRhTnhoWklLN3VveGNvVWRpS3BTRTUtUzMzcTVrSjZ3dWlPQUc0S1ZzNkZ0Z0FIcjJlNUw1UzJmWTlCeDRFTFBKQnN6T3BfazBMbEgwblhkY1NwWVpISm4tMENOVk1STHBoLWJmcDdVWUN5MWR1aS13dzJfbWwyWGwxT2NDdWpfV28tWGNFdFdsRjZ6NUV3bTJtZkNB?oc=5",
-        "published": "Wed, 09 Dec 2026 07:24:44 GMT",
-        "query": "US CPI jobs GDP Treasury yields economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
-      },
-      {
         "title": "VIEW Fed unanimously raises rates; Treasury yields pull back - Reuters",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
         "published": "Wed, 09 Dec 2026 22:21:45 GMT",
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
+      },
+      {
+        "title": "FX Daily Snapshot - MUFG Research",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yMnhsVGFSNjZfTGFkcHRHSmhoZzZGS1E1d3ZGWWZFejZzZU1yM0Z2TTRZZnZVSzNyN21Ud2pmTVp4SGxmbU1fZEJxQ1lKUTZ1blR3bnE1ejZ2cDRuV0NLd3dUamFneDVHaXk5NGhoYVR5azNFMkE?oc=5",
+        "published": "Mon, 07 Dec 2026 07:57:42 GMT",
+        "query": "US CPI jobs GDP Treasury yields economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
       }
     ],
-    "updated_at": "2026-12-12T00:15:53.132722+08:00",
+    "updated_at": "2026-12-12T14:48:55.211952+08:00",
     "errors": []
   }
 }
