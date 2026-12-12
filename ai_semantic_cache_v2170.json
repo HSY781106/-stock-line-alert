@@ -13003,5 +13003,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:46699a12243731c9b0c0d0e4": {
+    "ts": 1797062580.5052226,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "沙國核能交易與以色列關係掛鉤，對大盤無直接影響。",
+          "relevant": false,
+          "affected_channel": "地緣政治",
+          "transmission": "川普外交政策調整→中東地緣政治與核能合作→對整體市場無直接傳導",
+          "exposure": "整體美股市場（無直接顯著影響）"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "unknown",
+          "reason": "此為政見與前政府競逐言論，尚未形成新具體政策。",
+          "relevant": false,
+          "affected_channel": "產業政策",
+          "transmission": "政治言論→AI與半導體政策討論→大盤維持觀望",
+          "exposure": "半導體與AI產業（暫無政策實質變動）"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "paused",
+          "reason": "關稅暫緩減輕半導體與供應鏈關稅壓力，有利大盤。",
+          "relevant": true,
+          "affected_channel": "成本與供應鏈",
+          "transmission": "川普關勢暫緩政策→降低科技供應鏈關稅成本→提升大盤與科技股估值",
+          "exposure": "科技股與半導體產業標的（如NVDA）"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "paused",
+          "reason": "關稅暫緩直接減輕科技業貿易威脅，支撐大盤走勢。",
+          "relevant": true,
+          "affected_channel": "成本與市場情緒",
+          "transmission": "關稅暫緩政策生效→緩解市場貿易戰擔憂→帶動大盤整體風險偏好",
+          "exposure": "整體美股市場與半導體類股"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
