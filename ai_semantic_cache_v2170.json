@@ -13135,5 +13135,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:d9008aeb06478334cb39e5eb": {
+    "ts": 1797332401.9186742,
+    "data": {
+      "items": [
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 1,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "推動美油輸往中國",
+          "relevant": true,
+          "affected_channel": "出口",
+          "transmission": "美國油輸往中國→中國需求上升→美國油價上漲",
+          "exposure": "受益於油價上漲"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
