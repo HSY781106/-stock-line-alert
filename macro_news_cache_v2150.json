@@ -1,5 +1,5 @@
 {
-  "cached_at": 1797332428.8863592,
+  "cached_at": 1797347929.3553963,
   "data": {
     "items": [
       {
@@ -11,20 +11,20 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "WATCH: Fed chair Warsh holds news conference after key interest rate hike - PBS",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWVXc3J1eTZPWFp3NlNBbFRVS1dRZkJOUy1RUkw1dlpMU3paWDNwcW53WGNwX29TN29QR2lFaF9adDUtU3A3bEp3MGl6bTc2LU1YWXR4MmY4U0VJT3RnRlBBOWp3MFNaOWdpU1luTlBHR1lLQ0owcmNIMGFVM0M0THNwbmxUMURfYlpYNDI1SC02Vm1PSVhsRmI4OHNEanFFakNWXy1kNm9nY0MzdGlYTGlIR25mWld4R0h0dEFCOTA?oc=5",
-        "published": "Tue, 08 Dec 2026 20:47:32 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "negative",
-        "reason": "緊縮／景氣風險"
-      },
-      {
         "title": "Fed raises interest rates for second time in 2026, signals two more in 2027 - U.S. Bank",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHE2X3NqMTh3SDJDcXAyMlBMcE96b2xIc3BBSTJvNXA1WFZuSHlpanRkMnlJdjNYZUdONHVqT3g5VXZONm02UGRzTjVLSU11bldvdHktMjVOVHBrdnYya3RCS0c1TFp1Zl9lX1dDQUhaTTVMM2wzeFlvNGFYNktiVEl2dk50aWhUU3diQUFYaVh1OXpQRnZPdDN5LTdycndSRDVOdw?oc=5",
         "published": "Wed, 09 Dec 2026 08:00:00 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "neutral",
         "reason": "中性／待確認"
+      },
+      {
+        "title": "WATCH: Fed chair Warsh holds news conference after key interest rate hike - PBS",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWVXc3J1eTZPWFp3NlNBbFRVS1dRZkJOUy1RUkw1dlpMU3paWDNwcW53WGNwX29TN29QR2lFaF9adDUtU3A3bEp3MGl6bTc2LU1YWXR4MmY4U0VJT3RnRlBBOWp3MFNaOWdpU1luTlBHR1lLQ0owcmNIMGFVM0M0THNwbmxUMURfYlpYNDI1SC02Vm1PSVhsRmI4OHNEanFFakNWXy1kNm9nY0MzdGlYTGlIR25mWld4R0h0dEFCOTA?oc=5",
+        "published": "Tue, 08 Dec 2026 20:47:32 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "negative",
+        "reason": "緊縮／景氣風險"
       },
       {
         "title": "US Fed raises interest rates despite extraordinary Trump pressure - AFP.com",
@@ -51,14 +51,6 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-        "published": "Thu, 10 Dec 2026 05:09:36 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
-      },
-      {
         "title": "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWgwSEkxNUd6X3IzMmFqN2J1cURGSjhlOXZxdGhNUUVyNDlBaUtGUFdNVHVmbFNHT0ZwbWkzbnp5VXdOWEc1SEZzMkk5cmlqY2lVLUVFN1otNmc3NkNZdVVjcFAxdUtBZ0R1bDhnalZEbjVyRlBKZ1FFZFdaakZXRzI4Wjd3S1gzV01XZ2phSEZTNG8?oc=5",
         "published": "Wed, 09 Dec 2026 21:42:00 GMT",
@@ -67,10 +59,10 @@
         "reason": "緊縮／景氣風險"
       },
       {
-        "title": "Weekly market commentary - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
-        "published": "Tue, 15 Dec 2026 01:09:37 GMT",
-        "query": "US CPI jobs GDP Treasury yields economy",
+        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+        "published": "Thu, 10 Dec 2026 05:09:36 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
         "direction": "neutral",
         "reason": "中性／待確認"
       },
@@ -83,9 +75,9 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "How to Read US Economic Data: Putting Payrolls, Inflation and GDP Together - Longbridge",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYmZHSzlZRldFLVZKVGZWSjNzN2haclJQajZOMS1jU3RFcXFsc3FDY3Z6UkRhTnhoWklLN3VveGNvVWRpS3BTRTUtUzMzcTVrSjZ3dWlPQUc0S1ZzNkZ0Z0FIcjJlNUw1UzJmWTlCeDRFTFBKQnN6T3BfazBMbEgwblhkY1NwWVpISm4tMENOVk1STHBoLWJmcDdVWUN5MWR1aS13dzJfbWwyWGwxT2NDdWpfV28tWGNFdFdsRjZ6NUV3bTJtZkNB?oc=5",
-        "published": "Wed, 09 Dec 2026 07:24:44 GMT",
+        "title": "Weekly market commentary - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+        "published": "Tue, 15 Dec 2026 01:09:37 GMT",
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
@@ -93,13 +85,21 @@
       {
         "title": "Provincial Economic Forecast - TD Economics",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Mi1JV092cDdoS2ZmejhqczhCWmlhTkZMaW9GdmthRUd0ZVRqcDd1RGdzOFBsTUJocjhZcnYySmgwQ2JWU2Y4T24xeUtUNXhwT0VNQ2E0UjdFNm5vSExqemlFWQ?oc=5",
-        "published": "Tue, 15 Dec 2026 02:20:10 GMT",
+        "published": "Tue, 15 Dec 2026 11:23:28 GMT",
+        "query": "US CPI jobs GDP Treasury yields economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
+        "title": "Fed unanimously raises rates; Treasury yields pull back - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
+        "published": "Wed, 09 Dec 2026 21:07:41 GMT",
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
       }
     ],
-    "updated_at": "2026-12-15T19:00:29.458504+08:00",
+    "updated_at": "2026-12-15T23:18:49.935394+08:00",
     "errors": []
   }
 }

@@ -13231,5 +13231,25 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:3aaf0e829b3e339d64d167bd": {
+    "ts": 1797347903.6957521,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "unknown",
+          "reason": "未見直接政策影響",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "無具體政策→能源產業→市場",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
