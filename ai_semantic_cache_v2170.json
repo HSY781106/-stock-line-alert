@@ -13155,5 +13155,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:0ec73175f44ae1fa910efc0c": {
+    "ts": 1797332624.4742572,
+    "data": {
+      "items": [
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "尋求美油運往中國",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "政策→能源產業→美油運輸成本下降",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
