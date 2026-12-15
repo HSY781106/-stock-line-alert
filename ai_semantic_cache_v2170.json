@@ -13175,5 +13175,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:1c9a2cebcd1c5ee78a9ba666": {
+    "ts": 1797337792.782007,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "considering",
+          "reason": "川普主張增加傳統能源生產並推動AI發展，利好大盤能源與科技板塊。",
+          "relevant": true,
+          "affected_channel": "需求與投資",
+          "transmission": "倡導能源與AI政策→提升相關資本支出與供給→帶動整體市場信心",
+          "exposure": "整體美股市場，特別是能源與科技巨頭"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.65,
+          "policy_stage": "implemented",
+          "reason": "特定公司獲得規則豁免涉及政治聯繫，對整體大盤影響有限。",
+          "relevant": false,
+          "affected_channel": "監管豁免",
+          "transmission": "個別企業獲豁免→單一公司受益→對大盤無顯著傳導",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "Trump Media轉向核融合屬於個股商業決策，對整體市場無實質影響。",
+          "relevant": false,
+          "affected_channel": "個股業務轉型",
+          "transmission": "單一企業宣佈新業務方向→個股波動→不影響整體大盤",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -1,
+          "confidence": 0.8,
+          "policy_stage": "threat",
+          "reason": "美中稀土戰略爭端未解，對供應鏈穩定度帶來不確定性。",
+          "relevant": true,
+          "affected_channel": "供應鏈風險",
+          "transmission": "中美稀土僵局持續→關鍵礦物供應風險高企→壓抑製造業與科技業估值",
+          "exposure": "高科技製造業與電動車產業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
