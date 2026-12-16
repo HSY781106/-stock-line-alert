@@ -13383,5 +13383,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:11ae83a0be1878d15cf80443": {
+    "ts": 1797413301.2246647,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "消息指川普對擴大晶片出口持開放態度，利好半導體類股。",
+          "relevant": true,
+          "affected_channel": "出口與需求",
+          "transmission": "開放晶片出口政策→擴大中國市場需求→帶動整體半導體市場估值與營收",
+          "exposure": "美股大盤、費城半導體指數、NVDA、AMD等晶片股"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "川普向習近平表達願擴大晶片出口，緩解科技管制擔憂。",
+          "relevant": true,
+          "affected_channel": "出口與供應鏈",
+          "transmission": "美中外交表態→放寬科技出口管制→提升半導體產業出口動能",
+          "exposure": "美股大盤、科技股指數、晶片出口供應鏈"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 1,
+          "confidence": 0.7,
+          "policy_stage": "threat",
+          "reason": "推動能源增產政策立場符合預期，市場已部分反應。",
+          "relevant": true,
+          "affected_channel": "供給與成本",
+          "transmission": "能源增產政策→增加原油供給→壓低通膨但影響石油業利潤率",
+          "exposure": "美股大盤、能源類股（XLE）、原油期貨"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "unknown",
+          "reason": "回顧過去油價決策，對當前大盤影響有限。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "歷史言論評論→無立即政策變動→對整體市場影響中立",
+          "exposure": "美股大盤、整體能源市場"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
