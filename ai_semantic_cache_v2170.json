@@ -13439,5 +13439,25 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:66abe69e104aed502d9447e8": {
+    "ts": 1797423148.2922888,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.8,
+          "policy_stage": "threat",
+          "reason": "未解決關稅導致市場不確定",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "關稅→稀土供應成本上升→市場價格上升",
+          "exposure": "受影響"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
