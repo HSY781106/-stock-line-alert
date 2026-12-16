@@ -13271,5 +13271,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:0ede0827e66f11e9d528609b": {
+    "ts": 1797403824.409467,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "推動增加能源生產有利傳統能源產業供給與營運規模。",
+          "relevant": true,
+          "affected_channel": "需求與供給",
+          "transmission": "川普支持能源開發政策→推動美國油氣產量增加→整體能源市場與相關供應鏈受惠",
+          "exposure": "傳統能源產業、油氣探勘與開採業者"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.5,
+          "policy_stage": "unknown",
+          "reason": "提及油價歷史決策的評論，對目前整體市場影響有限。",
+          "relevant": true,
+          "affected_channel": "估值與預期",
+          "transmission": "過去政策言論→市場情緒波動→對整體市場無直接傳導",
+          "exposure": "整體能源市場標的"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.65,
+          "policy_stage": "considering",
+          "reason": "放寬對華AI晶片銷售可增加美國晶片巨頭出口營收。",
+          "relevant": true,
+          "affected_channel": "出口與需求",
+          "transmission": "主張放寬出口管制→科技與半導體業者增加對華銷售→提升科技板塊獲利與估值",
+          "exposure": "半導體龍頭、AI晶片供應商與科技板塊ETF"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "中美原油與燃料交換倡議有利於緩和貿易緊張並促進出口。",
+          "relevant": true,
+          "affected_channel": "出口與供應鏈",
+          "transmission": "提議雙邊能源交換→促進美國原油與煉油產品出口→提升能源產業營運前景",
+          "exposure": "美股能源板塊、煉油業與油輪運輸業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
