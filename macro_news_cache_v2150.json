@@ -1,5 +1,5 @@
 {
-  "cached_at": 1797403849.6245959,
+  "cached_at": 1797404319.7912252,
   "data": {
     "items": [
       {
@@ -75,14 +75,6 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "How to Read US Economic Data: Putting Payrolls, Inflation and GDP Together - Longbridge",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYmZHSzlZRldFLVZKVGZWSjNzN2haclJQajZOMS1jU3RFcXFsc3FDY3Z6UkRhTnhoWklLN3VveGNvVWRpS3BTRTUtUzMzcTVrSjZ3dWlPQUc0S1ZzNkZ0Z0FIcjJlNUw1UzJmWTlCeDRFTFBKQnN6T3BfazBMbEgwblhkY1NwWVpISm4tMENOVk1STHBoLWJmcDdVWUN5MWR1aS13dzJfbWwyWGwxT2NDdWpfV28tWGNFdFdsRjZ6NUV3bTJtZkNB?oc=5",
-        "published": "Wed, 09 Dec 2026 07:24:44 GMT",
-        "query": "US CPI jobs GDP Treasury yields economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
-      },
-      {
         "title": "Weekly market commentary - BlackRock",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
         "published": "Mon, 14 Dec 2026 08:00:00 GMT",
@@ -91,15 +83,23 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "Are the Markets Really Ready for What the Fed Does Next? - tastylive",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYTFGRk9NWjFDLTFfWGd1RGZUZmNxbHV1aVY0TzFIUkxaa3JUSEpza1FOci1VdHhxNXYtakRBWDZKdXJ6TXlucGtabVZYRmcxenVpT0VhNTJQLWFaS1hOVlZBSkhDU25WajJaMmN6dDVmNmpURjRscWdNdGs1dlZnSkVKV21tTndqUmpGNzB0U28wbEJKWk1fRF9OZw?oc=5",
-        "published": "Wed, 09 Dec 2026 07:30:47 GMT",
+        "title": "How to Read US Economic Data: Putting Payrolls, Inflation and GDP Together - Longbridge",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYmZHSzlZRldFLVZKVGZWSjNzN2haclJQajZOMS1jU3RFcXFsc3FDY3Z6UkRhTnhoWklLN3VveGNvVWRpS3BTRTUtUzMzcTVrSjZ3dWlPQUc0S1ZzNkZ0Z0FIcjJlNUw1UzJmWTlCeDRFTFBKQnN6T3BfazBMbEgwblhkY1NwWVpISm4tMENOVk1STHBoLWJmcDdVWUN5MWR1aS13dzJfbWwyWGwxT2NDdWpfV28tWGNFdFdsRjZ6NUV3bTJtZkNB?oc=5",
+        "published": "Wed, 09 Dec 2026 07:24:44 GMT",
+        "query": "US CPI jobs GDP Treasury yields economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
+        "title": "VIEW Fed unanimously raises rates; Treasury yields pull back - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
+        "published": "Wed, 09 Dec 2026 22:21:45 GMT",
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
       }
     ],
-    "updated_at": "2026-12-16T14:50:50.153494+08:00",
+    "updated_at": "2026-12-16T14:58:40.355015+08:00",
     "errors": []
   }
 }
