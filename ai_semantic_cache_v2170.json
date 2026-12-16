@@ -13499,5 +13499,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:4d5a9f990b8443798b8dd173": {
+    "ts": 1797461732.157777,
+    "data": {
+      "items": [
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "特朗普支持加大美國晶片銷售",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "政策→半導體產業→市場需求上升",
+          "exposure": "受益"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
