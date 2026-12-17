@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1797538664.9402523,
+  "_cached_at": 1797551195.567611,
   "source": "TPEx/TWSE Industry Value Chain",
   "source_url": "https://ic.tpex.org.tw/company_chain.php",
   "cache_days": 30,
@@ -47566,6 +47566,24 @@
           "industry": "食品",
           "sub_industry": "營養食品",
           "date": "2026-12-02"
+        }
+      ]
+    },
+    "8058": {
+      "subindustries": [
+        "塑膠材料",
+        "塑化材料"
+      ],
+      "records": [
+        {
+          "industry": "連接器",
+          "sub_industry": "塑膠材料",
+          "date": "2026-12-18"
+        },
+        {
+          "industry": "醫療器材",
+          "sub_industry": "塑化材料",
+          "date": "2026-12-18"
         }
       ]
     }

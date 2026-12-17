@@ -1,5 +1,5 @@
 {
-  "cached_at": 1797458039.0207415,
+  "cached_at": 1797551175.0342162,
   "data": [
     {
       "code": "1101",
@@ -6335,7 +6335,7 @@
       "industry": "電腦及週邊設備業",
       "market": "TWSE",
       "symbol": "6166.TW",
-      "capital": 2177792570.0
+      "capital": 2181312570.0
     },
     {
       "code": "6168",
@@ -6623,7 +6623,7 @@
       "industry": "通信網路業",
       "market": "TWSE",
       "symbol": "6285.TW",
-      "capital": 4833910390.0
+      "capital": 4933090390.0
     },
     {
       "code": "6405",
@@ -6775,7 +6775,7 @@
       "industry": "光電業",
       "market": "TWSE",
       "symbol": "6477.TW",
-      "capital": 1237871960.0
+      "capital": 1240528940.0
     },
     {
       "code": "6491",
@@ -8000,6 +8000,14 @@
       "market": "TWSE",
       "symbol": "8046.TW",
       "capital": 6461654870.0
+    },
+    {
+      "code": "8058",
+      "name": "耐特",
+      "industry": "其他電子業",
+      "market": "TWSE",
+      "symbol": "8058.TW",
+      "capital": 688000000.0
     },
     {
       "code": "8070",
