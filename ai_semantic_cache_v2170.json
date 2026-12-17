@@ -13551,5 +13551,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:37cd04712dd29356580860af": {
+    "ts": 1797490896.8984354,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "特朗普可能放寬出口管制",
+          "relevant": true,
+          "affected_channel": "成本、需求",
+          "transmission": "特朗普放寬出口管制→半導體產業成本下降→美國芯片需求上升",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }

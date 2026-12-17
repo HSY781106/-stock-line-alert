@@ -1,7 +1,7 @@
 {
   "2330": {
-    "fetched_at": "2026-12-17T05:56:00.772325+08:00",
-    "adjustment": -6,
+    "fetched_at": "2026-12-17T15:02:06.169971+08:00",
+    "adjustment": -5,
     "events": [
       {
         "title": "2330 台積電 - 【即時新聞】輝達暫停向中國出貨對台積電與台股大跌的最新影響，外資狂砍！ - 股市爆料同學會 - CMoney",
@@ -12,26 +12,6 @@
         "adjustment": -5,
         "label": "股價重大下跌",
         "status": "重大負面事件"
-      },
-      {
-        "title": "2330 台積電 - 【即時新聞】美股晶片股重挫如何影響台股adr與台積電輝達股價，跌3%？ - 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-14T18:30:01+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkdnlBUThEVGZtejRfLWswX0lVTF9aTjdtMXFWMXcxZC1rNHd0RzJ5alN1WkZDTXhTdTFpRk0zaDdwOUVyd3JvX056RjE2LTlrRmtFMlUxLWw?oc=5",
-        "raw_adjustment": -5,
-        "adjustment": -4,
-        "label": "股價重大下跌",
-        "status": "重大負面事件"
-      },
-      {
-        "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、009816 凱基台灣TOP50、2330 台積電、00878 國泰永續高股息(1210)｜豐雲學堂2026 年 12 月 - 永豐金證券",
-        "source": "永豐金證券",
-        "date": "2026-12-10T15:28:47+08:00",
-        "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxOWGVOa1ZxUThuUFVSRGtPM2ZXUDZtUEp2YmladnU4bmxITVl6Y0p6aDJFZUxiTk9Wd3ZOM2Zja0tFbU5aZ0trdEx6QTNHUmw4WkU0VTV5Tjl0WUxORWxHTXByZ1JxMnlaQWlPVlRBY2s5RjlqYzI4T09KZ2tNaC01a1ZqQldlZVc1dHdFVGlfaHIzelJ0SW45SFJNNHFpUlRBX3VwVFZaeWo5SThpaFZXRjV1OElqam9yaUtVV0hKTmlpM1lhclJweHdPUE85SWRYZG83cTBQZEpEWGVaM2pCbmMxWnd5Nlg3U3l0SnE4aElrYjFPWVBEMnpMYzdNZDduVm9QZjRuRV9xRFZ4eU1nLTFNTnhRN0ZiWHBTZXZ6RDJhSDZBdHlVb09FQ0FRWFZKQ09uLWhnM3pEYkQ1TC0zNDl6ZExfTHNMWnB1QllwZEVxMlBfUnR",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
       },
       {
         "title": "台積電（2330）配息時間表｜一年配幾次？最後買進日怎麼看？ - 口袋證券",
@@ -54,30 +34,50 @@
         "status": ""
       },
       {
-        "title": "2330 台積電 - 輝達改只租不賣- 股市爆料同學會 - CMoney",
+        "title": "2330 台積電 - 大亞沈尚弘：台灣缺綠電 台電應會把台積電用電需求擺在第一位- 股市爆料同學會 - CMoney",
         "source": "CMoney",
-        "date": "2026-12-13T12:58:34+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5saHVmbmlZcDlBeURaRGdhQVNJX05yUFd1b3lRLWtST1QwNEpuUnoydDFlT2RzVGJMSkJHV3dQTEhVdkJyNmJKVk13c1dxQ1pyQk1UWFZFN1E?oc=5",
+        "date": "2026-12-14T16:00:44+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SZ0thTkJYRzViU1ZFZWgzVlVDa0U2aHhBaVpnU3hzdk82YTJhRVZSZ3RVWDZSTFlMUzhuclUwLVI0Mm02WnVsVU5fdDFra0pFRHc5d0ZzdGM?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
         "status": ""
       },
       {
-        "title": "2330 台積電 - 【即時新聞】台積電盤中股價跌破2000元！11月營收飆破5619億創新高- 股市爆料同學會 - CMoney",
+        "title": "2330 台積電 - 一早看了致伸跟美律要換股的新聞讓我想的當初東元也是因為這樣... - 股市爆料同學會 - CMoney",
         "source": "CMoney",
-        "date": "2026-12-14T13:11:15+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FMzlET3o0bmoxQ1NRanZwZm5Nb3d2R0hpdDdyaXA2S1ZwR3RwRTJnQkxXcU95TFd5Nk9KZVJ4SEpRa1JRU1dYMnlzamw3NGk0YzlhbS1RR3c?oc=5",
+        "date": "2026-12-15T09:16:08+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsczhTUW5fYWVYT19ZT0RxVzcyOUlfR1RtTXpyVVJsWkY1R3RJTWNORmo4Mnk3ME1GbmdleDk1UnFkM2Nob2ZWX2pqTkk3UEpldGR0MTFGUzQ?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
         "status": ""
       },
       {
-        "title": "【即時新聞】台積電(2330)早盤一度失守2000元大關！美股重挫引發科技賣壓 - CMoney",
+        "title": "2330 台積電 - 韓研究報告：台灣晶片產業貢獻GDP 成長為韓國2.5 倍 - 股市爆料同學會 - CMoney",
         "source": "CMoney",
-        "date": "2026-12-14T13:11:16+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kSHM4NXd5ejhzTDc4U2YxanB6Q1JrWGtyZGJtbkZpc0J0RmJ0bW03REExeWR6Zk83VFdYOVRnUThiUm9tMWhydGhLb1duVF9pVlF3QXNtOHM?oc=5",
+        "date": "2026-12-15T09:48:18+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UWUFmUHZ5VEVfWXFqbGd4aHZWX0xfYXNuTjZPbUxxa3ZXeVJlY2JITWpLdV96OTdOczZCMVpiZHNWNUJXWXFsaWw0SnczUzdPdWRDNFMzTko?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "2330 台積電 - 台股大V轉2047點史上第8！ 台積電帶頭衝權值4雄翻紅- 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "date": "2026-12-15T14:07:51+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oZlBLRllhM1pNWjNoN253X2xRa2lYLThKNnZhMWdIVmN6Znp4U2x6QmhENFBjVkVRZUVQelh3dVNnb1FYX2lrM2l3MmtGOGNPUnU5dUhwUFM?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "2330 台積電 - 【即時新聞】台積電隨台股大盤上演V型反攻，盤中順利站回2000元整數大關！ - 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "date": "2026-12-15T14:22:33+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82SXBMd2JkRE9NMnBkdzc5TGVmdHJVdnNQNUVLaldFTXB1dURHZGZTaFVqa2JoX3BlRDUxU2JpV1A3WGkwZlhrUmQ3clZwQlRtTHFKRE5QQ18?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -338,7 +338,7 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-12-17T05:56:09.560691+08:00",
+    "fetched_at": "2026-12-17T15:02:14.580561+08:00",
     "adjustment": -2,
     "events": [
       {
@@ -352,20 +352,10 @@
         "status": "重大負面事件"
       },
       {
-        "title": "QQQ期權成交量持續降至680萬份，而看跌/看漲比率保持不變 | 期權市場統計 - Moomoo",
+        "title": "納指100ETF-Invesco QQQ Trust (QQQ)討論區- 股票評論- 股吧交流社區 - Moomoo",
         "source": "Moomoo",
-        "date": "2026-12-10T18:03:59+08:00",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbEZrbW9YY2E0S3h4VGVpcTB5VnctYmRBeU55OF9HNXc1Tjc0NTM3X0NXaEFGcmZDX0dncTJ3aF8xVDZEQ21hWk1nVkFaVWNYSlYzM3FPSUNobExUTXpBdkFnTGlSOXk3MWJ5NXJZVWxRMXgtRUNuZGlJTDZiYWFhdjZqZmVGRXpOVnlhOHhvakk5UjR1WWxzaFlfUnA5SllEdlQ0dEVza3lUb3lOTEE?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "那斯達克 100 指數 ETF：QQQ 與 QQQM 有何區別？ - TradingKey",
-        "source": "TradingKey",
-        "date": "2026-12-11T11:01:35+08:00",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb2FXaWd5d3NFYTd0S1NPMlA3OEJMaTNIa0Q4eVdOQ2ZzeDEwenZNYkZpb2lGNmh1S25FZEJiMHIxVXEyYnFFLTBqM0htbFJ6ZHJoeWlMSncyLVJySjNqcVFZa1d6SERZS1dqMTlRN0wwT2xoT0xsYzB4LVN0bGRfakRDNE1makk5UV9peFJrQm9GQ3prTkN3UmtTZllHVE5JVm1peGswcVR0T0xNZUdsVmU2QVVzMkxHZzhqQ3FLYS1TbnZCZzFkcGV2M1JIUElYYnpUT3Jn?oc=5",
+        "date": "2026-12-11T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuWE56Y3lNZ0U0TmdBOU84d3g4ZGJkaVJPQ3kyenVFVUV5bU1MektKS2lmUDExRU9Jd3JhM3lLQjhEUllDalFRSWV6akZTZjZTdzBSRl94QUxabjNQV2c?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -416,6 +406,16 @@
         "source": "TradingView",
         "date": "2026-12-15T20:00:00+08:00",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzlPZk9xNDQ0cTZFRldFTWdTR2NBRlBMN1ZzUlhHWGlKcGxIWElYNS13dEtJaktoanctdVZ6a1d0R1lrS3Buc3NRMjBXODc5X3c4Y0R1YVcyM2p0dVMwcGhod2dIQ3U2Y05rRjNFTHRSc0t1TnZzOUFzVWJ0MXhvbk1CYkxBd2k4U3Q2MkttWGtWZmtXS0NXbHNJRzVPY2lvekF0RURYR1J1bjVYcTFHZnF3?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "Doug Kass Turns Buyer Amid SPY And QQQ Selloff — Here’s Why Wall Street Hasn’t Given Up On A Santa Claus Rally - TradingView",
+        "source": "TradingView",
+        "date": "2026-12-16T16:45:34+08:00",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNndodXpLczVBYTROaXpZdGFVNWdFaU1vUEZRNzZaT0xReC1NOXBmOUtCc3FEMk1uTVBEWFdrY19HS1NCVWJRaUFRUVhVR3RoNWRkMTJkaWJqMVhaeE1SaEgwb2Iwdzd4cVcyRS1CUVlwLXRGVFJ0dmxtQXRZbFJyMlBGNm41MjBMMEpVVk9VRWRmOWZWUUJxeHl4dzY5aWVtbDJhbXZNMkZoTEJpOWJaNmJfbkdqNzZMYzNraHUyVEE3WTlyd29wMEs5c2s4ZGdPVmRQVFZHM3NheTZPaU5aR0FMcXV6N2RTVTRKRFdwN0I0ZmJNY2lWeHpWU2s?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
