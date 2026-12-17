@@ -13519,5 +13519,37 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:c9d27206bc91f3606902c7a1": {
+    "ts": 1797471917.4994838,
+    "data": {
+      "items": [
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "Trump支持美國晶片出口",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "Trump支持→晶片產業出口增加→市場需求上升",
+          "exposure": "受益於晶片出口增長"
+        },
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.4,
+          "policy_stage": "threat",
+          "reason": "未證實出口管制措施",
+          "relevant": false,
+          "affected_channel": "成本",
+          "transmission": "可能的出口管制→晶片成本上升→市場受影響",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }

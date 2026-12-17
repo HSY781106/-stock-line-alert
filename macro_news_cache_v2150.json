@@ -1,5 +1,5 @@
 {
-  "cached_at": 1797458158.3392284,
+  "cached_at": 1797471944.4502983,
   "data": {
     "items": [
       {
@@ -22,14 +22,6 @@
         "title": "Fed Raises Rates Again and Plans for More - The New York Times",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
         "published": "Sun, 13 Dec 2026 08:00:00 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
-      },
-      {
-        "title": "US inflation steady at 3.7% - here's what is happening with prices - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94cm1GbWVRWGF6Si04Sjk1aS0wRjBZYWZLbHZKbFNQTjBGRXN0S2pmZExNN2wzdEhQdmRUWlZTT19JQkdLbER4aFA2TEhBTFJqRGNLWkdYbEdIdTg?oc=5",
-        "published": "Thu, 10 Dec 2026 14:37:50 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "neutral",
         "reason": "中性／待確認"
@@ -67,6 +59,14 @@
         "reason": "緊縮／景氣風險"
       },
       {
+        "title": "Trump’s False, Unsupported Claims About Interest Rates - FactCheck.org",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnlNZTZNU21RRmZXaDZqTUx4MkNHejBIWTZURzBSbUl4UTcxdjVnTHRRb1ZYZXhwSU14YVIwUmp5eDdpOWVTa3lkUnNLYmdpTEhxQ1YwVXNCSlptTWVNYnlrdmt5bUw4Q2JPRnplM2RWYm1ycllsckd4OU1Eb3MtR1Z1V0VHMFQ2c0RHSEc2cTI?oc=5",
+        "published": "Mon, 14 Dec 2026 23:19:16 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
         "title": "Professional Forecasters’ Past Performance and the Outlook for 2027 - Federal Reserve Bank of St. Louis",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2pyS21ReFIweFVBbFM1V2xzOUh2ay1oNkJqTGRYSGZjWGJmS1AwTkdPMTUxaWdOYlE1T2ZfWWRoakVwLU5DeGVnV0VyQ0l5NkVlYTNpRV9CeTdBY3Zac3Y4NlBwdWVucjRkRmVtZ0h5QWRlVXNqc2JUQmZIWlVxaGp1M2huVmUyRUZ3MkxKeUV2S293Zm5paThpQTVBU0NQMDJRcVBQUXA?oc=5",
         "published": "Tue, 15 Dec 2026 12:41:47 GMT",
@@ -91,17 +91,15 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "VIEW Fed unanimously raises rates; Treasury yields pull back - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
-        "published": "Wed, 09 Dec 2026 22:21:45 GMT",
+        "title": "Provincial Economic Forecast - TD Economics",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Mi1JV092cDdoS2ZmejhqczhCWmlhTkZMaW9GdmthRUd0ZVRqcDd1RGdzOFBsTUJocjhZcnYySmgwQ2JWU2Y4T24xeUtUNXhwT0VNQ2E0UjdFNm5vSExqemlFWQ?oc=5",
+        "published": "Mon, 14 Dec 2026 08:00:00 GMT",
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
       }
     ],
-    "updated_at": "2026-12-17T05:55:58.931426+08:00",
-    "errors": [
-      "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Taiwan+exports+semiconductor+AI+tariffs+economy+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
-    ]
+    "updated_at": "2026-12-17T09:45:44.930670+08:00",
+    "errors": []
   }
 }
