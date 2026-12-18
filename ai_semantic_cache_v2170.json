@@ -13667,5 +13667,37 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:99d54916813b42dfef9d0940": {
+    "ts": 1797618082.2127106,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "放寬甲烷排放規範促進油氣開發",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "放寬排放規範→降低油氣開發成本→提升油氣產業收益",
+          "exposure": "油氣產業受益"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "清潔能源稅額削減促進投資急升成本",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "稅額削減→投資急升→成本上升→影響能源產業估值",
+          "exposure": "能源產業受影響"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
