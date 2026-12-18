@@ -13699,5 +13699,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:31b1b6b6bbfab3b9292bcc71": {
+    "ts": 1797618683.678696,
+    "data": {
+      "items": [
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "放寬甲烷排放規定促進油氣開採",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "政策→能源產業→油氣公司成本下降→市場估值上升",
+          "exposure": "受益"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
