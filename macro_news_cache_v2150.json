@@ -1,19 +1,11 @@
 {
-  "cached_at": 1797618107.6474628,
+  "cached_at": 1797637865.6717792,
   "data": {
     "items": [
       {
         "title": "Fed Raises Rates Again and Plans for More - The New York Times",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
         "published": "Sun, 13 Dec 2026 08:00:00 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
-      },
-      {
-        "title": "Fed policymakers express concerns about inflation path - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
-        "published": "Fri, 11 Dec 2026 20:50:59 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "neutral",
         "reason": "中性／待確認"
@@ -35,17 +27,33 @@
         "reason": "緊縮／景氣風險"
       },
       {
-        "title": "How will Fed rate hikes impact markets? - UBS",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk9zeE9lTE5oX0E5RE1pdEtJMDB4WXZVUG5wa2MycGUzMl9MNEdhMmk1ZjlJd3dVNkhDR0Q2dUp0MnByVjR1U2ZjOHdwd0hNLUotNmhsUDE4TERWOUk0bzZJZFk5YWt4amtoZENnRjBtR1MxQU1fcl9sc0EwLTIwQkIxWGpvcXJVcTk5c3ltT0Q?oc=5",
-        "published": "Mon, 14 Dec 2026 03:00:00 GMT",
+        "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGwwa2h2c29pNjVaQlM0ZzJQZGZDR1dIUVpsZ0JCMS1BTktaalEtekxqdG01TUdfWjVJOFg5bHpKamxQSVpFZGJzWGFnTGRVX0tQVDFQN3NXbGxQUkZYS0ZNQU5sTnQ5bGVUVFI4empxQjNacl9pX2g0SEc1S25Bd3p3RVR5UUFzVjhLMHdiOHVxLUVYTW9QeHY4ZFU4d2xXWjZTZlZKOGMtaE1wZDRQMEx3dV83bkcx?oc=5",
+        "published": "Wed, 16 Dec 2026 14:49:12 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "negative",
-        "reason": "緊縮／景氣風險"
+        "direction": "positive",
+        "reason": "寬鬆／景氣改善"
       },
       {
         "title": "The Biggest Economic Risks of 2027 - Council on Foreign Relations",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNVnhQZGdlNGhDTF9pVktlR0VrRlhZVEIxdWtOSmMyVmhYRjJaQjRlTXRRZTMxWDRYZzY5TTFqZEJjY1RoVDhEeUt3X1h1MzNDeXl1UnFxM0l1SVBQVXEyaHIzallZeFdnalNIX2lKVFk?oc=5",
         "published": "Wed, 16 Dec 2026 22:38:10 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
+        "title": "Trump says the Fed is trying to 'kill' the economy after it raises rates to 4.25%, with more hikes planned for 2027 - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSTdBVWQwUXFYbUlGQUNOTTB1VDhUc2hlYlNIbGk5UWVKY0pzVGplTlBiRHlFWG5GQkdMVTF1QU1qcW1aLVBRRHN4NmJ5bUlMeTFiU1EyZWlFS01BX05vdFBhd296c0hhUVhIbzBCbUhMTzN6ZEoxLWd2NUJSUTdYeTFGUG8zSW1VeWNmZG1DNXVsajBrSnc?oc=5",
+        "published": "Sun, 13 Dec 2026 14:30:00 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
+        "title": "What does 2027 hold for the economy? Experts predict 6 key issues. - CBS News",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS18wTzhEeWY3M1RqQzl0MWlJTkFtZHdwUjdHcEI3Y0JxU0s3MFdOVUZ0U3B6V2lBTmo3dFdqMzRESVg3YlZ0ZFd5RWl6WDBQd2UwVDRrZzZWX2hRWWtlbnh3c2M3c0JMU2Y5MXhDZTYxbDNRX3RhUWY4bEdoQnBXVVRn?oc=5",
+        "published": "Wed, 16 Dec 2026 10:00:00 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "neutral",
         "reason": "中性／待確認"
@@ -59,14 +67,6 @@
         "reason": "緊縮／景氣風險"
       },
       {
-        "title": "Trump says the Fed is trying to 'kill' the economy after it raises rates to 4.25%, with more hikes planned for 2027 - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSTdBVWQwUXFYbUlGQUNOTTB1VDhUc2hlYlNIbGk5UWVKY0pzVGplTlBiRHlFWG5GQkdMVTF1QU1qcW1aLVBRRHN4NmJ5bUlMeTFiU1EyZWlFS01BX05vdFBhd296c0hhUVhIbzBCbUhMTzN6ZEoxLWd2NUJSUTdYeTFGUG8zSW1VeWNmZG1DNXVsajBrSnc?oc=5",
-        "published": "Sun, 13 Dec 2026 14:30:00 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
-      },
-      {
         "title": "Professional Forecasters’ Past Performance and the Outlook for 2027 - Federal Reserve Bank of St. Louis",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2pyS21ReFIweFVBbFM1V2xzOUh2ay1oNkJqTGRYSGZjWGJmS1AwTkdPMTUxaWdOYlE1T2ZfWWRoakVwLU5DeGVnV0VyQ0l5NkVlYTNpRV9CeTdBY3Zac3Y4NlBwdWVucjRkRmVtZ0h5QWRlVXNqc2JUQmZIWlVxaGp1M2huVmUyRUZ3MkxKeUV2S293Zm5paThpQTVBU0NQMDJRcVBQUXA?oc=5",
         "published": "Tue, 15 Dec 2026 12:41:47 GMT",
@@ -77,7 +77,7 @@
       {
         "title": "What’s happening this week in economics? - Deloitte",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
-        "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+        "published": "Wed, 16 Dec 2026 08:00:00 GMT",
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
@@ -99,7 +99,7 @@
         "reason": "中性／待確認"
       }
     ],
-    "updated_at": "2026-12-19T02:21:48.078646+08:00",
+    "updated_at": "2026-12-19T07:51:06.107774+08:00",
     "errors": []
   }
 }

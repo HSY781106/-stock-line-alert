@@ -13751,5 +13751,37 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:9e6108e7ef862bd53534a8ae": {
+    "ts": 1797637839.3242726,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "保留油氣開採禁令",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "禁令→油氣產業成本上升→市場價格上升",
+          "exposure": "受影響"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.6,
+          "policy_stage": "announced",
+          "reason": "維持禁令",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "禁令→供應鏈受限→市場供應減少",
+          "exposure": "受影響"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }

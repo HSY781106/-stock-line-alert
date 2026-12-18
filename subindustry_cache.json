@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1797625150.9456723,
+  "_cached_at": 1797637771.9599626,
   "source": "TPEx/TWSE Industry Value Chain",
   "source_url": "https://ic.tpex.org.tw/company_chain.php",
   "cache_days": 30,
@@ -47584,6 +47584,143 @@
           "industry": "醫療器材",
           "sub_industry": "塑化材料",
           "date": "2026-12-18"
+        }
+      ]
+    },
+    "7843": {
+      "subindustries": [
+        "記憶體",
+        "磁碟儲存系統",
+        "其他電腦及週邊設備",
+        "隨身碟、記憶卡讀卡機",
+        "其他電腦及週邊設備之零組件",
+        "其他電子產品及電子服務產業",
+        "智慧設備",
+        "記憶體控制IC",
+        "磁碟儲存控制器IC"
+      ],
+      "records": [
+        {
+          "industry": "電腦及週邊設備",
+          "sub_industry": "記憶體",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "電腦及週邊設備",
+          "sub_industry": "磁碟儲存系統",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "電腦及週邊設備",
+          "sub_industry": "其他電腦及週邊設備",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "電腦及週邊設備",
+          "sub_industry": "隨身碟、記憶卡讀卡機",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "電腦及週邊設備",
+          "sub_industry": "其他電腦及週邊設備之零組件",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "其他",
+          "sub_industry": "其他電子產品及電子服務產業",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "人工智慧",
+          "sub_industry": "智慧設備",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "半導體",
+          "sub_industry": "記憶體控制IC",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "半導體",
+          "sub_industry": "磁碟儲存控制器IC",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "體驗科技",
+          "sub_industry": "記憶體",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "7872": {
+      "subindustries": [
+        "電源管理IC"
+      ],
+      "records": [
+        {
+          "industry": "半導體",
+          "sub_industry": "電源管理IC",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "4565": {
+      "subindustries": [
+        "機電系統工程"
+      ],
+      "records": [
+        {
+          "industry": "電機機械",
+          "sub_industry": "機電系統工程",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "7801": {
+      "subindustries": [
+        "應用/系統軟體設計開發",
+        "系統整合服務",
+        "資料處理服務"
+      ],
+      "records": [
+        {
+          "industry": "軟體服務",
+          "sub_industry": "應用/系統軟體設計開發",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "軟體服務",
+          "sub_industry": "系統整合服務",
+          "date": "2026-12-19"
+        },
+        {
+          "industry": "軟體服務",
+          "sub_industry": "資料處理服務",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "7861": {
+      "subindustries": [
+        "連接線"
+      ],
+      "records": [
+        {
+          "industry": "電腦及週邊設備",
+          "sub_industry": "連接線",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "7901": {
+      "subindustries": [
+        "電信服務業"
+      ],
+      "records": [
+        {
+          "industry": "通信網路",
+          "sub_industry": "電信服務業",
+          "date": "2026-12-19"
         }
       ]
     }
