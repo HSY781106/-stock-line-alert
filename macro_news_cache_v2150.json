@@ -1,5 +1,5 @@
 {
-  "cached_at": 1797551296.9493852,
+  "cached_at": 1797575106.164275,
   "data": {
     "items": [
       {
@@ -27,12 +27,12 @@
         "reason": "緊縮／景氣風險"
       },
       {
-        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-        "published": "Fri, 11 Dec 2026 00:27:58 GMT",
+        "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGwwa2h2c29pNjVaQlM0ZzJQZGZDR1dIUVpsZ0JCMS1BTktaalEtekxqdG01TUdfWjVJOFg5bHpKamxQSVpFZGJzWGFnTGRVX0tQVDFQN3NXbGxQUkZYS0ZNQU5sTnQ5bGVUVFI4empxQjNacl9pX2g0SEc1S25Bd3p3RVR5UUFzVjhLMHdiOHVxLUVYTW9QeHY4ZFU4d2xXWjZTZlZKOGMtaE1wZDRQMEx3dV83bkcx?oc=5",
+        "published": "Wed, 16 Dec 2026 14:49:12 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
+        "direction": "positive",
+        "reason": "寬鬆／景氣改善"
       },
       {
         "title": "Trump’s False, Unsupported Claims About Interest Rates - FactCheck.org",
@@ -83,9 +83,9 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "Global growth to increase by 3.3% amid rising inflation and rates - The Real Economy Blog",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTWZJRWxNd2lQbGZrWVVJSlhRVjk0OG1HNnFDUF92Sm4yTXctOHlTRFJ5LXNtVTQxY3RsR21rZEI2amRCUlFPbXBTUEp6dlhaVUtFcENsM3VVR0p2V1ZIQUk1OExuVUxTTG1zRnNlNE1ocHZJLXhmWUZLUU5VUlo2WDA2VHlpUmZqOVZ3aUJyZXZSX2ZWRjhLZDZJNA?oc=5",
-        "published": "Mon, 14 Dec 2026 11:00:15 GMT",
+        "title": "Weekly market commentary - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+        "published": "Mon, 14 Dec 2026 08:00:00 GMT",
         "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
@@ -99,7 +99,7 @@
         "reason": "寬鬆／景氣改善"
       }
     ],
-    "updated_at": "2026-12-18T07:48:17.444130+08:00",
+    "updated_at": "2026-12-18T14:25:06.604904+08:00",
     "errors": []
   }
 }
