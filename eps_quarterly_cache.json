@@ -1,97 +1,7 @@
 {
   "2330.TW": {
-    "_cached_at": 1796971638.5367787,
+    "_cached_at": 1797836907.0985847,
     "data": [
-      {
-        "date": "2014-09-30",
-        "eps": 2.94,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2014-12-31",
-        "eps": 3.08,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2015-03-31",
-        "eps": 3.05,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2015-06-30",
-        "eps": 3.06,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2015-09-30",
-        "eps": 2.91,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2015-12-31",
-        "eps": 2.81,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2016-03-31",
-        "eps": 2.5,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2016-06-30",
-        "eps": 2.8,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2016-09-30",
-        "eps": 3.73,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2016-12-31",
-        "eps": 3.86,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2017-03-31",
-        "eps": 3.38,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2017-06-30",
-        "eps": 2.56,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2017-09-30",
-        "eps": 3.47,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2017-12-31",
-        "eps": 3.83,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2018-03-31",
-        "eps": 3.46,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2018-06-30",
-        "eps": 2.79,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2018-09-30",
-        "eps": 3.44,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2018-12-31",
-        "eps": 3.86,
-        "source": "Yahoo Reported EPS"
-      },
       {
         "date": "2019-03-31",
         "eps": 2.37,
@@ -251,23 +161,8 @@
     "source": "Yahoo earnings dates Reported EPS"
   },
   "3711.TW": {
-    "_cached_at": 1796971643.672708,
+    "_cached_at": 1797836914.7610383,
     "data": [
-      {
-        "date": "2018-06-30",
-        "eps": 2.69,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2018-09-30",
-        "eps": 1.43,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2018-12-31",
-        "eps": 1.24,
-        "source": "Yahoo Reported EPS"
-      },
       {
         "date": "2019-03-31",
         "eps": 0.46,
