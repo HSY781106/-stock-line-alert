@@ -13859,5 +13859,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:288f77def066003fcf2ae46b": {
+    "ts": 1797893536.2211835,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "出口管制限制美國晶片出口",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "出口管制→半導體產業→晶片供應鏈受限",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
