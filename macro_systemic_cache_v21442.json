@@ -1,8 +1,8 @@
 {
-  "_cached_at": 1797836880.2572129,
+  "_cached_at": 1797889780.7340002,
   "_version": 8,
   "data": {
-    "updated_at": "2026-12-21T15:08:00.257492+08:00",
+    "updated_at": "2026-12-22T05:49:40.734213+08:00",
     "us": {
       "fed_rate": {
         "value": 3.63,
@@ -58,9 +58,9 @@
       "gdp_yoy": 12.93,
       "cpi_yoy": 2.04,
       "unemployment": 3.39,
-      "usd_twd": 33.105,
+      "usd_twd": 33.032,
       "m2_yoy": 7.11,
-      "overnight": 0.939,
+      "overnight": 0.938,
       "discount_rate": 2.125,
       "source": "https://www.cbc.gov.tw/app.asp?xdUrl=appKeyIndicators.asp",
       "fallback_dates": {}
