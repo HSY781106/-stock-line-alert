@@ -1,10 +1,10 @@
 {
   "cursor": 1956,
-  "total_codes": 2005,
-  "last_run_at": 1797906831.8214695,
+  "total_codes": 2004,
+  "last_run_at": 1797924444.0291615,
   "last_selected": 0,
   "last_success": 0,
-  "covered_codes": 2005,
+  "covered_codes": 2004,
   "coverage": 100.0,
   "complete": true
 }

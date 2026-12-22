@@ -1,6 +1,6 @@
 {
   "2330": {
-    "fetched_at": "2026-12-22T05:50:14.284452+08:00",
+    "fetched_at": "2026-12-22T15:29:19.951839+08:00",
     "adjustment": -11,
     "events": [
       {
@@ -34,16 +34,6 @@
         "status": "重大負面事件"
       },
       {
-        "title": "台積電（2330）配息時間表｜一年配幾次？最後買進日怎麼看？ - 口袋證券",
-        "source": "口袋證券",
-        "date": "2026-12-11T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ndzh2djV2WGxtZ1IwSzIyZWpjV1hCZlJ2R05GX08xR0NmMEFETDNhbnA3bGN3cnFfdF9NdWZtRnRsM2J3Z1lQTmZENHlvb2FaSHZVWEJR?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
         "title": "2330 台積電 - 今年第42賺！8417元！ - 股市爆料同學會 - CMoney",
         "source": "CMoney",
         "date": "2026-12-17T13:48:26+08:00",
@@ -74,10 +64,20 @@
         "status": ""
       },
       {
-        "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、0056 元大高股息、00919 群益台灣精選高息、2330 台積電 (1218)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "title": "三大法人買賣超 – 外資買超(2330)台積電、(2891)中信金，投信買超(6669)緯穎、(1301)台塑，法人合計買超205.02億元 - 永豐金證券",
         "source": "永豐金證券",
-        "date": "2026-12-18T14:16:25+08:00",
-        "link": "https://news.google.com/rss/articles/CBMipgVBVV95cUxPREpuMjYzY29lOGJ2V0FSRHdxWmp1NUZpMThyZUxSNkd5eU1GYXlqQm9RbXJyQmluanIxeE5aaUhua2ZZLV9mT2lWbDhUVnQ2ZVoycWwxM0ZpSGp5RW1nYnJvcDRWVkkzb0tDZHVvdlNWaDFwU0NfZ1JOa1BleGhKSndYMVF2WFgtNGgySU9WYThjUFE4Q29NWF9JZFBUR1NqX05wdkVhaXk0YkMtYU5GZ1JvUVctdkxFXzJMWTIyNTN5eXBnYUxGNHdKUThsWEVJUDczZjQ4Y3FzYnlFQndFdWhIWm1CeEFxZDJSdTlZR3VISzlaQW10Z3llOW42Si1CS1NOVF9ZYnJQMmNVR1cteXN1WE1CNmNqNFVfU3VwSDNESDJSRGNSck5PV0JKVHF2MHQ1aURvZEpzRFR4Y0dVc0Y2b2lZeGJGRVd1UnA1NE5YWkpmZ0Z",
+        "date": "2026-12-18T19:56:46+08:00",
+        "link": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQcXVKWkVFeFV0YUpQOVVNeW55RmI0bGpORzNlRFZuUk8xTzl3T0p5cWstMzVZN1JXcVQydkpkeVFIRGZuVkZSMVVicXJaWGd0M3pZRWJaNW1haUgySXlxd1o5VjJ4Rm5YaDZrRlE1TVZOeWxQZ0lPQTNtM3FhWl9WX2FoMjY4Mi03bkk0anlFQU5pdzVHaGJ6QTJtQjJrNXZyU0ZQWHZpc0VXSEFCVWN3YThEZlVtQTg1UjlMRTVhcVRnV0lDYzdFQi1PYUI2ZEV0NGMzMzExb1ZaWkYxZ3V2MU5mZXRHS05YVDUzWUp3cGRpTVdDZmVxYkhwRXktOHM1WVN1VEt1TDZXWWkzMjNrN3NfbkVQXzlHV2Zta2lNSFowYjUxcXZYZmJlWUVrSWFyeFFQSGpPM29YU2RDZzUzeTBpU2lieTV3SFRrLTA5VmxhcWE4VGh",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "2330 台積電 - 委屈了低於大盤PE 又有成長- 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "date": "2026-12-19T16:48:23+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yNS1uYTZidmRvSTZxX0FfZjRFbV84M3NSTnJqdVA4TzN2RENReGlMbDVoMEFTTmZMSGRyVVQwSEhPYkM2alNIY2xxSEJPRU9vQzFYZExiY24?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -88,7 +88,7 @@
     "lookback_days": 14
   },
   "3711": {
-    "fetched_at": "2026-12-22T05:50:16.260071+08:00",
+    "fetched_at": "2026-12-22T15:29:26.928021+08:00",
     "adjustment": 2,
     "events": [
       {
@@ -116,6 +116,16 @@
         "source": "CMoney",
         "date": "2026-12-09T16:00:00+08:00",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zZFBaQ2RyZXJ0cTR3aHJFb1JaQVowY0l4V1ZEMHB5LXd0bkVydnJSeE1wZ0wtcnhDcXlsR3ZhcFZvVWRZLU5zVnFwX1hYMHFCNUZjSWNlM1Q?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "個股：日月光投控(3711)獨家失效分析技術獲BGA驗證，將延伸至FOCoS - 富聯網",
+        "source": "富聯網",
+        "date": "2026-12-09T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONmZWcHNERVNYTjhGYzQxOWtScVlDMmZ3S29oal92TWZKOUF6ZDFSY2NLV2h0aVc3T3YzYmxPNFRXY1pWYjNKSERRbVNsWkFNb204Y3d0NU9sTlJrSDJpQXBqNG5sMkhDYUxRVU51MFhiTF9GVkZWVXQtV1RiWEgzcS1HX2NTeWZy?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -156,16 +166,6 @@
         "source": "TradingView",
         "date": "2026-12-09T19:21:28+08:00",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOWG5PU0xkYnBrN3VEM1gyQUF2LTNDTFdnUGwxNmd5M293ZUF2enR1Z3oxVDB4ZG5iT0VpUi1NZkpLR1lLTk1mUmRpOUFGMkhUdW9RT3lQcG12WnQwRWJ4S0h2SG0?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "3711 日月光投控 - 🍍輝達財報+利率升降🍍關關難過‘’關關過‘’明天99%舞... - 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-09T22:09:30+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kd09xUjI1Tm1iUnd4amRyblBQX1Y5QUE0eEFKdmNNM3k3bGRzS1A0M24tT2RCLTNGU3FCMDlwb05BXzlra2FpVEl2LU5LU1NqNWV2RElTdkw?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -250,7 +250,7 @@
     "lookback_days": 14
   },
   "0050": {
-    "fetched_at": "2026-12-22T05:49:40.285511+08:00",
+    "fetched_at": "2026-12-22T15:28:47.672732+08:00",
     "adjustment": -4,
     "events": [
       {
@@ -262,16 +262,6 @@
         "adjustment": -4,
         "label": "股價重大下跌",
         "status": "重大負面事件"
-      },
-      {
-        "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、2330 台積電、00406A 主動中信台灣收益、0056 元大高股息(1208)｜豐雲學堂2026 年 12 月 - 永豐金證券",
-        "source": "永豐金證券",
-        "date": "2026-12-08T14:04:41+08:00",
-        "link": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOcUxuNUlBUktkN3lBa0lHdGhVaXU0UFRXckJEeEJ5SjVuMTVOakVRdXhnUEhQM2h1Rk9rLWtQVUdhdlRPeWxBdzFRSjl1SXFUTlNxd3ZIMnBoRGlBYTNJSWt0Q0E1OEdVRDhCUmE4RzZlcDBDWC0zcGVJdzQ4RmNkWEZTdHlHam9MQVllZXRWdlNiMjhzU1lsV3p4eGUxUk5TSnVCdktYVDgycnVtRFZuX2FiaHNPN1RqTmJzWnhZT2lSNjBaeGNpX2xQOVhJWDc1YTVQTEk0MElxWHF2YXRaczU3Rk5BUE9CVjNpQU0yTF9ySVViMFlGNHp3NXJuNDNXTVFWdHFEck5DVUQwOVBJLWVvbE5mNmhhUDZoNm8zeDNEUGxTVERaRnJxZjRBN3FtYjNTV3RpeWZoNTNkSUpaUzE4Y29XMk1xZTJ4YWFzbjdwa2JnX1Z",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
       },
       {
         "title": "0050換股 富時指數調整倒數 2026 Q2｜AI 股搶進、傳產退場、台灣前 50 大牌行完整名單一次看懂 - 口袋證券",
@@ -304,6 +294,16 @@
         "status": ""
       },
       {
+        "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、009816 凱基台灣TOP50、2330 台積電、00878 國泰永續高股息(1210)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "date": "2026-12-10T15:28:47+08:00",
+        "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxOWGVOa1ZxUThuUFVSRGtPM2ZXUDZtUEp2YmladnU4bmxITVl6Y0p6aDJFZUxiTk9Wd3ZOM2Zja0tFbU5aZ0trdEx6QTNHUmw4WkU0VTV5Tjl0WUxORWxHTXByZ1JxMnlaQWlPVlRBY2s5RjlqYzI4T09KZ2tNaC01a1ZqQldlZVc1dHdFVGlfaHIzelJ0SW45SFJNNHFpUlRBX3VwVFZaeWo5SThpaFZXRjV1OElqam9yaUtVV0hKTmlpM1lhclJweHdPUE85SWRYZG83cTBQZEpEWGVaM2pCbmMxWnd5Nlg3U3l0SnE4aElrYjFPWVBEMnpMYzdNZDduVm9QZjRuRV9xRFZ4eU1nLTFNTnhRN0ZiWHBTZXZ6RDJhSDZBdHlVb09FQ0FRWFZKQ09uLWhnM3pEYkQ1TC0zNDl6ZExfTHNMWnB1QllwZEVxMlBfUnR",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
         "title": "0050 配息時間表：歷次金額、除息日與一年配幾次 - 口袋證券",
         "source": "口袋證券",
         "date": "2026-12-10T16:00:00+08:00",
@@ -324,10 +324,10 @@
         "status": ""
       },
       {
-        "title": "0050 元大台灣50 - 【即時新聞】0050股價盤中急殺逾5%，外資狂倒11萬張能抄底嗎？ - 股市爆料同學會 - CMoney",
-        "source": "CMoney",
+        "title": "0050盤中跌逾5％、近兩周最低！散戶沒在怕 半小時零股狂掃逾1400萬股 - Yahoo股市",
+        "source": "Yahoo股市",
         "date": "2026-12-10T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iZEdjTEN2anRBUXRsQ1hodGk4aWZJLWd3R3NUd01OR2lmMDdlbXQ1VWFRUURsUW5XTkdFQjVtWHVQNDNsNWo5SDVxdGpsRGJURm95M0gxdks?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNbDdKYkNaWG50cWh4TmZHX2RRZXY3RW9rYkxDQUNKb1g5VlJWSWJ4ZDByeDRvN0s0ejZsVHB1c29FMTh4cUFpOGdneXdLSHNMY1BZbDhsM3UyTW5WUUNmTmlsOUNDRW1MZnlZS1NNRXRzVm9lRE1hTTc2d1FrdU1PTWROZFBsLVZqaXBncGwwOGhhWG05UDZQRHlUdkhnTVVvdDZ1VXctR2EycHlleUhvRWZzQXlXRkhEUEduMGR4dzN4ZW9PaDhJU0xaQ0pDZUxHNVBjQUctVno5S1BraU1DbEdUS2lRTDRWSFR3VXFZSXFoZm5QMXJUd1RzWUs2VzJScmg2cGJTWXRHR2YtbFFZTjdvT0Z6SXNNSjFEQlhkVk1ISTN2aE96TGQ3MzhOQi0zX0VvUFZ0aFNNdFd6QnFBQ0hMcXJST000WGo0QzRneGFNMk9DYy0",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -338,7 +338,7 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-12-22T05:50:20.552187+08:00",
+    "fetched_at": "2026-12-22T15:29:32.499616+08:00",
     "adjustment": 0,
     "events": [
       {
@@ -356,26 +356,6 @@
         "source": "三立新聞",
         "date": "2026-12-14T02:10:43+08:00",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Tc2FWTjVFVjJYb1lxWUY1ak1WeGRQWTdpNV9LS2R0aWI0SDRub05GYjBkdkZ6MmxzM0dQWlJCM1hidXlaZmdKSXdVaw?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "納指100ETF-Invesco QQQ Trust(QQQ)股價、新聞、報價和圖表 - Moomoo",
-        "source": "Moomoo",
-        "date": "2026-12-15T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNWnNkQU1mRWtwUzBUbGhUY2E2R0I3N0h3a1FlRERtTDY3V0tOeHhSa1NYNFVpNVdIek9vN1BQSzFoTVVhaDh3LUpQRXR3SjktVDh6QlQ0N1UyR1d6a3BVcFpRSktHWlJRNGsySGxtaVJVS1UyTG5MX1lJRlpXd3hNeHRPTm05Skc2NzBKT1A2dkhxSmw3amFKcTdtSlFseFpPRXlMSUN5Nm5uSlk0Nm14VVpaN3p3UjR1ay05UTFvUVU4d0twY2NjakwtTlBfdTdhMm1aZVhJUUZrY2pZZlBNbUZLbExkbkE1Uk9ZNGVIa2drTk84RzFKbUVEQWkteUJWeU15UEhrWTZ1SVBfMmtuY0EtbXdhNjc4UVY1NWtvMVl5eUpwTGZSMDNvanNDalRvUEdpRGl4UnA4NWs?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "$納指100ETF-Invesco QQQ Trust (QQQ.US)$ $納指100ETF-Invesco QQQ Trust (QQQ.US)$ - Moomoo",
-        "source": "Moomoo",
-        "date": "2026-12-16T00:17:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTG5PYzJGWDVRLVo1akdRcDFGNG5kT1JNZnJEV0JGaG1QRkZiN3Nra3dPSnlsYmRBcUxDUExTN0xVVWdTS1dBU2VJQlp0S3liT1Jvd2Y4bG1PLTNRT3BjUFc3bFMtdG9XQ2FVRmhpZUlCdmhuRnBjY1hFckVDQ3VYeXNSb1ltY3BuODEwU1NEZ3BZWTFOckp2eHdWc0RNN2RtSUl6MDJQTXM2SFlQ?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -416,6 +396,26 @@
         "source": "TradingView",
         "date": "2026-12-18T16:04:33+08:00",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJZTJNZlF4dzhIUlYzczhZdDBGSzRQMFBOSXRKMzlFNS0xTWJGY29YWnk5dmI4NEs4WmFuSmlWLTdMMnE5ZjZ2SDA3aXlzN1V3eG5QUDUtbEhUU2RCWkJRTWhPaDBVQQ?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "EQQQQ 對 TWD：Invesco QQQ Trust (EQX Tokenized ETF) 以 New Taiwan Dollar 為單位時的匯率 - Coingecko",
+        "source": "Coingecko",
+        "date": "2026-12-19T02:14:33+08:00",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVY1YnhrNXBoMS1CcUU4OXZSUWNBdm1mZWJ2QlliUHFWdllxTXUtdW04dUMzLXRTN1hfejVYYmpzdmRxUEFVVm9xQTNrNDViVndiY0o3RlJaNWFuUFdxZEFvWkFiNXlKTEdDaHk5MkFNdmZxY0dDYjRJX29yalVqSk5raUxuTzZfazlFWl9HUWkyOVhfd1RIWDg0YngxanlfaW5mVE1IczZvUUJP?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "納指100ETF-Invesco QQQ Trust (QQQ)討論區- 股票評論- 股吧交流社區 - Moomoo",
+        "source": "Moomoo",
+        "date": "2026-12-20T07:55:14+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuWE56Y3lNZ0U0TmdBOU84d3g4ZGJkaVJPQ3kyenVFVUV5bU1MektKS2lmUDExRU9Jd3JhM3lLQjhEUllDalFRSWV6akZTZjZTdzBSRl94QUxabjNQV2c?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",

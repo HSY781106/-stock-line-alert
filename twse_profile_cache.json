@@ -1,5 +1,5 @@
 {
-  "cached_at": 1797836513.9094987,
+  "cached_at": 1797924392.1735163,
   "data": [
     {
       "code": "1101",
@@ -2160,14 +2160,6 @@
       "market": "TWSE",
       "symbol": "2313.TW",
       "capital": 12338205890.0
-    },
-    {
-      "code": "2314",
-      "name": "台揚",
-      "industry": "通信網路業",
-      "market": "TWSE",
-      "symbol": "2314.TW",
-      "capital": 1085964220.0
     },
     {
       "code": "2316",
@@ -4807,7 +4799,7 @@
       "industry": "電腦及週邊設備業",
       "market": "TWSE",
       "symbol": "3494.TW",
-      "capital": 948000000.0
+      "capital": 988000000.0
     },
     {
       "code": "3501",
@@ -5095,7 +5087,7 @@
       "industry": "電腦及週邊設備業",
       "market": "TWSE",
       "symbol": "3701.TW",
-      "capital": 2366688830.0
+      "capital": 2505437830.0
     },
     {
       "code": "3702",
@@ -7311,7 +7303,7 @@
       "industry": "其他電子業",
       "market": "TWSE",
       "symbol": "6830.TW",
-      "capital": 544136150.0
+      "capital": 608165710.0
     },
     {
       "code": "6831",
@@ -7991,7 +7983,7 @@
       "industry": "半導體業",
       "market": "TWSE",
       "symbol": "8028.TW",
-      "capital": 1835502600.0
+      "capital": 1848411240.0
     },
     {
       "code": "8033",
