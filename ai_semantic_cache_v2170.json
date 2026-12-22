@@ -13975,5 +13975,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:49a16c463708271d91869d5a": {
+    "ts": 1797974162.1045666,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "評論觀點分析中美關鍵礦物博弈，無具體新政策推出。",
+          "relevant": true,
+          "affected_channel": "供應鏈安全",
+          "transmission": "中美貿易對峙→關鍵礦物出口限制風險→整體市場波動",
+          "exposure": "受中國稀土出口掌控威脅的國防與科技產業"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.4,
+          "policy_stage": "unknown",
+          "reason": "與川普政策推導市場大盤關聯度低且屬可疑宣傳。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "個案行銷活動→無明確市場傳導鏈→大盤無影響",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "分析指出川普關稅政策可能削弱美國本土關鍵礦物推動效果。",
+          "relevant": true,
+          "affected_channel": "成本與供應",
+          "transmission": "加徵關稅與政策矛盾→本土礦業供應鏈建立受阻→美股相關產業承壓",
+          "exposure": "美國本土關鍵礦物開發商與下游製造業"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "重申中國在關鍵礦物領域的供應優勢，屬市場評論。",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "地緣政治威脅→供應鏈不確定性升溫→市場風險偏好下降",
+          "exposure": "依賴中國礦產進口的各類製造業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
