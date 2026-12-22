@@ -13919,5 +13919,37 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:5b0c8a4955d22f40dffec1de": {
+    "ts": 1797969926.4334626,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "出口管制加嚴",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "出口管制→半導體產業→市場需求下降",
+          "exposure": "受影響"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -1,
+          "confidence": 0.6,
+          "policy_stage": "announced",
+          "reason": "關鍵礦物政策受挫",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "政策削弱→稀土供應→成本上升",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }

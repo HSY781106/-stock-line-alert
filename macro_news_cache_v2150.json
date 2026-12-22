@@ -1,5 +1,5 @@
 {
-  "cached_at": 1797924556.7353005,
+  "cached_at": 1797969951.1615217,
   "data": {
     "items": [
       {
@@ -17,6 +17,14 @@
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "positive",
         "reason": "寬鬆／景氣改善"
+      },
+      {
+        "title": "Higher Interest Rates Would Tighten Financial Conditions. The Economy Can Handle It. - Barron's",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0J4R2U5SW1IRjVsaGx5RVJNZWgtek1ESTU1b3YxNGhoRXl6cExBY2V4cXkyN2dHQ1YyUDd1T2gxTDkxRUZsdUpJaEdFZVljMm5USzRSNEgwTFNJUGVpQnloLS1fUzFmaVhfSXVhdTVuV3JRVVN1QXdaZ0dPb1F2a0ZQQVZzbE5vQkVfTWVWVnpSdjM3c3NZVldDTG9fQWxlSWc?oc=5",
+        "published": "Wed, 16 Dec 2026 10:45:00 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
       },
       {
         "title": "Time for an inflation rethink? - Equitable Growth",
@@ -43,14 +51,6 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHBuOHNMSS3SAYIBQVVfeXFMTU55VnZRaDUwSzFPWXZRMUY0NVdzRmNjRi1iUEEyNlJJNU96NXNQcG1SZDZNRVV5X01ObTlTWElYcTRaQ3dLVGpSSXgtRXNlQTFfTDFCbTdYUThLU3Rhd2tLUXdRamhoM08xaUp1ZVdsbk9tV2cxNU1BV0I5aElLME94UQ?oc=5",
-        "published": "Tue, 15 Dec 2026 18:15:05 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "negative",
-        "reason": "緊縮／景氣風險"
-      },
-      {
         "title": "An Updated Outlook for Interest Rates in 2026 and 2027 - Oklahoma Farm Report",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWRvbU9RM3lERDAzLVYwRUNwZVo1bTNWdENXYUFIUE1ueWJNTG84Ui1KeGdvS1JRc3JNZHNDRkJYckY0TjVWZUx6dXhUTjRnTWpPT2o0aXRhZnFiTzFXUjRCREZmUm1oQXpKaUwyQlRIc05XLWdFMmdCMW56eTk2WTlGVkpKN2dhTWZHX3dKd2Q2MXFRWTNuQmhRelpjVmpmS0NGVVprdF8?oc=5",
         "published": "Thu, 17 Dec 2026 09:23:31 GMT",
@@ -63,14 +63,6 @@
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQQ2pHWEhxallpbF9aU0wtZUNPSVpBcFJYR2pwckt6ckRyMlpYYVdGRUVWelpUbTFzVW1sNWRiSk9mVUp0MXZKa2pSNnNiY05sMkx5eXlMTFpiS3dNaFhYYlFoOElBNjNKLWFLelF6RGlsVTA?oc=5",
         "published": "Thu, 17 Dec 2026 17:10:43 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
-      },
-      {
-        "title": "Professional Forecasters’ Past Performance and the Outlook for 2027 - Federal Reserve Bank of St. Louis",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2pyS21ReFIweFVBbFM1V2xzOUh2ay1oNkJqTGRYSGZjWGJmS1AwTkdPMTUxaWdOYlE1T2ZfWWRoakVwLU5DeGVnV0VyQ0l5NkVlYTNpRV9CeTdBY3Zac3Y4NlBwdWVucjRkRmVtZ0h5QWRlVXNqc2JUQmZIWlVxaGp1M2huVmUyRUZ3MkxKeUV2S293Zm5paThpQTVBU0NQMDJRcVBQUXA?oc=5",
-        "published": "Tue, 15 Dec 2026 12:41:47 GMT",
-        "query": "US CPI jobs GDP Treasury yields economy",
         "direction": "neutral",
         "reason": "中性／待確認"
       },
@@ -91,15 +83,23 @@
         "reason": "中性／待確認"
       },
       {
-        "title": "What’s Ahead in 2027 and Beyond for Inflation, Fed Rate Cuts, and More - Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOUd2VE9hNG5jbU1hTGcwVEJQR1pJdXJualh2SERqZ2hKTGhmRHF6TVBuUW9fMmxWRTJzZ3dwdDg2R3hvUHNuek5QMjFyN2hLM05xR1lfbkpzV2lNQXF2YXhiLWlOQjRHY1FxZld6aW9aTXdkLTQwaGZVdUtxMTRXQjFRM1QxQ2tUTEd6RzFjYkZJUQ?oc=5",
-        "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "title": "The Weekly Bottom Line - TD Economics",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iS3JheUxIbE9wdXkzWk1rUkxjT1p6VTJWeW1uMVpPY1hKYTMtNFF2Qzh1ck5JNTNKVGRSWXlBOWFta2xtZ2tVUTVhT0FlUmpqX1M2UngxLXRZZw?oc=5",
+        "published": "Fri, 18 Dec 2026 08:00:00 GMT",
         "query": "US CPI jobs GDP Treasury yields economy",
-        "direction": "positive",
-        "reason": "寬鬆／景氣改善"
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
+        "title": "What’s happening this week in economics? - Deloitte",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
+        "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+        "query": "US CPI jobs GDP Treasury yields economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
       }
     ],
-    "updated_at": "2026-12-22T15:29:17.282358+08:00",
+    "updated_at": "2026-12-23T04:05:51.631019+08:00",
     "errors": []
   }
 }
