@@ -1,14 +1,14 @@
 {
-  "cached_at": 1797889808.044739,
+  "cached_at": 1797906916.0004606,
   "data": {
     "items": [
       {
-        "title": "Trump’s False, Unsupported Claims About Interest Rates - FactCheck.org",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnlNZTZNU21RRmZXaDZqTUx4MkNHejBIWTZURzBSbUl4UTcxdjVnTHRRb1ZYZXhwSU14YVIwUmp5eDdpOWVTa3lkUnNLYmdpTEhxQ1YwVXNCSlptTWVNYnlrdmt5bUw4Q2JPRnplM2RWYm1ycllsckd4OU1Eb3MtR1Z1V0VHMFQ2c0RHSEc2cTI?oc=5",
-        "published": "Mon, 14 Dec 2026 23:19:16 GMT",
+        "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVRRR1BuMkZETXh5Zk83Qk14VzFHdmFzT001QWNhTHRsUVJ1cV9Ia2ZER1Q4WG9QQTNvX2g5RnZNZGFfcnkzTk95MWtQNGE1dTBmaVFaLTNYVVpMTFV4dnpxejZuS3dBeXd6a21sclkyMW9UR2ZnaGRDeU1SYm1zdV82Qk1wYUMxYlJ1clh0RzBfbmxrQlVqSGdHVWVWcHM0NXpqRQ?oc=5",
+        "published": "Mon, 21 Dec 2026 09:40:41 GMT",
         "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "neutral",
-        "reason": "中性／待確認"
+        "direction": "negative",
+        "reason": "緊縮／景氣風險"
       },
       {
         "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
@@ -17,14 +17,6 @@
         "query": "Federal Reserve interest rates inflation US economy",
         "direction": "positive",
         "reason": "寬鬆／景氣改善"
-      },
-      {
-        "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVRRR1BuMkZETXh5Zk83Qk14VzFHdmFzT001QWNhTHRsUVJ1cV9Ia2ZER1Q4WG9QQTNvX2g5RnZNZGFfcnkzTk95MWtQNGE1dTBmaVFaLTNYVVpMTFV4dnpxejZuS3dBeXd6a21sclkyMW9UR2ZnaGRDeU1SYm1zdV82Qk1wYUMxYlJ1clh0RzBfbmxrQlVqSGdHVWVWcHM0NXpqRQ?oc=5",
-        "published": "Mon, 21 Dec 2026 09:40:41 GMT",
-        "query": "Federal Reserve interest rates inflation US economy",
-        "direction": "negative",
-        "reason": "緊縮／景氣風險"
       },
       {
         "title": "Time for an inflation rethink? - Equitable Growth",
@@ -67,6 +59,14 @@
         "reason": "中性／待確認"
       },
       {
+        "title": "The U.S. and Europe might face different interest rate paths in 2027 - Axios",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQQ2pHWEhxallpbF9aU0wtZUNPSVpBcFJYR2pwckt6ckRyMlpYYVdGRUVWelpUbTFzVW1sNWRiSk9mVUp0MXZKa2pSNnNiY05sMkx5eXlMTFpiS3dNaFhYYlFoOElBNjNKLWFLelF6RGlsVTA?oc=5",
+        "published": "Thu, 17 Dec 2026 17:10:43 GMT",
+        "query": "Federal Reserve interest rates inflation US economy",
+        "direction": "neutral",
+        "reason": "中性／待確認"
+      },
+      {
         "title": "Professional Forecasters’ Past Performance and the Outlook for 2027 - Federal Reserve Bank of St. Louis",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2pyS21ReFIweFVBbFM1V2xzOUh2ay1oNkJqTGRYSGZjWGJmS1AwTkdPMTUxaWdOYlE1T2ZfWWRoakVwLU5DeGVnV0VyQ0l5NkVlYTNpRV9CeTdBY3Zac3Y4NlBwdWVucjRkRmVtZ0h5QWRlVXNqc2JUQmZIWlVxaGp1M2huVmUyRUZ3MkxKeUV2S293Zm5paThpQTVBU0NQMDJRcVBQUXA?oc=5",
         "published": "Tue, 15 Dec 2026 12:41:47 GMT",
@@ -99,7 +99,7 @@
         "reason": "寬鬆／景氣改善"
       }
     ],
-    "updated_at": "2026-12-22T05:50:08.497788+08:00",
+    "updated_at": "2026-12-22T10:35:16.528535+08:00",
     "errors": []
   }
 }
