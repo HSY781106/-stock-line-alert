@@ -13920,36 +13920,60 @@
     },
     "provider": "groq"
   },
-  "trump_v21826:__MARKET__:5b0c8a4955d22f40dffec1de": {
-    "ts": 1797969926.4334626,
+  "trump_v21826:__MARKET__:8e1e692baa26751b48e90969": {
+    "ts": 1797970344.271994,
     "data": {
       "items": [
         {
           "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "unknown",
+          "reason": "可疑宣傳或金融行銷活動，與實際Trump政策傳導無直接關聯。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "無直接政策傳導機制→市場整體→整體市場",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 1,
           "direction": "negative",
           "score": -2,
-          "confidence": 0.8,
-          "policy_stage": "announced",
-          "reason": "出口管制加嚴",
+          "confidence": 0.75,
+          "policy_stage": "considering",
+          "reason": "批評特朗普政策可能削弱關鍵礦物自身推動政策，加劇供應鏈不確定性。",
           "relevant": true,
           "affected_channel": "供應鏈",
-          "transmission": "出口管制→半導體產業→市場需求下降",
-          "exposure": "受影響"
+          "transmission": "政策立場矛盾→稀土關鍵礦物供應不穩定→美股整體相關產業受挫",
+          "exposure": "受影響的產業為稀土與關鍵礦物供應鏈相關類股"
         },
         {
           "id": 2,
           "direction": "negative",
-          "score": -1,
-          "confidence": 0.6,
+          "score": -2,
+          "confidence": 0.85,
           "policy_stage": "announced",
-          "reason": "關鍵礦物政策受挫",
+          "reason": "眾議院通過廣泛晶片出口管制法案送交川普，收緊半導體出口限制。",
           "relevant": true,
-          "affected_channel": "成本",
-          "transmission": "政策削弱→稀土供應→成本上升",
+          "affected_channel": "出口",
+          "transmission": "出口管制法案通過→限制半導體科技出口→影響晶片及科技類股營收與整體市場估值",
+          "exposure": "受影響的產業為半導體與AI硬體設備產業"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "unknown",
+          "reason": "涉及SpaceX股票與兒童帳戶話題，屬企業個人行銷新聞，無實質政策影響。",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "無直接政策傳導機制→市場整體→整體市場",
           "exposure": "證據不足"
         }
       ]
     },
-    "provider": "groq"
+    "provider": "gemini"
   }
 }
