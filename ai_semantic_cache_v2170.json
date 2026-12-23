@@ -14071,5 +14071,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:5114c8ffe435fd733fa7eaa8": {
+    "ts": 1798054969.514043,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.75,
+          "policy_stage": "threat",
+          "reason": "川普質疑晶片法案，增加半導體補貼不確定性。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "川普質疑晶片法案→政策預算增添變數→整體美股及科技股評價承壓",
+          "exposure": "美股大盤/科技股指"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "排除對伊朗立即行動，緩和中東地獄風險，油價下跌。",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "地緣政治風險降溫→原油風險溢價消除→能源股與能源大盤承壓",
+          "exposure": "能源產業/Brent原油期貨"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "晶片出口管制言論與PCE數據並存，市場觀望。",
+          "relevant": true,
+          "affected_channel": "出口",
+          "transmission": "出口管制擬議→貿易不確定性增加→市場整體觀望",
+          "exposure": "美股大盤/半導體板塊"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.8,
+          "policy_stage": "threat",
+          "reason": "川普直指中國晶片法案可能導致晶片股大跌。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "負面政策言論→市場情緒受挫→半導體產業賣壓衝擊大盤",
+          "exposure": "美股大盤/半導體ETF"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }

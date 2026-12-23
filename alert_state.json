@@ -19,7 +19,7 @@
       "alert_sent": false
     },
     "QQQ": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
@@ -57,12 +57,12 @@
       "session_key": "2026-12-23"
     },
     "QQQ": {
-      "last_check": "2026-12-23T04:12:57.348971+08:00",
-      "last_price": 666.6300048828125,
+      "last_check": "2026-12-24T03:43:25.019857+08:00",
+      "last_price": 675.0999755859375,
       "last_interval_low": 675.22998046875,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-22"
+      "session_key": "2026-12-23"
     },
     "台灣加權指數": {
       "last_check": "2026-12-23T09:06:18.498611+08:00",
@@ -79,19 +79,19 @@
   },
   "target_buy_point_alert": {
     "0050 元大台灣50": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "locked": false,
       "notified_at": "2026-09-07 11:59:19",
       "notified_score": 87
     },
     "2330 台積電": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "locked": false,
       "notified_at": "2026-09-07 11:59:22",
       "notified_score": 92
     },
     "QQQ": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "locked": false,
       "notified_at": "2026-09-18 01:46:32",
       "notified_score": 91,
