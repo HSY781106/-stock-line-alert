@@ -14127,5 +14127,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:17da3cf0b024463f2fd0fd5c": {
+    "ts": 1798055155.6190963,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.75,
+          "policy_stage": "considering",
+          "reason": "通膨高於預期加上特朗普質疑晶片法案，打擊科技股信心。",
+          "relevant": true,
+          "affected_channel": "估值與補助政策",
+          "transmission": "晶片法案不確定性→半導體資本支出放緩→大盤科技股估值修正",
+          "exposure": "半導體產業及整體科技權重股"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "維持新墨西哥州歷史公園周邊油氣鑽探緩衝區，政策立場溫和。",
+          "relevant": true,
+          "affected_channel": "供應與土地使用",
+          "transmission": "限制特定區域鑽探→局部產能受限→對整體市場影響有限",
+          "exposure": "美國本土頁岩油氣探勘與生產業者"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "排除對伊朗立即軍事行動，地緣政治風險溢價迅速消退。",
+          "relevant": true,
+          "affected_channel": "地緣政治溢價與國防需求",
+          "transmission": "中東局勢降溫→國防軍工板塊避險需求減少→相關標的短期回檔",
+          "exposure": "國防軍工與航太巨頭"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "排除對伊朗行動導致原油風險溢價消除，油價下挫。",
+          "relevant": true,
+          "affected_channel": "大宗商品價格與營收",
+          "transmission": "地緣緊張緩和→原油風險溢價回落→石油股營收預期下修",
+          "exposure": "傳統能源與石油勘探產業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
