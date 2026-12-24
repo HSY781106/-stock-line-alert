@@ -14239,5 +14239,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:861b3bb175ea71c724820227": {
+    "ts": 1798096436.4029875,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "threat",
+          "reason": "對晶片法案提出不確定性，市場觀望",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "Trump言論→晶片法案補貼疑慮→整體市場觀望",
+          "exposure": "整體美股市場與半導體權重股"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 1,
+          "confidence": 0.8,
+          "policy_stage": "paused",
+          "reason": "美中貿易停火延長六個月，緩減關稅與出口限制壓力",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "貿易停火延長→降低科技供應鏈斷鏈風險→提振市場信心",
+          "exposure": "科技股與美中貿易曝險企業"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "排除對伊朗立即軍事行動，地緣政治風險溢價消除導致油價下跌",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "無立即軍事行動→地緣政治溢價消退→原油與能源板塊走低",
+          "exposure": "能源產業與原油商品期貨"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "排除對伊朗軍事打擊，原油風險溢價迅速回落",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "軍事衝突威脅解除→原油避險需求下降→市場油價走低",
+          "exposure": "能源產業與原油商品期貨"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
