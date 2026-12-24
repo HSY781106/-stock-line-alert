@@ -14296,8 +14296,8 @@
     },
     "provider": "gemini"
   },
-  "trump_v21826:__MARKET__:aa6b6aae83da4a296e37130f": {
-    "ts": 1798141492.3161042,
+  "trump_v21826:__MARKET__:b715f2bc8d11223683d4048e": {
+    "ts": 1798142025.4023697,
     "data": {
       "items": [
         {
@@ -14306,47 +14306,47 @@
           "score": -3,
           "confidence": 0.85,
           "policy_stage": "considering",
-          "reason": "簽署法案限制高階晶片出口直接削弱海外市場需求。",
+          "reason": "限制高階晶片出口將打壓半導體產業需求。",
           "relevant": true,
-          "affected_channel": "出口/需求",
-          "transmission": "川普限制高階晶片出口→減少AI晶片海外出貨量→整體晶片市場受創",
-          "exposure": "科技股與半導體板塊（如NVIDIA、AMD）"
+          "affected_channel": "出口限制與需求受阻",
+          "transmission": "限制先進晶片出口政策→全球半導體供應鏈受限→美股科技板塊估值受壓",
+          "exposure": "全球半導體與AI晶片龍頭企業"
         },
         {
           "id": 1,
           "direction": "neutral",
           "score": 0,
-          "confidence": 0.7,
-          "policy_stage": "unknown",
-          "reason": "伊朗政策增添能源市場不確定性，多空因素交錯。",
-          "relevant": true,
-          "affected_channel": "供應鏈/估值",
-          "transmission": "中東地緣政策演變→原油供給預期波動→能源板塊震盪",
-          "exposure": "能源板塊（如XLE、ExxonMobil）"
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "個案發行與市場大盤無直接傳導關係。",
+          "relevant": false,
+          "affected_channel": "資本市場資金分流",
+          "transmission": "政策提及特例股票帳戶→對整體大盤指數影響有限→市場影響中性",
+          "exposure": "證據不足"
         },
         {
           "id": 2,
           "direction": "neutral",
           "score": 0,
-          "confidence": 0.75,
-          "policy_stage": "paused",
-          "reason": "緩和對伊朗擔憂致油價微跌，但全年仍看增，影響中立。",
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "伊朗政策增添能源業不確定性，利弊互相抵銷。",
           "relevant": true,
-          "affected_channel": "成本/需求",
-          "transmission": "川普態度放緩→中東溢價消除→原油價格短線回檔",
-          "exposure": "原油期貨與整體能源市場"
+          "affected_channel": "原油供給與價格波動",
+          "transmission": "中東地緣政策調整→能源供應預期改變→整體市場板塊輪動中性",
+          "exposure": "整體能源板塊與原油期貨"
         },
         {
           "id": 3,
-          "direction": "positive",
-          "score": 2,
-          "confidence": 0.8,
-          "policy_stage": "considering",
-          "reason": "川普質疑晶片法案並延緩限制，激勵半導體反彈。",
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "伊朗局勢緩和導致油價回落，降低通膨壓力但壓制能源股。",
           "relevant": true,
-          "affected_channel": "需求/估值",
-          "transmission": "推遲或反對晶片限制法案→降低出口監管疑慮→晶片股估值修復",
-          "exposure": "AI晶片龍頭（如NVIDIA）與半導體指數"
+          "affected_channel": "通膨預期與成本壓力",
+          "transmission": "緩和伊朗衝突言論→國際油價下跌→減輕市場通膨壓力但壓制能源股",
+          "exposure": "整體能源板塊與通膨敏感標的"
         }
       ]
     },

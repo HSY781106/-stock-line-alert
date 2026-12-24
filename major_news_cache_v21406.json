@@ -1,6 +1,6 @@
 {
   "2330": {
-    "fetched_at": "2026-12-25T03:45:22.085622+08:00",
+    "fetched_at": "2026-12-25T03:54:16.044107+08:00",
     "adjustment": -9,
     "events": [
       {
@@ -88,7 +88,7 @@
     "lookback_days": 14
   },
   "3711": {
-    "fetched_at": "2026-12-25T03:45:26.262435+08:00",
+    "fetched_at": "2026-12-25T03:54:20.049482+08:00",
     "adjustment": 0,
     "events": [
       {
@@ -250,7 +250,7 @@
     "lookback_days": 14
   },
   "0050": {
-    "fetched_at": "2026-12-25T03:44:52.596226+08:00",
+    "fetched_at": "2026-12-25T03:53:45.444075+08:00",
     "adjustment": -2,
     "events": [
       {
@@ -338,7 +338,7 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-12-25T03:45:31.063708+08:00",
+    "fetched_at": "2026-12-25T03:54:25.048113+08:00",
     "adjustment": 0,
     "events": [
       {
@@ -402,20 +402,20 @@
         "status": ""
       },
       {
-        "title": "AdaraResearch的NASDAQ:QQQ的QQQ 5m ORB Backtest: What 0.02% Slippage Does (11 Years) - TradingView",
-        "source": "TradingView",
-        "date": "2026-12-19T02:24:52+08:00",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzdfLXoxMDJHOEJ5SklZUWdCZGI5MWdRWUl0b09MSzkwMW9KeGdMMFpsckcyNnVpcjd3b1lZZlp3cDRPdUYzNHJlYUtQSXR6VEZxNXhfOXdjSmRTa3NoNmUySVJOQ1d1SlQzcEs1M3luanV5Sk5nRlZ4QjlIN045Rl9XYWY3Wmk4RnFuSzhSMFdHcTNsNVNuYmNZWVRLODVB?oc=5",
+        "title": "EQQQQ 對 TWD：Invesco QQQ Trust (EQX Tokenized ETF) 以 New Taiwan Dollar 為單位時的匯率 - Coingecko",
+        "source": "Coingecko",
+        "date": "2026-12-19T02:14:33+08:00",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVY1YnhrNXBoMS1CcUU4OXZSUWNBdm1mZWJ2QlliUHFWdllxTXUtdW04dUMzLXRTN1hfejVYYmpzdmRxUEFVVm9xQTNrNDViVndiY0o3RlJaNWFuUFdxZEFvWkFiNXlKTEdDaHk5MkFNdmZxY0dDYjRJX29yalVqSk5raUxuTzZfazlFWl9HUWkyOVhfd1RIWDg0YngxanlfaW5mVE1IczZvUUJP?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
         "status": ""
       },
       {
-        "title": "Invesco QQQ Tokenized Stock (Reality) RQQQ (RQQQ-USD) 的即時價格、新聞、圖表及價格記錄 - Yahoo 財經",
-        "source": "Yahoo 財經",
-        "date": "2026-12-20T20:40:21+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4S2xJeFZVeXVNT2lIbEZ2UDIydC1qOWVTeS1mblR5QmdWYjlPclFYOVd4dmNua1REbWV6UFFJSjlfY3hIdTdJODhHUXRRMUVmMVBnMjZGQQ?oc=5",
+        "title": "AdaraResearch的NASDAQ:QQQ的QQQ 5m ORB Backtest: What 0.02% Slippage Does (11 Years) - TradingView",
+        "source": "TradingView",
+        "date": "2026-12-19T02:24:52+08:00",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzdfLXoxMDJHOEJ5SklZUWdCZGI5MWdRWUl0b09MSzkwMW9KeGdMMFpsckcyNnVpcjd3b1lZZlp3cDRPdUYzNHJlYUtQSXR6VEZxNXhfOXdjSmRTa3NoNmUySVJOQ1d1SlQzcEs1M3luanV5Sk5nRlZ4QjlIN045Rl9XYWY3Wmk4RnFuSzhSMFdHcTNsNVNuYmNZWVRLODVB?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
