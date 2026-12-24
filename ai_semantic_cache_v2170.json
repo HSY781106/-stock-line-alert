@@ -14351,5 +14351,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:c0310a12602caef381ee6c15": {
+    "ts": 1798146157.0996468,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "簽署晶片法案帶動稀土需求預期上升。",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "晶片法案推進→半導體供應鏈需求增加→稀土產業獲利預期上升",
+          "exposure": "全球半導體與稀土關鍵礦物產業"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "預告簽署出口管制法案但警告潛在問題，影響未定。",
+          "relevant": true,
+          "affected_channel": "出口",
+          "transmission": "出口管制法案→限制AI晶片出口額度→半導體與AI產業市場波動",
+          "exposure": "美國AI晶片與半導體出口業者"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "川普表示將簽署AI晶片出口法案，市場觀望細節。",
+          "relevant": true,
+          "affected_channel": "出口",
+          "transmission": "管制法案簽署→影響海外AI晶片銷售→大盤半導體類股估值調整",
+          "exposure": "整體AI晶片產業與硬體供應鏈"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "伊朗政策決策增加能源市場不確定性，壓抑能源股。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "地緣政治政策變化→影響原油供給與油價預期→能源類股承壓",
+          "exposure": "全球原油及傳統能源產業"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
