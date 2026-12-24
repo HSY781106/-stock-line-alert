@@ -1,6 +1,6 @@
 {
   "2330": {
-    "fetched_at": "2026-12-24T15:14:26.343758+08:00",
+    "fetched_at": "2026-12-25T03:45:22.085622+08:00",
     "adjustment": -9,
     "events": [
       {
@@ -16,18 +16,8 @@
       {
         "title": "三大法人買賣超 – 外資買超(2330)台積電、(2891)中信金，投信買超(6669)緯穎、(1301)台塑，法人合計買超205.02億元 - 永豐金證券",
         "source": "永豐金證券",
-        "date": "2026-12-18T19:56:46+08:00",
+        "date": "2026-12-18T17:00:58+08:00",
         "link": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQcXVKWkVFeFV0YUpQOVVNeW55RmI0bGpORzNlRFZuUk8xTzl3T0p5cWstMzVZN1JXcVQydkpkeVFIRGZuVkZSMVVicXJaWGd0M3pZRWJaNW1haUgySXlxd1o5VjJ4Rm5YaDZrRlE1TVZOeWxQZ0lPQTNtM3FhWl9WX2FoMjY4Mi03bkk0anlFQU5pdzVHaGJ6QTJtQjJrNXZyU0ZQWHZpc0VXSEFCVWN3YThEZlVtQTg1UjlMRTVhcVRnV0lDYzdFQi1PYUI2ZEV0NGMzMzExb1ZaWkYxZ3V2MU5mZXRHS05YVDUzWUp3cGRpTVdDZmVxYkhwRXktOHM1WVN1VEt1TDZXWWkzMjNrN3NfbkVQXzlHV2Zta2lNSFowYjUxcXZYZmJlWUVrSWFyeFFQSGpPM29YU2RDZzUzeTBpU2lieTV3SFRrLTA5VmxhcWE4VGh",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "2330 台積電 - 〈台股盤前要聞〉環球晶徐秀蘭：明年營運展望超預期、國票金明年股利配發率恐難維持9成 - 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-21T13:27:39+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fRllyR252bURSakdRWlFDb081ZjA0ZEFsTmxveXRLMXI2ZGt1NlZsOExuOG9SR2JKeWtSc2RSc1RKUUQ5UnpZbUtTLXNqNU9jdU9zQjl4Nk8?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -54,6 +44,16 @@
         "status": ""
       },
       {
+        "title": "2330 台積電 - 《台積電》盤中發出起漲訊號、盤後又入選「主動式ETF加碼」 - 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "date": "2026-12-22T01:04:16+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByTzNTU0xhcmVkTlBKbldSVVlMLXJDR2ZJQ3hnZ3kzLU5kNVhoQnJtcjNiNWxuWERnbU1jWkk5NmxEWm1ZWmJYV3Rxc3RXVUl3UE40QXRPcW4?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
         "title": "2330 台積電 - 廢半重挫，真的廢了- 股市爆料同學會 - CMoney",
         "source": "CMoney",
         "date": "2026-12-22T03:40:20+08:00",
@@ -64,20 +64,20 @@
         "status": ""
       },
       {
-        "title": "2330 台積電 - 《美股》耶誕前那指揚費半、Anthropic逆勢承壓- 股市爆料同學會 - CMoney",
+        "title": "2330 台積電 - 12/22開盤前先看兩大重點： - 股市爆料同學會 - CMoney",
         "source": "CMoney",
-        "date": "2026-12-22T08:01:03+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wRE43MkhaRFlzeDNZZXM1MzQ2cUxPS3VGUTVNd3RXUGhBSWlmaU1CcFNObm4zX2huRWNJMWlhbmNVdTlJa0xtLVpGbnR6aWZvRno3cFlUMVA?oc=5",
+        "date": "2026-12-22T08:54:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JMzRXRzJVSnh3ZnBTNVJXWS1GejRQQXRBdGRDNVQ5NnZYbWpqUWpqWEdmVEJaRzNIYzhIdTI1YUNPYV9ReE9rYUlGbHE1bGlsOGFfczhXdlU?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
         "status": ""
       },
       {
-        "title": "2330 台積電 - 世界第一台積電明天很大機會衝上2300 - 股市爆料同學會 - CMoney",
+        "title": "2330 台積電 - 《台積電》三大法人賣超5,482 張，AI 盤中同步發出轉弱訊號- 股市爆料同學會 - CMoney",
         "source": "CMoney",
-        "date": "2026-12-22T08:24:25+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xOVBxdVBLc0lBbXcwbzI0WDdTcTdGQ3hwdGc2SmVnZUFRQzNYTGQwM1lKalRmdmJtZWVvUG5zcTBaeldwbkxDMUsxN1NqR2wtRnY5V2JaWVA?oc=5",
+        "date": "2026-12-22T08:58:04+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5COU5MNjlYaUY3VUVtdnB2LUZRaEx5cm8yVU0wR0Zab1JqT0xld28yT2REZkhNSUhwSGFMc2dGVGdpYlZJXzY5OVAzUzZuWlFabGxib1RkU18?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -88,29 +88,9 @@
     "lookback_days": 14
   },
   "3711": {
-    "fetched_at": "2026-12-24T15:14:31.133121+08:00",
+    "fetched_at": "2026-12-25T03:45:26.262435+08:00",
     "adjustment": 0,
     "events": [
-      {
-        "title": "焦點股》日月光投控：營收連5個月飆新高 漲逾半根停板 - 自由財經",
-        "source": "自由財經",
-        "date": "2026-12-10T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yeVZCQWdUTzZjZmducGFoZXk5RkVxRTVqZjJaWmtNVVZoeHhGd1dPNmo1TVlQc3VZVTY1YTRLVDItRThrQ0VQczY3SEF5dmxRTWlra0dLWHJfUHFHTmtz0gFkQVVfeXFMTVFsYVJOalBZakdkdFRTT2lMZGRGWUpSUVNOWFNOdUpMZ0F4S1NvN1pJRkRqa3BBODFPSzlJMDZublBnNkdqMVVncVdJTzRZZEZHN29aempOM2h1Y29PNzBaVlFGNg?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "年報全方位解密—(3711) 日月光投控｜理柴知道:法說最速報! - 方格子 - vocus.cc",
-        "source": "vocus.cc",
-        "date": "2026-12-11T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VUzBia2VnOGg0em45Nm5rZnNKUTRwYWZVRmNhUWViZ1d4RnZoZEloOG14RmRxRVR3VER4akpMNWc5UzhxeXN4aGRfQkptWGpSNXFNaUtYaUFPYjl4RUHSAWNBVV95cUxQRUNOWVZYdERRRXNXOEVOcDREb3FUMU5mN0ktYTBWa2tzN2twcjZodXNqNHU1RjBCbTlIY1NlbnJZZU1xY21LdTNTbjdnbDZKZHpkQ0xZQkdqQldqUzg1WU5lX1k?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
       {
         "title": "焦點股》日月光投控：大漲超過6％ 力拚重返年線之上 - 自由財經",
         "source": "自由財經",
@@ -132,20 +112,10 @@
         "status": ""
       },
       {
-        "title": "3711 日月光投控- 12/14主動式ETF籌碼日報（金流版） - 股市爆料同學會 - CMoney",
+        "title": "兩個月內三次擴廠！日月光投控砸3.1億準備搶單 - CMoney",
         "source": "CMoney",
-        "date": "2026-12-14T19:33:29+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ualRqQmJFUWhMbkE4YlQ3X05feGJta2NUcGlQQlU3UHYxRnBlRy1RR3A4dzBBb2M5M1QyekxhV21GSm1FODJGYkFoLW5xeU05MjNyb1d3c0g?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "【即時新聞】日月光投控擴大高雄先進封裝布局，租南科1.7萬坪土地月營收創歷史新高！ - CMoney投資網誌",
-        "source": "CMoney投資網誌",
-        "date": "2026-12-15T06:13:14+08:00",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDFoSUdseUhoZWcwb2FGWERNZEhGS2ctTS1MQmJyOGFKbHRYdEV0bHY2X3E3bmNjYnZidVN0alU2LXcwR081MDBZbmFBRk9Vb1ZNNG5VZnBqYTVLZ2dxY29BNmYwS3lXanVqeVV2Q1NGSEFyTExhQld0QnRGOTVJRm5GZk9BSWZQd0lmWHlXTDk?oc=5",
+        "date": "2026-12-15T18:01:53+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4aUZCbi1PTld2RVhJUUhsclU4SnU5MElzV0ZKeWdqRU1sM3U1TGlqOVBYOEJ3MGZqRktqWmtsb05HNEtlLXJ3dTJPSzJNRlFLRHY1Q0tpaGI?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -166,6 +136,36 @@
         "source": "台視全球資訊網",
         "date": "2026-12-16T11:20:34+08:00",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNDRmb1drTU8zQTUxRkJTdnl3ak4weEV2QmxoRXR6VllxdVd2R0t2UHBpdDhJT3loVVdsYjhUU05HbHlVWWtXeEFrUnR2bHVFZGdXSm5jYUNzNzVZWFlkMThmekJtLW4yazAzVVoyTjNxYmhlRDlmcHE2cHJkZWNIVEl1dVpTU0xTMTByUk5JRzRDUQ?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "3711 日月光投控- 拼AI拼漲停- 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "date": "2026-12-17T07:28:22+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Yc0o5MXozRHpzWVFCX1diWlBGZ0I1SFliYkxSNXVqRDc2TEZkM25aTUw4Y3FwRkNhM0FMS1l6eERFMkdIdV84S2FQa0hwT2J6Q1FlYzJ5NlM?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "日月光投控：矽品精密工業取得廠務工程，計約13.1億元 - 台視全球資訊網",
+        "source": "台視全球資訊網",
+        "date": "2026-12-17T18:20:22+08:00",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVE0ZVJETnc0QmFPOF8tZXVpMlVOQThoZVdKb0p1UUNoc29DRHQ3SGJ4eGh5NThDd2VyQVRzTVpvV3hvS1ROclRKZW9kMkNybWo5V1NrUVVYMGw0WTRzM1dwdElCMTBNZjBqX0xmRlN0clBtekJTR1hKVG9jMURUZ1NEOWk2c09xbkZKWFJ6MUpsQzNjNWhBc2pMQ0s?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "3711 日月光投控- 一家打趴全台建商！日月光狂砸707 億買廠房比建商全年買... - 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "date": "2026-12-20T07:56:17+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92VmFVb0NFblpLMnkwb0lLeE5kRWM2cGNfVHk5N0NubV9MWnNQbUV5Tko0cXNFOVREcFNkZS1qR0tuQmpobHpOcW5nNnhUS1daUUdHVEdIWjY?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -250,48 +250,18 @@
     "lookback_days": 14
   },
   "0050": {
-    "fetched_at": "2026-12-24T15:13:56.433035+08:00",
-    "adjustment": 0,
+    "fetched_at": "2026-12-25T03:44:52.596226+08:00",
+    "adjustment": -2,
     "events": [
       {
-        "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、009816 凱基台灣TOP50、2330 台積電、00878 國泰永續高股息(1210)｜豐雲學堂2026 年 12 月 - 永豐金證券",
-        "source": "永豐金證券",
-        "date": "2026-12-10T15:28:47+08:00",
-        "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxOWGVOa1ZxUThuUFVSRGtPM2ZXUDZtUEp2YmladnU4bmxITVl6Y0p6aDJFZUxiTk9Wd3ZOM2Zja0tFbU5aZ0trdEx6QTNHUmw4WkU0VTV5Tjl0WUxORWxHTXByZ1JxMnlaQWlPVlRBY2s5RjlqYzI4T09KZ2tNaC01a1ZqQldlZVc1dHdFVGlfaHIzelJ0SW45SFJNNHFpUlRBX3VwVFZaeWo5SThpaFZXRjV1OElqam9yaUtVV0hKTmlpM1lhclJweHdPUE85SWRYZG83cTBQZEpEWGVaM2pCbmMxWnd5Nlg3U3l0SnE4aElrYjFPWVBEMnpMYzdNZDduVm9QZjRuRV9xRFZ4eU1nLTFNTnhRN0ZiWHBTZXZ6RDJhSDZBdHlVb09FQ0FRWFZKQ09uLWhnM3pEYkQ1TC0zNDl6ZExfTHNMWnB1QllwZEVxMlBfUnR",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "0050 配息時間表：歷次金額、除息日與一年配幾次 - 口袋證券",
-        "source": "口袋證券",
-        "date": "2026-12-10T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6dXpxWU9HVHdJdHdzaks2OHpfZFp3dWF6aFRnd0N1eWl1d21hY0E1MkctWVFYQ1BHWTNpZmJDd1REQ2hId2xTTlpiTURwbWUzY09UbnFB?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "0050爆4707萬股「一天翻11倍」！台股暴跌、小資族狂掃8檔ETF - Yahoo股市",
-        "source": "Yahoo股市",
-        "date": "2026-12-10T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQY08xelJ3T3NpLUpSQUVGRksyc1NMVS0wODdtT19RRmJzcGl3M0xBU1VVbXh1dUg0eXQ1QmV3LXZ1RmlQZHRjZ0d5LS12RjRvQlprZkpKSUlLZk5FT3Q0ZF9EY0pGVHdVOWdCcHdaVWdlOUowVjZBdllSdC16aXhGZFJXbF9ZUGotWHEtUnRHVi1yWmpXYzg1S0Q2b29wX1BQV0RPd3dPWjlGM0VFNmJ2TWVCQ2hndkpfNkh0cFF3TjR0S0lUZm53V3NBNG9QUGZNS0kzT2ZUcWYxYUJsWVdXLVRyNlpoOWI2VmY4NnlqOG0zMjhTVlFBWDBmbVJYMFFoM0dzM3RmT2tqNC1pZWUwRlpRbnFPSWNMZW96dlBkMW9CaGt0dkNDV2FyMks3aWJFM1RRa2x4b0puZlZPSjc3R19UUnNzdDEtY2FMaTNCZXhpS0RnaFV",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "0050 元大台灣50 - 【即時新聞】0050股價盤中急殺逾5%，外資狂倒11萬張能抄底嗎？ - 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-10T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iZEdjTEN2anRBUXRsQ1hodGk4aWZJLWd3R3NUd01OR2lmMDdlbXQ1VWFRUURsUW5XTkdFQjVtWHVQNDNsNWo5SDVxdGpsRGJURm95M0gxdks?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
+        "title": "剛買0050就碰到大跌！股市小白慌了「怎熬過空頭」：都是辛苦錢 - ETtoday財經雲",
+        "source": "ETtoday財經雲",
+        "date": "2026-12-15T14:33:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FZlBXZ2ZzUG55OXFYazhKQTJuaHlqWGs2MzBrVWlsd1FWNnIyaTV2TWRkdmxwVGZjTnBZM1Z5VFdlc2czMllRaVZCbG9FODA1ZVHSAVBBVV95cUxNLVk1d0o2VnJaM1FsUXZUR1lndE9HZDZBWEFEc3RmTXF2N01lWmdSa0Q0eENEUHJORk02U0lKbTNfcDhCNWNoUUYtQmpqUzBLWg?oc=5",
+        "raw_adjustment": -5,
+        "adjustment": -2,
+        "label": "股價重大下跌",
+        "status": "重大負面事件"
       },
       {
         "title": "0050 元大台灣50 - 再做多小心燒炭小飛俠水行俠- 股市爆料同學會 - CMoney",
@@ -332,13 +302,43 @@
         "adjustment": 0,
         "label": "",
         "status": ""
+      },
+      {
+        "title": "0050 元大台灣50 - 拉開這一個維度，看盤心態完全不同- 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "date": "2026-12-12T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aTTNOcnUyR3NKY2FZWWkyQkR5M0RVSEhPZ3NULUNEQ21kdkpXU1pvUWZHUWxZS3MyUVVwemFKN2dtYjJJeWZ2bFpmd3huTEZKSlFBdHAtUW8?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、00878 國泰永續高股息、0056 元大高股息、00406A 主動中信台灣收益(1214)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "date": "2026-12-13T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxOMERJYmZMRlN5R29Qdk9KSnVWdGpKWjNoVlhhamhUY0FuNnlnM3JFcVhYSHVUX09Ia3puZnpSZ0U5eEpMam8tMXVrWk9MU1Jlb2ZWVU5QRHdmVnRHeXd6b3Q4ZExDS05RbXA0TUFndWJkR3Q4SmNCS1JJOUpBWUNMS3VjNWI3QWFobjM5WXNpZk9xTnZTZG1XeWY1ZFdmUmNWOFRnX0dybEphNFhCMGJ6eDNGTmh0VHlZZHllS01TeldsbWdTN3BsRWJmWlprWUVyT2J3dHA5ZllfdVZ1REt3WWtXS1diM0NHVE1KYVhNQzhWTFlGTkhHZWh5WWY3WU5SSXhZRjAyYmtjeEFISWtnN1E4SWJxVDlsbWtweFdDY01SbGVKb3dFZFk5aDFTZ0JiWDdiZ01HUUViYzdrTm43d3o5Nm1PS2NUUWw2NG5CbXpNUG5IZ3h",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "0050 元大台灣50 漲逾三成，定期定額為何還賠錢？ - 口袋證券",
+        "source": "口袋證券",
+        "date": "2026-12-15T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKeVdOeGJwaUh1aEwwMHFKMlVPZHhXU2MzSGNIZzZPWVVOM2FhRWRpZkNuc3RWMXhObUYtMEY3SFNWR3dvWjh4SDIxTGRWVC13UHhKY2d5UVZwa2hZWGJyUFZSWU5hZw?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
       }
     ],
     "source": "Google News RSS",
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-12-24T15:14:35.779198+08:00",
+    "fetched_at": "2026-12-25T03:45:31.063708+08:00",
     "adjustment": 0,
     "events": [
       {
@@ -402,20 +402,20 @@
         "status": ""
       },
       {
-        "title": "EQQQQ 對 TWD：Invesco QQQ Trust (EQX Tokenized ETF) 以 New Taiwan Dollar 為單位時的匯率 - Coingecko",
-        "source": "Coingecko",
-        "date": "2026-12-19T02:14:33+08:00",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVY1YnhrNXBoMS1CcUU4OXZSUWNBdm1mZWJ2QlliUHFWdllxTXUtdW04dUMzLXRTN1hfejVYYmpzdmRxUEFVVm9xQTNrNDViVndiY0o3RlJaNWFuUFdxZEFvWkFiNXlKTEdDaHk5MkFNdmZxY0dDYjRJX29yalVqSk5raUxuTzZfazlFWl9HUWkyOVhfd1RIWDg0YngxanlfaW5mVE1IczZvUUJP?oc=5",
+        "title": "AdaraResearch的NASDAQ:QQQ的QQQ 5m ORB Backtest: What 0.02% Slippage Does (11 Years) - TradingView",
+        "source": "TradingView",
+        "date": "2026-12-19T02:24:52+08:00",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzdfLXoxMDJHOEJ5SklZUWdCZGI5MWdRWUl0b09MSzkwMW9KeGdMMFpsckcyNnVpcjd3b1lZZlp3cDRPdUYzNHJlYUtQSXR6VEZxNXhfOXdjSmRTa3NoNmUySVJOQ1d1SlQzcEs1M3luanV5Sk5nRlZ4QjlIN045Rl9XYWY3Wmk4RnFuSzhSMFdHcTNsNVNuYmNZWVRLODVB?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
         "status": ""
       },
       {
-        "title": "AdaraResearch的NASDAQ:QQQ的QQQ 5m ORB Backtest: What 0.02% Slippage Does (11 Years) - TradingView",
-        "source": "TradingView",
-        "date": "2026-12-19T02:24:52+08:00",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzdfLXoxMDJHOEJ5SklZUWdCZGI5MWdRWUl0b09MSzkwMW9KeGdMMFpsckcyNnVpcjd3b1lZZlp3cDRPdUYzNHJlYUtQSXR6VEZxNXhfOXdjSmRTa3NoNmUySVJOQ1d1SlQzcEs1M3luanV5Sk5nRlZ4QjlIN045Rl9XYWY3Wmk4RnFuSzhSMFdHcTNsNVNuYmNZWVRLODVB?oc=5",
+        "title": "Invesco QQQ Tokenized Stock (Reality) RQQQ (RQQQ-USD) 的即時價格、新聞、圖表及價格記錄 - Yahoo 財經",
+        "source": "Yahoo 財經",
+        "date": "2026-12-20T20:40:21+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4S2xJeFZVeXVNT2lIbEZ2UDIydC1qOWVTeS1mblR5QmdWYjlPclFYOVd4dmNua1REbWV6UFFJSjlfY3hIdTdJODhHUXRRMUVmMVBnMjZGQQ?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
