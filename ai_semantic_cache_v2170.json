@@ -14463,5 +14463,37 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:e490d490271f91b1ebcaf2f2": {
+    "ts": 1798183994.9542034,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "限制AI晶片出口",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "限制晶片出口→半導體成本上升→市場受影響",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "稀土出口管制",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "出口管制→稀土供應緊張→市場受益",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
