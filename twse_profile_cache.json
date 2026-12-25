@@ -1,5 +1,5 @@
 {
-  "cached_at": 1798141587.2800887,
+  "cached_at": 1798232818.396098,
   "data": [
     {
       "code": "1101",
@@ -5039,7 +5039,7 @@
       "industry": "其他電子業",
       "market": "TWSE",
       "symbol": "3665.TW",
-      "capital": 1995784050.0
+      "capital": 1997209050.0
     },
     {
       "code": "3669",
@@ -5131,11 +5131,11 @@
     },
     {
       "code": "3708",
-      "name": "上緯控股",
+      "name": "上緯投控",
       "industry": "綠能環保",
       "market": "TWSE",
       "symbol": "3708.TW",
-      "capital": 898428720.0
+      "capital": 907206890.0
     },
     {
       "code": "3711",
@@ -6999,7 +6999,7 @@
       "industry": "其他",
       "market": "TWSE",
       "symbol": "6655.TW",
-      "capital": 813214880.0
+      "capital": 811214880.0
     },
     {
       "code": "6657",
@@ -7944,6 +7944,14 @@
       "market": "TWSE",
       "symbol": "7867.TW",
       "capital": 1062000000.0
+    },
+    {
+      "code": "7874",
+      "name": "禾碩康-KY",
+      "industry": "其他",
+      "market": "TWSE",
+      "symbol": "7874.TW",
+      "capital": 270000000.0
     },
     {
       "code": "7901",

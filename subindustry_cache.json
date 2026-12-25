@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1798226995.9328618,
+  "_cached_at": 1798232835.4933724,
   "source": "TPEx/TWSE Industry Value Chain",
   "source_url": "https://ic.tpex.org.tw/company_chain.php",
   "cache_days": 30,
@@ -47721,6 +47721,18 @@
           "industry": "通信網路",
           "sub_industry": "電信服務業",
           "date": "2026-12-19"
+        }
+      ]
+    },
+    "7874": {
+      "subindustries": [
+        "產業鏈簡介"
+      ],
+      "records": [
+        {
+          "industry": "產業價值鏈資訊平台",
+          "sub_industry": "產業鏈簡介",
+          "date": "2026-12-26"
         }
       ]
     }
