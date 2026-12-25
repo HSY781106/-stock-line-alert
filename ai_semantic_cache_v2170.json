@@ -14495,5 +14495,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:7aac7932f75f097929aab7d4": {
+    "ts": 1798226808.8190145,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "簽署法案限制中國取得美國AI晶片，打擊晶片出口需求。",
+          "relevant": true,
+          "affected_channel": "出口需求",
+          "transmission": "晶片限制法案→降低中國AI晶片採購→美半導體產業營收受限",
+          "exposure": "美國晶片與半導體製造商"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "considering",
+          "reason": "對華晶片法案促使稀土與關鍵礦物供應鏈安全重要性提升。",
+          "relevant": true,
+          "affected_channel": "供應鏈與估值",
+          "transmission": "晶片管制升級→中美國美科技對抗加劇→稀土本土化供應鏈評價提升",
+          "exposure": "美國稀土與關鍵礦物業者（如MP Materials）"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 3,
+          "confidence": 0.85,
+          "policy_stage": "considering",
+          "reason": "簽署法案推動稀土股上漲，市場預期關鍵礦物戰略價值提高。",
+          "relevant": true,
+          "affected_channel": "需求與估值",
+          "transmission": "出口管制法案→引發戰略資源報復擔憂/戰略儲備需求→稀土板塊上漲",
+          "exposure": "稀土與關鍵礦物採礦業者"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "晶片法案消息帶動稀土類股反彈。",
+          "relevant": true,
+          "affected_channel": "估值與需求",
+          "transmission": "科技對抗政策→資金流入關鍵礦物概念股→稀土板塊反彈",
+          "exposure": "稀土及關鍵供應鏈業者"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
