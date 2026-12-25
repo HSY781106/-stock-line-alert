@@ -48078,28 +48078,8 @@
     "source": "Yahoo earnings dates Reported EPS"
   },
   "8462.TW": {
-    "_cached_at": 1796877082.6555984,
+    "_cached_at": 1798160835.7370734,
     "data": [
-      {
-        "date": "2016-03-31",
-        "eps": 0.35,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2016-06-30",
-        "eps": 0.64,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2016-09-30",
-        "eps": 0.69,
-        "source": "Yahoo Reported EPS"
-      },
-      {
-        "date": "2016-12-31",
-        "eps": 0.55,
-        "source": "Yahoo Reported EPS"
-      },
       {
         "date": "2017-03-31",
         "eps": 0.66,
@@ -48287,6 +48267,11 @@
         "source": "Yahoo Reported EPS"
       }
     ],
+    "source": "Yahoo earnings dates Reported EPS"
+  },
+  "3054.TW": {
+    "_cached_at": 1798160833.378282,
+    "data": [],
     "source": "Yahoo earnings dates Reported EPS"
   }
 }

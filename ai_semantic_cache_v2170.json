@@ -14407,5 +14407,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:eb4696807bb978758258be81": {
+    "ts": 1798160791.234252,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "簽署法案限制晶片出口將直接打擊半導體海外需求與營收。",
+          "relevant": true,
+          "affected_channel": "出口／需求",
+          "transmission": "川普簽署限制法案→半導體出口受限→整體市場半導體權重股受挫",
+          "exposure": "美股大盤半導體權重股（如NVDA, AMD）"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "擬對中國實施AI晶片出口管制，引發半導體板塊賣壓。",
+          "relevant": true,
+          "affected_channel": "需求／供應鏈",
+          "transmission": "擬定AI晶片管制政策→終端中國市場需求中斷→影響市場科技股估值",
+          "exposure": "美股AI與半導體供應鏈公司"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "晶片法案帶動稀土需求預期，關鍵礦產板塊逆勢反彈。",
+          "relevant": true,
+          "affected_channel": "成本／供應鏈",
+          "transmission": "晶片法案推動供應鏈在地化→稀土戰略地位提升→稀土板塊反彈帶動相關市場",
+          "exposure": "稀土與關鍵礦產相關ETF及企業"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "確認將簽署全面性AI晶片出口法案，加重科技股觀望情緒。",
+          "relevant": true,
+          "affected_channel": "出口／估值",
+          "transmission": "確定簽署AI晶片法案→封殺高階晶片出口→市場科技巨頭估值承壓",
+          "exposure": "美股AI晶片龍頭與整體科技板塊"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
