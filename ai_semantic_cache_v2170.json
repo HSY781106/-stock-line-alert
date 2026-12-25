@@ -14551,5 +14551,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:5cb5b32530493662b7b58267": {
+    "ts": 1798227058.0335007,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "considering",
+          "reason": "特朗普通過限制高階AI晶片出口中國，加劇美中科技對立並影響供應鏈營收。",
+          "relevant": true,
+          "affected_channel": "出口限制與需求受阻",
+          "transmission": "科技法案簽署→限制高階晶片對華出口→半導體與AI產業海外需求下降",
+          "exposure": "全球半導體製造與晶片設計巨頭（如NVIDIA、台積電）"
+        },
+        {
+          "id": 1,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "considering",
+          "reason": "AI晶片出口法案促使中國擬定反制措施，增加全球半導體供應鏈不確定性。",
+          "relevant": true,
+          "affected_channel": "供應鏈與報復風險",
+          "transmission": "晶片出口禁令→中國威脅反制措施→引發整體科技市場波動與估值修正",
+          "exposure": "美中科技鏈依賴度高的半導體設備與設計業者"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.75,
+          "policy_stage": "considering",
+          "reason": "特朗普表示法案細節由其決定，政策最終嚴格程度與執行範圍仍具變數。",
+          "relevant": true,
+          "affected_channel": "政策不確定性",
+          "transmission": "行政自由裁量權保留→市場觀望細節公布→對整體市場影響暫呈中性",
+          "exposure": "整體半導體產業與科技板塊"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": -1,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "雖然特朗普態度保留但仍預計簽署，限制趨嚴方向明確但執行力道尚待觀察。",
+          "relevant": true,
+          "affected_channel": "營收預期與估值",
+          "transmission": "保留態度下簽署法案→中期出口受限預期提升→科技股估值輕微承壓",
+          "exposure": "AI晶片設計商及晶圓代工供應鏈"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
