@@ -14639,5 +14639,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:24fc6d3b04bc614fe9ddba7d": {
+    "ts": 1798246612.0596714,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "簽署晶片出口管制法案限制AI晶片出貨，打擊整體市場科技股估值。",
+          "relevant": true,
+          "affected_channel": "出口/估值",
+          "transmission": "出口管制法案簽署→限制半導體出口→科技龍頭營收受限→大盤科技權重承壓",
+          "exposure": "大盤科技與半導體權重股"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "管制法案刺激供應鏈安全需求，帶動關鍵礦物與稀土板塊上漲。",
+          "relevant": true,
+          "affected_channel": "需求/估值",
+          "transmission": "出口管制法案簽署→國家安全與本土化需求升溫→稀土與關鍵礦物板塊受惠",
+          "exposure": "稀土與關鍵礦物相關產業"
+        },
+        {
+          "id": 2,
+          "direction": "positive",
+          "score": 1,
+          "confidence": 0.75,
+          "policy_stage": "announced",
+          "reason": "晶片管制法案明確化帶動稀土板塊反彈，對市場特定板塊形成支撐。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "法案簽署不確定性消除→稀土板塊反彈→推升特定資源類股票",
+          "exposure": "稀土及資源類產業"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "川普雖將簽署但警告潛在問題，政策執行與細節仍存不確定性。",
+          "relevant": true,
+          "affected_channel": "估值",
+          "transmission": "簽署聲明伴隨風險警告→市場情緒中性偏謹慎→科技大盤觀望",
+          "exposure": "整體市場科技板塊"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
