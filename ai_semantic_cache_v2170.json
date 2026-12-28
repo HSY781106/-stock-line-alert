@@ -14783,5 +14783,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:3303585d919f5129bdf89497": {
+    "ts": 1798500980.612101,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "implemented",
+          "reason": "法案過關但市場已預期，且非針對單一市場整體指標",
+          "relevant": false,
+          "affected_channel": "估值",
+          "transmission": "法案簽署→晶片業監管確立→大盤影響有限",
+          "exposure": "總體股市及科技板塊受政策影響"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "unknown",
+          "reason": "政治與軍事新聞對整體市場直接影響極低",
+          "relevant": false,
+          "affected_channel": "其他",
+          "transmission": "政治評論→市場情緒無實質傳導→市場維持原樣",
+          "exposure": "整體市場無直接曝險"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.75,
+          "policy_stage": "implemented",
+          "reason": "特定稀土類股上漲但對大盤整體推動力道中性",
+          "relevant": false,
+          "affected_channel": "供應鏈",
+          "transmission": "晶片法案通過→關鍵礦物戰略價值提升→稀土板塊上漲",
+          "exposure": "科技與關鍵礦物供應鏈相關資產"
+        },
+        {
+          "id": 3,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "threat",
+          "reason": "口頭言論對實際能源進口與整體市場短期影響有限",
+          "relevant": false,
+          "affected_channel": "需求",
+          "transmission": "口頭言論→貿易政策預期偏向混亂→整體市場無明確方向",
+          "exposure": "北美能源進出口與整體市場"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
