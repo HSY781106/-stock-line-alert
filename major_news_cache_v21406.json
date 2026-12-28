@@ -1,13 +1,33 @@
 {
   "2330": {
-    "fetched_at": "2026-12-25T15:33:43.342221+08:00",
-    "adjustment": 3,
+    "fetched_at": "2026-12-28T16:01:28.212883+08:00",
+    "adjustment": -10,
     "events": [
       {
-        "title": "台積電（2330）配息時間表｜一年配幾次？最後買進日怎麼看？ - 口袋證券",
-        "source": "口袋證券",
-        "date": "2026-12-11T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ndzh2djV2WGxtZ1IwSzIyZWpjV1hCZlJ2R05GX08xR0NmMEFETDNhbnA3bGN3cnFfdF9NdWZtRnRsM2J3Z1lQTmZENHlvb2FaSHZVWEJR?oc=5",
+        "title": "台積電(2330)3奈米與先進封裝滿載，出口管制會拖慢拉貨嗎？-林彥廷看盤室 - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "date": "2026-12-27T17:22:48+08:00",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVi1SVC1FeWswUldJd2RDcUN1RTdIcFduY2RraTlRZFh6U0x3X2k4a3NNa2oyZ2pYSjJFOXZ1SnQ2MEVjZlFLLUpMdS1rM1pJaE1TZmlXcWh0d3p0MGxlRExPRDRDbjUyeDJzY3l2SEJETm9QWnBOeXNfMkNhVUpkcDc3cw?oc=5",
+        "raw_adjustment": -9,
+        "adjustment": -9,
+        "label": "監管/法規風險",
+        "status": "重大負面事件"
+      },
+      {
+        "title": "【即時新聞】台積電面臨晶片管制變數早盤承壓，台股重挫逾800點失守3萬8！ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "date": "2026-12-28T15:42:08+08:00",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEVKamRTSWkwTTgyUnBCN2ZKeVk2bGw4Ui1VbVhLS3Izb2lvVkxyUmJCSW5LX1lQNWJTMG5BcHNMNF9wNWhmVEtaRGVpYVo1d0pMOElJWXA2aHpDUUtIZ0V0bFg5Z1FpSE0yTElJZWxmeGVqb1JLNUVJMjB6RHQ0ak95amgyb0ZZYzFseTV5TXE?oc=5",
+        "raw_adjustment": -5,
+        "adjustment": -5,
+        "label": "股價重大下跌",
+        "status": "重大負面事件"
+      },
+      {
+        "title": "台積電（2330）盤中跌至1995元、收盤守住2000元！三大利空壓境止跌關鍵看外資| 台股雜談| 股市 - UDN",
+        "source": "UDN",
+        "date": "2026-12-15T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yMnJmTjJxUHVpZGxKVTZuN0pTUzEzNHVOa0g1VEtqeGMwNFJvTzU3UmwzRjJoWGxJbV93em9kWFFhUTk1UHNKbllDSkNVdE45Z3c?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -16,8 +36,18 @@
       {
         "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00631L 元大台灣50正2、2330 台積電、00406A 主動中信台灣收益、00919 群益台灣精選高息(1217)｜豐雲學堂2026 年 12 月 - 永豐金證券",
         "source": "永豐金證券",
-        "date": "2026-12-17T14:47:42+08:00",
+        "date": "2026-12-16T16:00:00+08:00",
         "link": "https://news.google.com/rss/articles/CBMirAVBVV95cUxNT0NxUjFZWU95eFd6bUtDYXFleFBwNVdsSExJN203aEdEZXJ1SlJkQThhV2FhNXozYmlJdXh1RnZOZTdITEZaMUc5eFhDbklWT1dxbzFsbERuQU91cENvWUFpSTNlZlNHNVRENU5rU3FqcEhoU3lHTzl2LUkydEQ1QnBfdEZYb0lweThxSjhiQkJfc3FWQ2pvT2paRkRwTkFYbFZwc3J1c3lPeWx1RUs0aEdBWnNVYkRMaGozbGdaejZpbWhLYzFNdXM5LXpTZE5IVDZlUmNLVElrS2FDamtfWUhSd1ZHdlRKcllKRlN1aVJLd3FRT24zUHhRNW5DckNrbmVrbVpHd0VITnpDZDhNTXNLc3oyNTJMeENWYXRXQzE1TzhNblpVUjlkc1RoTmdwMmFPME1RdmJvUU9mSXF4cHlKRno5bE9lS25SS1NuTzZ4ckd6dnd",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "2330 台積電 - 〈台股盤後〉漲逾千點後收斂終場僅漲170點失守3萬9 營建、工業電腦族群走強- 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "date": "2026-12-18T14:09:26+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJWkxjaVRaVzNrTm1TTlNYa3dmOXRidll3cG8wV1Y4ZUd6WVNvQ3FaVUVhNUU5VGE1Yl9ENDRDUndFT0pBWms5ZVdDZTRwaEt3eTlYZEEzSk0?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -44,40 +74,10 @@
         "status": ""
       },
       {
-        "title": "2330 台積電 - 今日盤勢，應該差不多到此？發哥要衝漲停，不如族群一起拉高，才... - 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-21T09:59:59+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wWXQ5bFB4U2hXNGpweHNwQTloRUZwS01rMGdHMVp5aWNtUlMzNnBaT3RzaGMyWHhLUU5QX1N2VnB2WmdJZm9tVTE3V2hpZmhTaEZEZVdhcFQ?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
         "title": "三大法人買賣超 – 外資買超(2330)台積電、(2454)聯發科，投信買超(6669)緯穎、(2382)廣達，法人合計買超602.88億元 - 永豐金證券",
         "source": "永豐金證券",
         "date": "2026-12-21T16:50:07+08:00",
         "link": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxNNkVvNWR1NWpCLUNCMmlYTUg3aHFhMEJ4T0xuMExYUGN3eHBjUXBaaHNNTEJBZHBnVHJiS3pWdDlqUlJOLVlKU25CVldreElqVEVKNmh6MXlneUI1WVhibDRCU0xuUWtOREVXTE9aUXJqVHBKeEtUN3FjOTRIZndGbFpENWI4YWlqMmNyOHpIeEtUYjN3bndNcUpWLTRSSnZHOEtvZnUzUmhtNlhJY1phTEVrdmhkU3A5TUhzZkxsVU1zNlBqd25ub0xLWDJxeHB1eFB4V0l3bmp1ajBWQTVOTnYxeXVGMDFIWGhmLWgxaUtveGtBN2VyVG1ZakRNVGxGcWlQc2Y4QnpHdnowYnNkRXZoRkVNOVI4ak45QnRRTVdQS2g1UlcxNnhrc2piUmlnQi1qc190VVFBU1otMnNrdi1RU2VnbG1DT0UweWJOVDdEX09jcWV",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "2330 台積電 - 台積電毛利率挑戰56％以上！晶圓雙雄公布未來3年預測性財測- 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-21T20:57:47+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHYlA3b1dfZzRuMnpOcGNmcjBQUFZ5MUR1cEVZQ3VFenRBTDFULUFKRGkyM21CWkJ5MzhaaDl5N05JNmFmNnhGaXM5R0dfX0lVM2dnN2FuS0E?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "2330 台積電 - 《台積電》盤中發出起漲訊號、盤後又入選「主動式ETF加碼」 - 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-22T01:04:16+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByTzNTU0xhcmVkTlBKbldSVVlMLXJDR2ZJQ3hnZ3kzLU5kNVhoQnJtcjNiNWxuWERnbU1jWkk5NmxEWm1ZWmJYV3Rxc3RXVUl3UE40QXRPcW4?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -250,68 +250,28 @@
     "lookback_days": 14
   },
   "0050": {
-    "fetched_at": "2026-12-25T15:33:14.989074+08:00",
-    "adjustment": 0,
+    "fetched_at": "2026-12-28T16:00:59.431153+08:00",
+    "adjustment": -2,
     "events": [
       {
-        "title": "0050 元大台灣50 - 半年狂賺2億！0050股價86.X元可以買了嗎？ - 股市爆料同學會 - CMoney",
+        "title": "剛買0050就碰到大跌！股市小白慌了「怎熬過空頭」：都是辛苦錢 - ETtoday財經雲",
+        "source": "ETtoday財經雲",
+        "date": "2026-12-15T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FZlBXZ2ZzUG55OXFYazhKQTJuaHlqWGs2MzBrVWlsd1FWNnIyaTV2TWRkdmxwVGZjTnBZM1Z5VFdlc2czMllRaVZCbG9FODA1ZVHSAVBBVV95cUxNLVk1d0o2VnJaM1FsUXZUR1lndE9HZDZBWEFEc3RmTXF2N01lWmdSa0Q0eENEUHJORk02U0lKbTNfcDhCNWNoUUYtQmpqUzBLWg?oc=5",
+        "raw_adjustment": -5,
+        "adjustment": -2,
+        "label": "股價重大下跌",
+        "status": "重大負面事件"
+      },
+      {
+        "title": "0050 元大台灣50 - 平時抱0050，大跌換00631L正二真能多賺幾倍？ - 股市爆料同學會 - CMoney",
         "source": "CMoney",
-        "date": "2026-12-11T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kUDZ3djdac0I5QUc0MlB5RUFoVnk4RmtkakJ0WmN5aEczeWRFRGh6aWM3dlNKQzB2Wmc4cjhkT1lfV1RUZXFtQ3VWMUtMNDJEdUctSnpLOW8?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "0050 元大台灣50 - 【即時新聞】0050股價盤中急殺逾5%，外資狂倒11萬張能抄底嗎？ - 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-11T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iZEdjTEN2anRBUXRsQ1hodGk4aWZJLWd3R3NUd01OR2lmMDdlbXQ1VWFRUURsUW5XTkdFQjVtWHVQNDNsNWo5SDVxdGpsRGJURm95M0gxdks?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "ETF全沉在綠海裡！外資狠砍「0050」14.9萬張 失守90元大關 - 三立新聞",
-        "source": "三立新聞",
-        "date": "2026-12-11T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jaUhENXdDWUlIdGluZDgxTnBkTUNQUXpPcUtfRV9WN0tOZ2R5R2tKMzdTWXBxWF9OdnhTeGt1VC1ZYXFtQTNuN0p2dw?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "半年狂賺2億！0050股價86.X元可以買了嗎？權證小哥曝「抄底2訊號」沒輸過：比定期定額賺更多 - 今周刊",
-        "source": "今周刊",
-        "date": "2026-12-11T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZU9DMkFmejRKZmYyUUl1WDZocWFiWkMyNHJTc2w0aFVQQWtqWW5ROFhwNzlob3VvbXY1QVUtMUxnMS1zUXVRejNOc05MRnVva3VhZmdod2xPRl96MFdUNmZfYzFYYVlCazNHZEZRN0RiVFZqQlJNLVlGTEVDeWlXUg?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、00878 國泰永續高股息、0056 元大高股息、00406A 主動中信台灣收益(1214)｜豐雲學堂2026 年 12 月 - 永豐金證券",
-        "source": "永豐金證券",
-        "date": "2026-12-13T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxOMERJYmZMRlN5R29Qdk9KSnVWdGpKWjNoVlhhamhUY0FuNnlnM3JFcVhYSHVUX09Ia3puZnpSZ0U5eEpMam8tMXVrWk9MU1Jlb2ZWVU5QRHdmVnRHeXd6b3Q4ZExDS05RbXA0TUFndWJkR3Q4SmNCS1JJOUpBWUNMS3VjNWI3QWFobjM5WXNpZk9xTnZTZG1XeWY1ZFdmUmNWOFRnX0dybEphNFhCMGJ6eDNGTmh0VHlZZHllS01TeldsbWdTN3BsRWJmWlprWUVyT2J3dHA5ZllfdVZ1REt3WWtXS1diM0NHVE1KYVhNQzhWTFlGTkhHZWh5WWY3WU5SSXhZRjAyYmtjeEFISWtnN1E4SWJxVDlsbWtweFdDY01SbGVKb3dFZFk5aDFTZ0JiWDdiZ01HUUViYzdrTm43d3o5Nm1PS2NUUWw2NG5CbXpNUG5IZ3h",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "0050 元大台灣50 - 拉開這一個維度，看盤心態完全不同- 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-13T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aTTNOcnUyR3NKY2FZWWkyQkR5M0RVSEhPZ3NULUNEQ21kdkpXU1pvUWZHUWxZS3MyUVVwemFKN2dtYjJJeWZ2bFpmd3huTEZKSlFBdHAtUW8?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
+        "date": "2026-12-18T22:00:50+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKVV9TcG9Bb2hpUFZ6YldfVFFvdjIyUVJqWVJnN3NzTDlvOE53NW5hOVpGRFk0QTYzeDE5eWFtTi00d19kTG5jdk84d2RzTmdTNlJRRGxvdl8?oc=5",
+        "raw_adjustment": -5,
+        "adjustment": -2,
+        "label": "股價重大下跌",
+        "status": "重大負面事件"
       },
       {
         "title": "0050 元大台灣50 漲逾三成，定期定額為何還賠錢？ - 口袋證券",
@@ -332,13 +292,53 @@
         "adjustment": 0,
         "label": "",
         "status": ""
+      },
+      {
+        "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、00406A 主動中信台灣收益、0056 元大高股息、2330 台積電 (1216)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "date": "2026-12-16T14:36:53+08:00",
+        "link": "https://news.google.com/rss/articles/CBMipgVBVV95cUxPWU5BWk1UcWs3QWFlM0NuNzlkWDFtaHhNWVpVRFhSbnBfT0gxaGhsR054WE1CNUx1RjNyN0pJaUtVWjZzTThDcWhyNWNTQzRoLVh2NXpmbjIzM1Rwc2Z0Z0JHcm42dkp3WE1vd1JjNElaZ3I1ck56aTQwUTNrdVduajI1bVpzeWNvZ0ZOYlN4SEFfMGRXM3F0QmluZW9DVUItN09SdmYyU05qS3EzSVRaQVpLLUQ0MTRuVVZxVk1IM2c5UFlWRWIyTGpwbEgzYkFuRTN3eWE5bE96NEN4VlZNNFpnbWFZS1NBMDJPbUE2Rkt1X0owNjdwenVCbmhWYTBzU1UwbFdnYVRJVDlETUl6Ri1wdEZnQ2k0NTAwSzhIWVRCVmJQRWxZMmVXdExzSHdsR1BYTjRvdWkxNHdWWUk5LURjRkRYMV83TnR3TlQzQXZaWnk5ejc",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00631L 元大台灣50正2、2330 台積電、00406A 主動中信台灣收益、00919 群益台灣精選高息(1217)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "date": "2026-12-16T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMirAVBVV95cUxNT0NxUjFZWU95eFd6bUtDYXFleFBwNVdsSExJN203aEdEZXJ1SlJkQThhV2FhNXozYmlJdXh1RnZOZTdITEZaMUc5eFhDbklWT1dxbzFsbERuQU91cENvWUFpSTNlZlNHNVRENU5rU3FqcEhoU3lHTzl2LUkydEQ1QnBfdEZYb0lweThxSjhiQkJfc3FWQ2pvT2paRkRwTkFYbFZwc3J1c3lPeWx1RUs0aEdBWnNVYkRMaGozbGdaejZpbWhLYzFNdXM5LXpTZE5IVDZlUmNLVElrS2FDamtfWUhSd1ZHdlRKcllKRlN1aVJLd3FRT24zUHhRNW5DckNrbmVrbVpHd0VITnpDZDhNTXNLc3oyNTJMeENWYXRXQzE1TzhNblpVUjlkc1RoTmdwMmFPME1RdmJvUU9mSXF4cHlKRno5bE9lS25SS1NuTzZ4ckd6dnd",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "12/18 0050(元大台灣50) 持股異動｜新增 1 檔-ETF股長 - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "date": "2026-12-18T16:00:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFdvVzBGcWRvamI4czYxRzBiZF9Vekx4SGRMQ2pYRHJIZEtEc2FiYkdFTFJQX2g2RW4xTHY3bW5vUVRaZl9kbTRCbUNhOWd6VnczNUZwREdMSjRMZVpGVUg4dFU5enlrM244ZzNYZEQxMFcxbl9uY1R4c1M1WktEcA?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "009816凱基台灣TOP50是什麼？009816 成分股、手續費、績效表現與0050、006208 終極對比｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "date": "2026-12-18T16:03:07+08:00",
+        "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQZ2RXdHFLdDZuSkVHMWY0MGNWTHpFaWpXZTJuU1dYWFZfZnRrWjUyV1oybnFHWHVORENxWTViYW44MFF3cmRTNG5PQkpEN0RTSEwxeVpyWElHZ2w5UEpsQ28waUpmVUltbGRfUVNKblNYZ05sa0JRQktxUWZueTRpR1RwaUFPY1NpZzI5YWNRSG1BYk8zQ09HbUladWVxRVNldndOWUF1R0F5VTdkemdJMmNUUjFzdUhYXzlSOGFRYmdkVEozQlRiM3pNTkstMTJWOV9iRHE3WS1MOVh3Ty1qX0lRM2haT214LUFkNGhoUVF3M0haYnVLV0VUa0lxRngtSkFiczNhdnowcThabVVqRzhLMjBzY0I1T05XREQxWmlEVEhUc1RJVlBFS1hES2dQeG9seDZuZ2JfQUQ3emxkclVpZVEtZEtnc3BRRkdlT01GNGFWSVV",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
       }
     ],
     "source": "Google News RSS",
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-12-26T03:26:48.860924+08:00",
+    "fetched_at": "2026-12-28T16:01:37.633672+08:00",
     "adjustment": 0,
     "events": [
       {
@@ -402,20 +402,20 @@
         "status": ""
       },
       {
-        "title": "AdaraResearch的NASDAQ:QQQ的QQQ 5m ORB Backtest: What 0.02% Slippage Does (11 Years) - TradingView",
-        "source": "TradingView",
-        "date": "2026-12-19T02:24:52+08:00",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzdfLXoxMDJHOEJ5SklZUWdCZGI5MWdRWUl0b09MSzkwMW9KeGdMMFpsckcyNnVpcjd3b1lZZlp3cDRPdUYzNHJlYUtQSXR6VEZxNXhfOXdjSmRTa3NoNmUySVJOQ1d1SlQzcEs1M3luanV5Sk5nRlZ4QjlIN045Rl9XYWY3Wmk4RnFuSzhSMFdHcTNsNVNuYmNZWVRLODVB?oc=5",
+        "title": "Invesco QQQ Tokenized Stock (Reality) RQQQ (RQQQ-USD) 的即時價格、新聞、圖表及價格記錄 - Yahoo 財經",
+        "source": "Yahoo 財經",
+        "date": "2026-12-20T20:40:21+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4S2xJeFZVeXVNT2lIbEZ2UDIydC1qOWVTeS1mblR5QmdWYjlPclFYOVd4dmNua1REbWV6UFFJSjlfY3hIdTdJODhHUXRRMUVmMVBnMjZGQQ?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
         "status": ""
       },
       {
-        "title": "Invesco QQQ Hedged Advantage ETF(QQHG) 夜盤- 美股夜盤即時股價與走勢圖- 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-19T19:04:01+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFR0NtSDA3NzhPQlFQMFY4a21iNEZKbVUwQmFCMUc2QVZsTXVTd0xZdmtHU2tGTEdmZElFMjZkaXh4cUpUdkdsSjFpcjBKQzFSUEdLN242YkhjX19G?oc=5",
+        "title": "danielanabelsanchez的NASDAQ:QQQ的QQQ · Lección de SVP diario: ¿compra real o cierre de cortos? - TradingView",
+        "source": "TradingView",
+        "date": "2026-12-21T00:12:41+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYjVCSDdCY2dnOXpfTFA2NTQwSHJUX2VjR1NnX0VkZ1JzenVkNGwzQU5WUnVUTk1xajVOZ2tnU0pqUV9ZeVd6VnhMLVVDM3gwQ3pnZTgzZ1NnZw?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",

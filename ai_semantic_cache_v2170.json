@@ -14695,5 +14695,61 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:375a6612085d1543c1e6718a": {
+    "ts": 1798444859.3946633,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "未簽署但允許生效，維持法案適度執行與出口彈性",
+          "relevant": true,
+          "affected_channel": "出口/供應鏈",
+          "transmission": "川普政策→不主動加碼極限禁令→美晶片與晶圓代工出口放緩壓力減輕→市場整體受益",
+          "exposure": "整體半導體產業與AI晶片供應鏈標的"
+        },
+        {
+          "id": 1,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.85,
+          "policy_stage": "announced",
+          "reason": "拒絕簽署嚴格限制AI晶片出口法案，減輕半導體極限監管擔憂",
+          "relevant": true,
+          "affected_channel": "出口/需求",
+          "transmission": "川普政策→避免晶片出口嚴格受限→保護美系晶片廠海外營收與市場估值→美股大盤支持",
+          "exposure": "NVIDIA、AMD及全球晶片製造產業鏈"
+        },
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "threat",
+          "reason": "提及台海衝突風險，增加地緣政治風險溢價與市場波動",
+          "relevant": true,
+          "affected_channel": "估值/供應鏈",
+          "transmission": "川普言論→引發台海地緣政治焦慮→晶片供應鏈中斷風險上升→大盤風險偏好下降",
+          "exposure": "台積電、台灣半導體供應鏈及全球科技股標的"
+        },
+        {
+          "id": 3,
+          "direction": "positive",
+          "score": 2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "拒絕簽署極限封鎖法案，減緩半導體業者營收衝擊",
+          "relevant": true,
+          "affected_channel": "出口/估值",
+          "transmission": "川普政策→拒簽嚴格封鎖法案→避免半導體營收急凍→支撐市場科技板塊信心",
+          "exposure": "AI晶片設計、晶圓代工與大盤科技股"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
