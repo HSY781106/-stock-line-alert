@@ -743,6 +743,9 @@
       "ts": "12/28/2026T00:00:00+08:00"
     },
     {
+      "ts": "12/29/2026T00:00:00+08:00"
+    },
+    {
       "ts": "2019-01-01T00:00:00+08:00",
       "_bls_cpi_index": 252.561,
       "us_unemployment": 4.0
@@ -2822,6 +2825,23 @@
       "m2_yoy": 6.1,
       "usd_twd": 33.031,
       "overnight": 0.937
+    },
+    {
+      "ts": "2026-12-30T05:03:13.218932+08:00",
+      "fed_rate": 3.63,
+      "us_cpi": 3.3,
+      "us_gdp_growth": 1.5,
+      "us_unemployment": 4.1,
+      "us_10y": 4.72,
+      "us_curve_10y2y": 0.41,
+      "vix": 15.72,
+      "gdp_yoy": 12.93,
+      "cpi_yoy": 2.04,
+      "unemployment": 3.39,
+      "discount_rate": 2.125,
+      "m2_yoy": 6.1,
+      "usd_twd": 33.025,
+      "overnight": 0.936
     }
   ]
 }
