@@ -14923,5 +14923,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:85dfa6f0cad052ab07685cdb": {
+    "ts": 1798581733.908361,
+    "data": {
+      "items": [
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.8,
+          "policy_stage": "implemented",
+          "reason": "美國芯片禁令成為法案",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "美國禁令→半導體供應鏈成本上升→市場估值下降",
+          "exposure": "受影響"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
