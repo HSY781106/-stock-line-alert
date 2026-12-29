@@ -14839,5 +14839,37 @@
       ]
     },
     "provider": "gemini"
+  },
+  "trump_v21826:__MARKET__:cccb97afa1f188e8f0b4c8c2": {
+    "ts": 1798504187.7909331,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.5,
+          "policy_stage": "announced",
+          "reason": "特朗普允許中國芯片限制成為法案",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "政策→半導體產業→市場需求",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.5,
+          "policy_stage": "announced",
+          "reason": "特朗普允許中國稀土限制成為法案",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "政策→稀土產業→市場供應",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
