@@ -14905,59 +14905,23 @@
     "provider": "groq"
   },
   "trump_v21826:__MARKET__:a65f53ad26a6bce00634b075": {
-    "ts": 1798578192.7218754,
+    "ts": 1798578825.1393936,
     "data": {
       "items": [
         {
-          "id": 0,
-          "direction": "neutral",
-          "score": 0,
-          "confidence": 0.7,
-          "policy_stage": "considering",
-          "reason": "分析師質疑古巴無人機威脅誇大，政策尚未形成具體產業影響",
-          "relevant": false,
-          "affected_channel": "估值",
-          "transmission": "川普言論→國防威脅討論→市場觀望",
-          "exposure": "證據不足"
-        },
-        {
           "id": 1,
-          "direction": "positive",
-          "score": 2,
+          "direction": "negative",
+          "score": -3,
           "confidence": 0.8,
           "policy_stage": "implemented",
-          "reason": "對華晶片禁令成為法律，引發稀土供應擔憂並推升關鍵金屬需求",
+          "reason": "美國芯片禁令導致稀土需求上升",
           "relevant": true,
-          "affected_channel": "需求",
-          "transmission": "晶片禁令生效→中國稀土反制疑慮高漲→關鍵金屬產業受惠",
-          "exposure": "受影響產業：關鍵金屬與稀土採礦業（如 Critical Metals）"
-        },
-        {
-          "id": 2,
-          "direction": "positive",
-          "score": 3,
-          "confidence": 0.85,
-          "policy_stage": "implemented",
-          "reason": "川普下令對古巴軍事打擊，直接提振國防軍工板塊需求",
-          "relevant": true,
-          "affected_channel": "需求",
-          "transmission": "軍事打擊指令→國防軍備與無人機需求增加→軍工航太產業",
-          "exposure": "受影響產業：國防軍工與航太無人機產業"
-        },
-        {
-          "id": 3,
-          "direction": "positive",
-          "score": 2,
-          "confidence": 0.8,
-          "policy_stage": "implemented",
-          "reason": "援引門羅主義與無人機威脅合理化空襲，強化地緣政治風險與國防支出預期",
-          "relevant": true,
-          "affected_channel": "需求",
-          "transmission": "地緣政策宣示→國防預算增加預期→軍事航太產業受惠",
-          "exposure": "受影響產業：國防承包商與軍工產業"
+          "affected_channel": "成本",
+          "transmission": "美國禁令→半導體需求上升→稀土價格上漲→市場波動",
+          "exposure": "證據不足"
         }
       ]
     },
-    "provider": "gemini"
+    "provider": "groq"
   }
 }
