@@ -14871,5 +14871,37 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:536b186fc4c359426fa0d52f": {
+    "ts": 1798531296.6167252,
+    "data": {
+      "items": [
+        {
+          "id": 2,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "Trump strike on Cuba limits chip supply",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "政策→半導體供應鏈→美股芯片公司",
+          "exposure": "受影響"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -1,
+          "confidence": 0.6,
+          "policy_stage": "announced",
+          "reason": "Export control bill restricts AI chips",
+          "relevant": true,
+          "affected_channel": "出口",
+          "transmission": "政策→AI芯片出口→美股芯片公司",
+          "exposure": "受影響"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }

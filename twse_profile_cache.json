@@ -1,5 +1,5 @@
 {
-  "cached_at": 1798444437.421046,
+  "cached_at": 1798531164.0043433,
   "data": [
     {
       "code": "1101",
@@ -935,7 +935,7 @@
       "industry": "電機機械",
       "market": "TWSE",
       "symbol": "1527.TW",
-      "capital": 1385706400.0
+      "capital": 1655706400.0
     },
     {
       "code": "1528",
@@ -3039,7 +3039,7 @@
       "industry": "電子零組件業",
       "market": "TWSE",
       "symbol": "2476.TW",
-      "capital": 2190704540.0
+      "capital": 2201924630.0
     },
     {
       "code": "2477",
