@@ -1,19 +1,19 @@
 {
   "drop_alert": {
     "0050 元大台灣50": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
     },
     "2330 台積電": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
     },
     "3711 日月光投控": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
@@ -25,7 +25,7 @@
       "alert_sent": false
     },
     "台灣加權指數": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "daily_alert_sent": false,
       "weekly_alert_sent": false,
       "alert_sent": false
@@ -33,28 +33,28 @@
   },
   "interval_low": {
     "0050 元大台灣50": {
-      "last_check": "2026-12-29T11:30:16.602230+08:00",
-      "last_price": 90.9000015258789,
+      "last_check": "2026-12-30T09:47:23.501565+08:00",
+      "last_price": 89.94999694824219,
       "last_interval_low": 91.0,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-29"
+      "session_key": "2026-12-30"
     },
     "2330 台積電": {
-      "last_check": "2026-12-29T11:31:03.361409+08:00",
-      "last_price": 2145.0,
+      "last_check": "2026-12-30T09:48:46.530478+08:00",
+      "last_price": 2130.0,
       "last_interval_low": 2110.0,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-29"
+      "session_key": "2026-12-30"
     },
     "3711 日月光投控": {
-      "last_check": "2026-12-29T11:31:07.975972+08:00",
-      "last_price": 523.0,
+      "last_check": "2026-12-30T09:48:50.947384+08:00",
+      "last_price": 505.0,
       "last_interval_low": 538.0,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-29"
+      "session_key": "2026-12-30"
     },
     "QQQ": {
       "last_check": "2026-12-26T03:30:38.173799+08:00",
@@ -65,16 +65,16 @@
       "session_key": "2026-12-25"
     },
     "台灣加權指數": {
-      "last_check": "2026-12-29T11:31:13.104077+08:00",
-      "last_price": 38830.2890625,
+      "last_check": "2026-12-30T09:48:57.233974+08:00",
+      "last_price": 38385.6484375,
       "last_interval_low": 38894.98046875,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,
-      "session_key": "2026-12-29"
+      "session_key": "2026-12-30"
     }
   },
   "high_score_alert": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "active": []
   },
   "target_buy_point_alert": {
