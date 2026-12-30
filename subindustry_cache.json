@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1798616748.0240676,
+  "_cached_at": 1798673546.003747,
   "source": "TPEx/TWSE Industry Value Chain",
   "source_url": "https://ic.tpex.org.tw/company_chain.php",
   "cache_days": 30,
@@ -47733,6 +47733,54 @@
           "industry": "產業價值鏈資訊平台",
           "sub_industry": "產業鏈簡介",
           "date": "2026-12-26"
+        }
+      ]
+    },
+    "7762": {
+      "subindustries": [
+        "原材料",
+        "中、西藥製劑",
+        "藥品代理銷售及通路"
+      ],
+      "records": [
+        {
+          "industry": "製藥",
+          "sub_industry": "原材料",
+          "date": "2026-12-31"
+        },
+        {
+          "industry": "製藥",
+          "sub_industry": "中、西藥製劑",
+          "date": "2026-12-31"
+        },
+        {
+          "industry": "製藥",
+          "sub_industry": "藥品代理銷售及通路",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "6599": {
+      "subindustries": [
+        "工業電腦"
+      ],
+      "records": [
+        {
+          "industry": "電腦及週邊設備",
+          "sub_industry": "工業電腦",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "7881": {
+      "subindustries": [
+        "醫療器材代理"
+      ],
+      "records": [
+        {
+          "industry": "醫療器材",
+          "sub_industry": "醫療器材代理",
+          "date": "2026-12-31"
         }
       ]
     }

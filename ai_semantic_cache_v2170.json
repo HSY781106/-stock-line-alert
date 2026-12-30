@@ -14995,5 +14995,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:0025bb190ebfc4ce929903c5": {
+    "ts": 1798673633.4865134,
+    "data": {
+      "items": [
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "美國談判緩解緊張，對國防股影響不明",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "美國談判→國防需求→市場表現",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
