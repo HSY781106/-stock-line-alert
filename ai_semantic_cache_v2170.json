@@ -15035,5 +15035,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:cb9ef9af0cce47243978d40c": {
+    "ts": 1798703360.0471368,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "considering",
+          "reason": "拒絕能源審查改革修正案，政策方向維持現狀。",
+          "relevant": true,
+          "affected_channel": "法規審查成本",
+          "transmission": "審查改革法案卡關→傳統與新能源案場開工速度維持現狀→整體市場影響中性",
+          "exposure": "能源產業整體"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.8,
+          "policy_stage": "implemented",
+          "reason": "簽署法案禁止地緣政治與死亡預測市場投注，非國防實體產業利空。",
+          "relevant": false,
+          "affected_channel": "金融監管",
+          "transmission": "禁止特定事件博弈→影響預測市場平台營運→對大盤與實體國防產業無直接傳導",
+          "exposure": "預測市場平台與博弈產業"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.75,
+          "policy_stage": "threat",
+          "reason": "聲稱不需要加拿大能源但受限現實供應鏈，口頭言論邊際影響有限。",
+          "relevant": true,
+          "affected_channel": "進口能源供應",
+          "transmission": "口頭威脅減少進口→美加能源網絡高度整合難以迅速脫鉤→市場影響中性",
+          "exposure": "北美跨國能源供應鏈與煉油廠"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "古巴會談傳正面訊號緩和地緣緊張，國防股短期受壓。",
+          "relevant": true,
+          "affected_channel": "國防預算需求預期",
+          "transmission": "地緣政治緊張局勢緩和預期→國防軍備需求增長預期回落→軍工板塊股價承壓",
+          "exposure": "國防軍工產業與航太巨頭"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
