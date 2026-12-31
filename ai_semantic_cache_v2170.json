@@ -15092,33 +15092,21 @@
     },
     "provider": "gemini"
   },
-  "trump_v21826:__MARKET__:064052639c578abf467ba74f": {
-    "ts": 1798749918.6760721,
+  "trump_v21826:__MARKET__:d85222f629712628d06f8927": {
+    "ts": 1798750496.900587,
     "data": {
       "items": [
         {
           "id": 0,
           "direction": "neutral",
           "score": 0,
-          "confidence": 0.6,
+          "confidence": 0.5,
           "policy_stage": "unknown",
-          "reason": "未明確政策變動",
+          "reason": "未決策未影響市場",
           "relevant": true,
           "affected_channel": "需求",
-          "transmission": "無直接政策變動→能源需求不變→市場影響有限",
+          "transmission": "政策未決→市場波動",
           "exposure": "證據不足"
-        },
-        {
-          "id": 2,
-          "direction": "negative",
-          "score": -3,
-          "confidence": 0.8,
-          "policy_stage": "announced",
-          "reason": "新銅關稅上限提高",
-          "relevant": true,
-          "affected_channel": "成本",
-          "transmission": "關稅提高→銅價上升→能源設備成本上升→市場估值受壓",
-          "exposure": "受關稅影響"
         }
       ]
     },

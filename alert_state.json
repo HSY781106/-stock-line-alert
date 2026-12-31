@@ -57,8 +57,8 @@
       "session_key": "2026-12-31"
     },
     "QQQ": {
-      "last_check": "2027-01-01T04:44:32.252951+08:00",
-      "last_price": 662.0900268554688,
+      "last_check": "2027-01-01T04:54:09.101789+08:00",
+      "last_price": 661.239990234375,
       "last_interval_low": 679.4000244140625,
       "last_interval_source": "Yahoo-5m",
       "interval_alert": false,

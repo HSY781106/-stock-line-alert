@@ -338,7 +338,7 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2027-01-01T04:45:18.719820+08:00",
+    "fetched_at": "2027-01-01T04:54:56.944906+08:00",
     "adjustment": 0,
     "events": [
       {
