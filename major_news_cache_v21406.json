@@ -338,7 +338,7 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2026-12-31T15:50:00.826319+08:00",
+    "fetched_at": "2027-01-01T04:45:18.719820+08:00",
     "adjustment": 0,
     "events": [
       {
@@ -414,7 +414,7 @@
       {
         "title": "輝達、Meta、SpaceX領軍大型股走揚，Invesco QQQ平安夜上漲0.85% - BigGo 財經",
         "source": "BigGo 財經",
-        "date": "2026-12-24T17:50:01+08:00",
+        "date": "2026-12-25T01:25:00+08:00",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uVnNDNm8zeVdkaURFMVRYcURvNndmOHBQdEZSWmJWX2w2eXg3c1hocXppMWZnbFhCWU9wNWlyUU1FX1hSYVpxYUFFNWRnRktSTHB2eENsUXdoYVZxSmhEbUFGWHZka1c3ZDc4cENCZEFoX2xDaF9wc2tB?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
