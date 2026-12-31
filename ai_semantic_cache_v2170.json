@@ -15015,5 +15015,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:027e46eb4de06e9ebff98b53": {
+    "ts": 1798680708.2706182,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "announced",
+          "reason": "拒絕能源許可改革",
+          "relevant": true,
+          "affected_channel": "成本、供應鏈",
+          "transmission": "政策→能源產業→市場成本上升、供應鏈延遲",
+          "exposure": "受影響"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
