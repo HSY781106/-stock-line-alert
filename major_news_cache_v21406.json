@@ -338,19 +338,9 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2027-01-01T16:00:39.019547+08:00",
+    "fetched_at": "2027-01-02T05:00:21.277150+08:00",
     "adjustment": 0,
     "events": [
-      {
-        "title": "Invesco QQQ Hedged Advantage ETF(QQHG) 夜盤- 美股夜盤即時股價與走勢圖- 股市爆料同學會 - CMoney",
-        "source": "CMoney",
-        "date": "2026-12-19T19:04:01+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFR0NtSDA3NzhPQlFQMFY4a21iNEZKbVUwQmFCMUc2QVZsTXVTd0xZdmtHU2tGTEdmZElFMjZkaXh4cUpUdkdsSjFpcjBKQzFSUEdLN242YkhjX19G?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
       {
         "title": "SMH 怎麼買？除了 QQQ 還有哪些科技股ETF？SMH、SOXX、XLK 一次比較｜豐雲學堂2026 年 12 月 - 永豐金證券",
         "source": "永豐金證券",
@@ -362,8 +352,8 @@
         "status": ""
       },
       {
-        "title": "VT、VTI、VOO、QQQ、VXUS完整比較：五檔美股與全球ETF，誰更適合長期投資？｜中年男子分享人生 - 方格子 - vocus.cc",
-        "source": "vocus.cc",
+        "title": "VT、VTI、VOO、QQQ、VXUS完整比較：五檔美股與全球ETF，誰更適合長期投資？｜中年男子分享人生 - 方格子 - vocus",
+        "source": "vocus",
         "date": "2026-12-22T16:00:00+08:00",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nbGcxaWZSOFoxYTAzaXNCQU1pSGR4bjRUb1k0YktlR09rOXROaW9IQzNhRk5ZdEs5Uk5JTk1qT2pQWVNDRmNoNTNDOFhrRFNuMzZpWEhHWHBLZjl2UmfSAWNBVV95cUxNUU9nTGJFdFdDLTY3RFRESzlfWXBqdHdaem1yMmltQlBZRFMtUXE5X3Rtelc3SGxCR29lMTVqQ3hoaDkyczBFOW1aR1FXODhEWWhfcWh4ZzZlejBSbzItd1h6LXc?oc=5",
         "raw_adjustment": 0,
@@ -376,16 +366,6 @@
         "source": "富途牛牛",
         "date": "2026-12-23T05:30:00+08:00",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaThLYTMyUHV4LV9aR2U1anlIcVlwaVotSWFoSlZWdmtqaEZPazdHXzN3TVFaZy15cG5la1dzR3NGOXhJWVZiZ3ZzTDRZWmFOY3RkYm1Eb01XTUxEdktMZUF3dHZweV9EVnFzcXhDbDNwYnI5UTk1NXY3QndhR2RpcElSVTJac2VEOVJpUGRFbDU1cmhLUmhpU3JUVQ?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "Invesco QQQ等權重ETF - 績效 - ETF - MoneyDJ理財網",
-        "source": "MoneyDJ理財網",
-        "date": "2026-12-24T16:00:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1bXozbHFYc0d6Y3pIVXAtVVZRc3RwdkdKa09kdWFFWXotaUJJR1ZXOVZLOXVGc1lWMlg4a1VxSkxBclRtZ0ZpLVU4b2JxQkhaa0Y4?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
@@ -412,10 +392,30 @@
         "status": ""
       },
       {
-        "title": "Invesco QQQ等權重ETF - 持股 - ETF - MoneyDJ理財網",
-        "source": "MoneyDJ理財網",
-        "date": "2026-12-25T15:46:23+08:00",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tQkRMVWk1RE0xSkl3RmdNVHd6RVN6cVE0M25SX0VQeE9jUlR4a3pkQlRwcFpMak1XVXYtbFdhOThQVGJ1bHdOV1Z6eE45NGVCdGdPWGpxbDBlUkU5RldJNVRoMDBaTkE0SmRfcFp5NA?oc=5",
+        "title": "StockLeave的NASDAQ:QQQ的Same expectancy, different experience - TradingView",
+        "source": "TradingView",
+        "date": "2026-12-28T21:50:43+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeGFCbktodVI3d3o1MGpWZjY2dXBBVUlTVW1jcGtYTS1DQUxoc1J4WGZFV2k2dFdDdzZFTmVnUTZDWFZQTTFxeXhmMWVoVXIzcHAwUktuemZFQzdzTlY5MFpYQlVsUzRiRDBVTnFpTS02Zzk4Ym0yaVo1VHlBSTBDVGw1U1p2ZnM5emNR?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "QQQ 上週的走勢頗為鼓舞人心。它在聖誕周收出錘子線，這是一個不錯的技術信號。｜長橋證券 - Longbridge",
+        "source": "Longbridge",
+        "date": "2026-12-29T00:09:29+08:00",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mLXJTcVFQY1Jjb2dQOTJuNHVXelB5cWF4WmJ5QlBoZVZYcTZabzBBTXZwTmwzMG5TMzBtS1I2MFRQSzJSbHlVS21jQ0JlTExVQ2NVZ1hXZHIwX0JtanRjXw?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years - TradingView",
+        "source": "TradingView",
+        "date": "2026-12-30T13:10:14+08:00",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc2w4aWVaUlYwczFobnd4bHpDZkFDRV9oZlEwVjZjWnhUeWI0UnhMMHU1TEhENWZqQzlrRnBCeU14U1NORDlKcURTblVlU2VzMWFPSmNQX1VIb0o5M1g1SHZzVmYtUUdscXRhU283bVhUVnJKdElZOTliYkpOTlRoZ2doYUtydG1ER3lrY1RhbUhfblZReXNyUEZKeURKOXpzaExHSF9QSHRSeWpRVTJLUzA3d19nLWhyUjdEYkRPcU9uUWdVaVR6X0s2c3l3eEh1Z3JBSm5yTWpTUTdIZ2VmSTdoMDBCVHV5NTdlYjlR?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",

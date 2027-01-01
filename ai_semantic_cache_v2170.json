@@ -15195,5 +15195,61 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:58b831a05214b2d8fa046898": {
+    "ts": 1798837221.2334363,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "considering",
+          "reason": "銅關稅消息引發市場對金屬與製造業成本上升及貿易政策不確定性的擔憂",
+          "relevant": true,
+          "affected_channel": "成本與進口限制",
+          "transmission": "銅關稅政策→提高原材料成本→壓抑整體大盤與工業股估值",
+          "exposure": "工業、金屬與基礎材料板塊及整體股市"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.7,
+          "policy_stage": "threat",
+          "reason": "加拿大能源言論多為政治口水，對美股整體市場實質影響有限",
+          "relevant": true,
+          "affected_channel": "供應鏈與進口能源",
+          "transmission": "能源言論→跨國能源貿易討論→對美股大盤無直接影響",
+          "exposure": "能源進口商與跨境能源產業"
+        },
+        {
+          "id": 2,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "unknown",
+          "reason": "能源主導政策分析觀點，未形成新的具體政策衝擊",
+          "relevant": true,
+          "affected_channel": "政策預期與供給",
+          "transmission": "政策討論→傳統能源供給預期改變→市場消化長期影響",
+          "exposure": "整體能源板塊"
+        },
+        {
+          "id": 3,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "突發銅關稅加劇通膨與貿易戰疑慮，短期對市場風險偏好產生負面打擊",
+          "relevant": true,
+          "affected_channel": "成本與市場情緒",
+          "transmission": "銅關稅宣佈→通膨預期上升與供應鏈干擾→大盤風險偏好下降",
+          "exposure": "廣泛製造業、科技硬體與基礎設施相關標的"
+        }
+      ]
+    },
+    "provider": "gemini"
   }
 }
