@@ -338,29 +338,9 @@
     "lookback_days": 14
   },
   "QQQ": {
-    "fetched_at": "2027-01-01T04:54:56.944906+08:00",
+    "fetched_at": "2027-01-01T16:00:39.019547+08:00",
     "adjustment": 0,
     "events": [
-      {
-        "title": "納指100ETF-Invesco QQQ Trust期權聚焦：12月17日成交954.36萬張，未平倉合約為1,560.89萬張 - 富途牛牛",
-        "source": "富途牛牛",
-        "date": "2026-12-18T05:30:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUJyMFhncnJlRW9GcHRsaThaeUJuYVpsbXFkanE3QUVmcHhxS1VwZGRKc2xZaUtWN20zMXlQTnVZa2JQV3ZjOGpabFc4RXFrTWdJT0pqTkVDMXkwZ3duYkZHRURZR3F1TGVBblNEU1FWQV9KNWVGUlVSMjRLYXhvQlc1RXlnTW5GTE1UUUJiVVZUa1ZKZTh1SDVsQQ?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
-      {
-        "title": "法人觀點：資安ETF今年狂飆逾56%遠勝QQQ，小摩示警高估值及AI新競爭風險 - 富聯網",
-        "source": "富聯網",
-        "date": "2026-12-18T08:25:00+08:00",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaTBwMTNkUGtHOWNrSWtMUXdNeEZPaU90Z241cnpPU0tSQmNqUHlBb0s1X080UnRBVkh0bF9relFvN2FERWxGLU11R0Nralk0c3BjOUlabjJsM0VUWHJpWjh5eDZiZ3U2MHJTUGxQRnZVNldKdVg3b01DVndrOGY0cEJZQzRrMUZY?oc=5",
-        "raw_adjustment": 0,
-        "adjustment": 0,
-        "label": "",
-        "status": ""
-      },
       {
         "title": "Invesco QQQ Hedged Advantage ETF(QQHG) 夜盤- 美股夜盤即時股價與走勢圖- 股市爆料同學會 - CMoney",
         "source": "CMoney",
@@ -416,6 +396,26 @@
         "source": "BigGo 財經",
         "date": "2026-12-25T01:25:00+08:00",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uVnNDNm8zeVdkaURFMVRYcURvNndmOHBQdEZSWmJWX2w2eXg3c1hocXppMWZnbFhCWU9wNWlyUU1FX1hSYVpxYUFFNWRnRktSTHB2eENsUXdoYVZxSmhEbUFGWHZka1c3ZDc4cENCZEFoX2xDaF9wc2tB?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "納指100ETF-Invesco QQQ Trust期權聚焦：12月24日成交471.86萬張，未平倉合約為1,286.71萬張 - 富途牛牛",
+        "source": "富途牛牛",
+        "date": "2026-12-25T05:30:00+08:00",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjZUc3gtdUt3Mms3dXFaZU9SSS1GWE1qcjVPUHlKSWZ0U0ZUQktRdFpnYnBTWmFOZEQ5SklLZkt2enlwTlNPMnlyV01BZ0x4OGFpRjFTaDVRNUNRZ3NqbXVwbFItUGpBMi1HLU1jVDhJTU5hWEFvU2J0NTVWRDVxaDZYd29pdXdrTGdjXzh2ZUY1VW1BSjRkR2NpWQ?oc=5",
+        "raw_adjustment": 0,
+        "adjustment": 0,
+        "label": "",
+        "status": ""
+      },
+      {
+        "title": "Invesco QQQ等權重ETF - 持股 - ETF - MoneyDJ理財網",
+        "source": "MoneyDJ理財網",
+        "date": "2026-12-25T15:46:23+08:00",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tQkRMVWk1RE0xSkl3RmdNVHd6RVN6cVE0M25SX0VQeE9jUlR4a3pkQlRwcFpMak1XVXYtbFdhOThQVGJ1bHdOV1Z6eE45NGVCdGdPWGpxbDBlUkU5RldJNVRoMDBaTkE0SmRfcFp5NA?oc=5",
         "raw_adjustment": 0,
         "adjustment": 0,
         "label": "",
