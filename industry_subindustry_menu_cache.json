@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1798753391.0963883,
+  "_cached_at": 1798768123.2922359,
   "source": "subindustry_cache.json",
   "source_url": "https://ic.tpex.org.tw/company_chain.php",
   "data": {
@@ -187,6 +187,7 @@
       "結構工程",
       "網路基礎設施",
       "網路安全防護",
+      "網路設備(如數據機、網路卡、閘道器、路由器、網路電話)",
       "自然語言處理",
       "藥品代理銷售及通路",
       "衛生用品",

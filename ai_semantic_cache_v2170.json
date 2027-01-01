@@ -15131,5 +15131,37 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:466c996e263a9f7c8ecbb36c": {
+    "ts": 1798768192.9032598,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -3,
+          "confidence": 0.8,
+          "policy_stage": "announced",
+          "reason": "關稅導致成本上升",
+          "relevant": true,
+          "affected_channel": "成本",
+          "transmission": "關稅→半導體成本↑→市場估值↓",
+          "exposure": "證據不足"
+        },
+        {
+          "id": 1,
+          "direction": "neutral",
+          "score": 0,
+          "confidence": 0.6,
+          "policy_stage": "considering",
+          "reason": "AI法案待執行",
+          "relevant": true,
+          "affected_channel": "需求",
+          "transmission": "法案→AI產業需求不確定→市場波動",
+          "exposure": "證據不足"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }

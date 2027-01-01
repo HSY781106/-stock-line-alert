@@ -1,5 +1,5 @@
 {
-  "cached_at": 1798673736.2830288,
+  "cached_at": 1798768105.9621117,
   "data": [
     {
       "code": "1101",
@@ -2327,7 +2327,7 @@
       "industry": "半導體業",
       "market": "TWSE",
       "symbol": "2351.TW",
-      "capital": 1937340610.0
+      "capital": 1963298000.0
     },
     {
       "code": "2352",
@@ -4103,7 +4103,7 @@
       "industry": "光電業",
       "market": "TWSE",
       "symbol": "3008.TW",
-      "capital": 1307981970.0
+      "capital": 1316178420.0
     },
     {
       "code": "3010",
@@ -7064,14 +7064,6 @@
       "market": "TWSE",
       "symbol": "6672.TW",
       "capital": 823116330.0
-    },
-    {
-      "code": "6674",
-      "name": "鋐寶科技",
-      "industry": "通信網路業",
-      "market": "TWSE",
-      "symbol": "6674.TW",
-      "capital": 682044590.0
     },
     {
       "code": "6689",
