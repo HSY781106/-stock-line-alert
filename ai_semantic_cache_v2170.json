@@ -15271,5 +15271,25 @@
       ]
     },
     "provider": "groq"
+  },
+  "trump_v21826:__MARKET__:e6cafd26c87f2bd1034d9eca": {
+    "ts": 1798854711.5104613,
+    "data": {
+      "items": [
+        {
+          "id": 0,
+          "direction": "negative",
+          "score": -2,
+          "confidence": 0.7,
+          "policy_stage": "threat",
+          "reason": "威脅伊朗能源基礎設施",
+          "relevant": true,
+          "affected_channel": "供應鏈",
+          "transmission": "威脅→伊朗能源供應→全球油價上升",
+          "exposure": "油市"
+        }
+      ]
+    },
+    "provider": "groq"
   }
 }
